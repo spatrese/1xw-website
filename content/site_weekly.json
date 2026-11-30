@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-27",
-  "week_id": "2026-W48",
+  "asof": "2026-11-30",
+  "week_id": "2026-W49",
   "technical_overview": {
     "by_symbol": {
       "ES": {
@@ -14,24 +14,24 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -7.55,
-        "ret_60d_pct": -6.67,
-        "exhaustion": "Neutral- (35)"
+        "ret_20d_pct": -5.75,
+        "ret_60d_pct": -5.63,
+        "exhaustion": "Neutral- (41)"
       },
       "NQ": {
         "symbol": "NQ",
         "name": "Nasdaq 100",
         "asset_class": "Equities",
-        "setup": "Trend Resumption",
-        "score": -77.8,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": -4.0,
-        "direction": "Short",
-        "setup_score": 77.8,
-        "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.618, swing_high/fib_0.500",
-        "ret_20d_pct": -12.94,
-        "ret_60d_pct": -11.28,
-        "exhaustion": "Oversold (33)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -9.46,
+        "ret_60d_pct": -9.21,
+        "exhaustion": "Neutral- (39)"
       },
       "RTY": {
         "symbol": "RTY",
@@ -44,9 +44,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -4.7,
-        "ret_60d_pct": -8.15,
-        "exhaustion": "Neutral- (42)"
+        "ret_20d_pct": -3.94,
+        "ret_60d_pct": -7.59,
+        "exhaustion": "Neutral- (48)"
       },
       "DAX": {
         "symbol": "DAX",
@@ -59,24 +59,24 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -1.98,
-        "ret_60d_pct": -3.29,
-        "exhaustion": "Neutral- (44)"
+        "ret_20d_pct": -1.75,
+        "ret_60d_pct": -2.18,
+        "exhaustion": "Neutral- (48)"
       },
       "NIY": {
         "symbol": "NIY",
         "name": "Nikkei 225",
         "asset_class": "Equities",
-        "setup": "Trend Resumption",
-        "score": -77.3,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": -4.0,
-        "direction": "Short",
-        "setup_score": 77.3,
-        "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_high/swing_low",
-        "ret_20d_pct": -11.76,
-        "ret_60d_pct": -11.38,
-        "exhaustion": "Neutral- (35)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -9.14,
+        "ret_60d_pct": -8.68,
+        "exhaustion": "Neutral- (42)"
       },
       "VIX": {
         "symbol": "VIX",
@@ -89,28 +89,73 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 58.49,
-        "ret_60d_pct": 64.01,
-        "exhaustion": "Neutral+ (58)"
+        "ret_20d_pct": 38.43,
+        "ret_60d_pct": 56.64,
+        "exhaustion": "Neutral+ (53)"
       },
       "CL": {
         "symbol": "CL",
         "name": "WTI Crude",
         "asset_class": "Commodities",
-        "setup": "Failed Breakdown",
-        "score": 85.4,
-        "trend_score": 0.0,
+        "setup": "Pullback to Support",
+        "score": 77.1,
+        "trend_score": -2.0,
         "direction": "Long",
-        "setup_score": 85.4,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_low/swing_high",
-        "ret_20d_pct": -17.65,
-        "ret_60d_pct": 0.71,
-        "exhaustion": "Neutral- (38)"
+        "setup_score": 77.1,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_low/swing_high",
+        "ret_20d_pct": -17.87,
+        "ret_60d_pct": -1.19,
+        "exhaustion": "Neutral- (36)"
       },
       "RB": {
         "symbol": "RB",
         "name": "RBOB Gasoline",
+        "asset_class": "Commodities",
+        "setup": "Oversold Confluence",
+        "score": 69.0,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 69.0,
+        "setup_status": "Early",
+        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: swing_high/swing_low",
+        "ret_20d_pct": -20.46,
+        "ret_60d_pct": -11.78,
+        "exhaustion": "Oversold (23)"
+      },
+      "NG": {
+        "symbol": "NG",
+        "name": "Natural Gas",
+        "asset_class": "Commodities",
+        "setup": "Rally to Resistance",
+        "score": -73.0,
+        "trend_score": -2.0,
+        "direction": "Short",
+        "setup_score": 73.0,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/fib_0.382",
+        "ret_20d_pct": 7.38,
+        "ret_60d_pct": -11.48,
+        "exhaustion": "Neutral- (45)"
+      },
+      "HG": {
+        "symbol": "HG",
+        "name": "Copper",
+        "asset_class": "Commodities",
+        "setup": "Failed Breakdown",
+        "score": 58.2,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 58.2,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_low",
+        "ret_20d_pct": -16.5,
+        "ret_60d_pct": -16.38,
+        "exhaustion": "Oversold (24)"
+      },
+      "GC": {
+        "symbol": "GC",
+        "name": "Gold",
         "asset_class": "Commodities",
         "setup": "No Clear Setup",
         "score": 0.0,
@@ -119,54 +164,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -20.78,
-        "ret_60d_pct": -12.42,
-        "exhaustion": "Oversold (23)"
-      },
-      "NG": {
-        "symbol": "NG",
-        "name": "Natural Gas",
-        "asset_class": "Commodities",
-        "setup": "Rally to Resistance",
-        "score": -81.2,
-        "trend_score": -2.0,
-        "direction": "Short",
-        "setup_score": 81.2,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/fib_0.382, swing_low/20d_high",
-        "ret_20d_pct": 9.03,
-        "ret_60d_pct": -6.01,
-        "exhaustion": "Neutral+ (52)"
-      },
-      "HG": {
-        "symbol": "HG",
-        "name": "Copper",
-        "asset_class": "Commodities",
-        "setup": "Failed Breakdown",
-        "score": 43.0,
-        "trend_score": -4.0,
-        "direction": "Long",
-        "setup_score": 43.0,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
-        "ret_20d_pct": -20.01,
-        "ret_60d_pct": -19.15,
-        "exhaustion": "Extreme OS (17)"
-      },
-      "GC": {
-        "symbol": "GC",
-        "name": "Gold",
-        "asset_class": "Commodities",
-        "setup": "Oversold Confluence",
-        "score": 58.8,
-        "trend_score": -4.0,
-        "direction": "Long",
-        "setup_score": 58.8,
-        "setup_status": "Early",
-        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: 20d_low/60d_low",
-        "ret_20d_pct": -12.73,
-        "ret_60d_pct": -19.58,
-        "exhaustion": "Oversold (21)"
+        "ret_20d_pct": -9.53,
+        "ret_60d_pct": -17.38,
+        "exhaustion": "Oversold (31)"
       },
       "SI": {
         "symbol": "SI",
@@ -179,9 +179,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -25.36,
-        "ret_60d_pct": -38.73,
-        "exhaustion": "Extreme OS (18)"
+        "ret_20d_pct": -17.83,
+        "ret_60d_pct": -34.26,
+        "exhaustion": "Oversold (28)"
       },
       "ZC": {
         "symbol": "ZC",
@@ -194,24 +194,24 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -1.72,
-        "ret_60d_pct": -18.66,
-        "exhaustion": "Oversold (32)"
+        "ret_20d_pct": -0.22,
+        "ret_60d_pct": -17.14,
+        "exhaustion": "Neutral- (42)"
       },
       "ZW": {
         "symbol": "ZW",
         "name": "Wheat",
         "asset_class": "Commodities",
         "setup": "Trend Resumption",
-        "score": -83.8,
+        "score": -82.2,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 83.8,
+        "setup_score": 82.2,
         "setup_status": "Developing",
         "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_low",
-        "ret_20d_pct": -4.32,
-        "ret_60d_pct": -26.77,
-        "exhaustion": "Oversold (24)"
+        "ret_20d_pct": -4.52,
+        "ret_60d_pct": -25.52,
+        "exhaustion": "Oversold (26)"
       },
       "ZS": {
         "symbol": "ZS",
@@ -219,14 +219,14 @@
         "asset_class": "Commodities",
         "setup": "No Clear Setup",
         "score": 0.0,
-        "trend_score": 0.0,
+        "trend_score": 2.0,
         "direction": "Neutral",
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 0.48,
-        "ret_60d_pct": -6.69,
-        "exhaustion": "Neutral+ (51)"
+        "ret_20d_pct": 2.55,
+        "ret_60d_pct": -4.47,
+        "exhaustion": "Neutral+ (60)"
       },
       "SB": {
         "symbol": "SB",
@@ -239,24 +239,24 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -5.17,
-        "ret_60d_pct": -5.02,
-        "exhaustion": "Neutral- (45)"
+        "ret_20d_pct": -3.6,
+        "ret_60d_pct": -4.58,
+        "exhaustion": "Neutral+ (52)"
       },
       "KC": {
         "symbol": "KC",
         "name": "Coffee",
         "asset_class": "Commodities",
         "setup": "Failed Breakdown",
-        "score": 76.2,
+        "score": 55.2,
         "trend_score": -4.0,
         "direction": "Long",
-        "setup_score": 76.2,
+        "setup_score": 55.2,
         "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_high/swing_low, swing_low/swing_high",
-        "ret_20d_pct": -3.9,
-        "ret_60d_pct": -10.95,
-        "exhaustion": "Neutral- (41)"
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_high/swing_low",
+        "ret_20d_pct": -1.47,
+        "ret_60d_pct": -5.65,
+        "exhaustion": "Neutral- (47)"
       },
       "CC": {
         "symbol": "CC",
@@ -269,59 +269,89 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -2.65,
-        "ret_60d_pct": -19.17,
-        "exhaustion": "Neutral+ (50)"
+        "ret_20d_pct": -1.49,
+        "ret_60d_pct": -14.32,
+        "exhaustion": "Neutral+ (53)"
       },
       "CT": {
         "symbol": "CT",
         "name": "Cotton",
         "asset_class": "Commodities",
-        "setup": "No Clear Setup",
-        "score": 0.0,
-        "trend_score": -2.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 1.26,
-        "ret_60d_pct": -13.56,
-        "exhaustion": "Neutral+ (53)"
+        "setup": "Failed Breakout",
+        "score": -74.5,
+        "trend_score": 0.0,
+        "direction": "Short",
+        "setup_score": 74.5,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/swing_low, swing_high",
+        "ret_20d_pct": 2.72,
+        "ret_60d_pct": -7.52,
+        "exhaustion": "Neutral+ (57)"
       },
       "LE": {
         "symbol": "LE",
         "name": "Live Cattle",
         "asset_class": "Commodities",
-        "setup": "Rally to Resistance",
-        "score": -66.6,
-        "trend_score": -2.0,
-        "direction": "Short",
-        "setup_score": 66.6,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: fib_0.618/swing_high",
-        "ret_20d_pct": -2.0,
-        "ret_60d_pct": 3.7,
-        "exhaustion": "Neutral+ (52)"
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": 0.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -1.05,
+        "ret_60d_pct": 5.16,
+        "exhaustion": "Neutral+ (56)"
       },
       "GF": {
         "symbol": "GF",
         "name": "Feeder Cattle",
         "asset_class": "Commodities",
         "setup": "Rally to Resistance",
-        "score": -67.4,
+        "score": -71.7,
         "trend_score": -2.0,
         "direction": "Short",
-        "setup_score": 67.4,
+        "setup_score": 71.7,
         "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low",
-        "ret_20d_pct": -4.26,
-        "ret_60d_pct": 7.05,
-        "exhaustion": "Neutral- (44)"
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low, swing_high/swing_low",
+        "ret_20d_pct": -3.14,
+        "ret_60d_pct": 8.61,
+        "exhaustion": "Neutral+ (50)"
       },
       "HE": {
         "symbol": "HE",
         "name": "Lean Hogs",
         "asset_class": "Commodities",
+        "setup": "Failed Breakdown",
+        "score": 55.1,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 55.1,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -15.44,
+        "ret_60d_pct": -32.53,
+        "exhaustion": "Extreme OS (19)"
+      },
+      "DX": {
+        "symbol": "DX",
+        "name": "DX",
+        "asset_class": "FX",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": 4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 2.51,
+        "ret_60d_pct": 5.34,
+        "exhaustion": "Overbought (75)"
+      },
+      "EURUSD": {
+        "symbol": "EURUSD",
+        "name": "EURUSD",
+        "asset_class": "FX",
         "setup": "No Clear Setup",
         "score": 0.0,
         "trend_score": -4.0,
@@ -329,39 +359,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -14.53,
-        "ret_60d_pct": -33.12,
-        "exhaustion": "Extreme OS (17)"
-      },
-      "DX": {
-        "symbol": "DX",
-        "name": "DX",
-        "asset_class": "FX",
-        "setup": "Overbought Confluence",
-        "score": -49.7,
-        "trend_score": 4.0,
-        "direction": "Short",
-        "setup_score": 49.7,
-        "setup_status": "Early",
-        "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: swing_high/20d_high",
-        "ret_20d_pct": 1.92,
-        "ret_60d_pct": 4.86,
-        "exhaustion": "Overbought (69)"
-      },
-      "EURUSD": {
-        "symbol": "EURUSD",
-        "name": "EURUSD",
-        "asset_class": "FX",
-        "setup": "Oversold Confluence",
-        "score": 52.1,
-        "trend_score": -4.0,
-        "direction": "Long",
-        "setup_score": 52.1,
-        "setup_status": "Early",
-        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: swing_low/20d_low",
-        "ret_20d_pct": -1.63,
-        "ret_60d_pct": -5.5,
-        "exhaustion": "Oversold (29)"
+        "ret_20d_pct": -2.4,
+        "ret_60d_pct": -6.06,
+        "exhaustion": "Oversold (22)"
       },
       "GBPUSD": {
         "symbol": "GBPUSD",
@@ -374,24 +374,24 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -2.02,
-        "ret_60d_pct": -2.97,
-        "exhaustion": "Neutral- (35)"
+        "ret_20d_pct": -2.44,
+        "ret_60d_pct": -3.41,
+        "exhaustion": "Oversold (31)"
       },
       "AUDUSD": {
         "symbol": "AUDUSD",
         "name": "AUDUSD",
         "asset_class": "FX",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Oversold Confluence",
+        "score": 66.6,
         "trend_score": -4.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -5.18,
-        "ret_60d_pct": -7.43,
-        "exhaustion": "Oversold (23)"
+        "direction": "Long",
+        "setup_score": 66.6,
+        "setup_status": "Early",
+        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -5.25,
+        "ret_60d_pct": -8.13,
+        "exhaustion": "Extreme OS (19)"
       },
       "CADUSD": {
         "symbol": "CADUSD",
@@ -404,54 +404,54 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -1.87,
-        "ret_60d_pct": -2.87,
-        "exhaustion": "Neutral- (43)"
+        "ret_20d_pct": -1.97,
+        "ret_60d_pct": -3.24,
+        "exhaustion": "Neutral- (40)"
       },
       "JPYUSD": {
         "symbol": "JPYUSD",
         "name": "JPYUSD",
         "asset_class": "FX",
         "setup": "Trend Resumption",
-        "score": -81.9,
+        "score": -81.4,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 81.9,
+        "setup_score": 81.4,
         "setup_status": "Developing",
-        "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: swing_high/ma200, swing_low/fib_0.500",
-        "ret_20d_pct": -1.13,
-        "ret_60d_pct": -1.98,
-        "exhaustion": "Neutral- (41)"
+        "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: swing_high/ma200",
+        "ret_20d_pct": -1.09,
+        "ret_60d_pct": -3.44,
+        "exhaustion": "Neutral- (37)"
       },
       "ZB": {
         "symbol": "ZB",
         "name": "US Treasury",
         "asset_class": "Rates",
-        "setup": "No Clear Setup",
-        "score": 0.0,
-        "trend_score": 2.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 1.76,
-        "ret_60d_pct": 0.35,
-        "exhaustion": "Overbought (70)"
+        "setup": "Failed Breakout",
+        "score": -84.3,
+        "trend_score": 0.0,
+        "direction": "Short",
+        "setup_score": 84.3,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: fib_0.500/swing_low, fib_0.786/swing_low",
+        "ret_20d_pct": 0.17,
+        "ret_60d_pct": -0.75,
+        "exhaustion": "Neutral+ (58)"
       },
       "BTP": {
         "symbol": "BTP",
         "name": "Italy BTP",
         "asset_class": "Rates",
-        "setup": "Rally to Resistance",
-        "score": -71.4,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": 0.0,
-        "direction": "Short",
-        "setup_score": 71.4,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low, swing_high/20d_high",
-        "ret_20d_pct": 1.29,
-        "ret_60d_pct": -1.08,
-        "exhaustion": "Neutral+ (64)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 0.85,
+        "ret_60d_pct": -0.51,
+        "exhaustion": "Overbought (68)"
       },
       "GBL": {
         "symbol": "GBL",
@@ -464,9 +464,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 0.33,
-        "ret_60d_pct": 0.52,
-        "exhaustion": "Neutral+ (62)"
+        "ret_20d_pct": 0.16,
+        "ret_60d_pct": 0.87,
+        "exhaustion": "Neutral+ (63)"
       },
       "MBT": {
         "symbol": "MBT",
@@ -509,10 +509,10 @@
       },
       "Commodities": {
         "n": 16,
-        "avg_score": -2.75,
-        "bullish": 0,
-        "bearish": 14,
-        "text": "Breadth is defensive: avg score -2.75, bullish 0/16, bearish 14/16."
+        "avg_score": -2.5,
+        "bullish": 1,
+        "bearish": 13,
+        "text": "Breadth is defensive: avg score -2.50, bullish 1/16, bearish 13/16."
       },
       "FX": {
         "n": 5,
@@ -523,10 +523,10 @@
       },
       "Rates": {
         "n": 3,
-        "avg_score": 1.333,
-        "bullish": 2,
+        "avg_score": 0.667,
+        "bullish": 1,
         "bearish": 0,
-        "text": "Breadth is constructive: avg score 1.33, bullish 2/3, bearish 0/3."
+        "text": "Breadth is balanced: avg score 0.67, bullish 1/3, bearish 0/3."
       },
       "Crypto": {
         "n": 2,
@@ -540,89 +540,129 @@
   "fundamental_overview": {
     "by_asset_class": {
       "Equities": {
-        "tone": "Cautious",
-        "bias": -0.946,
-        "confidence": 0.889,
-        "commentary": "Equity tone is cautious, with macro uncertainty limiting broad participation. Bias -0.95, confidence 0.89. Primary flow source: Financial Times.",
+        "tone": "Mixed",
+        "bias": -0.177,
+        "confidence": 0.73,
+        "commentary": "Equity signals are balanced, with supportive pockets offset by an uneven backdrop. Bias -0.18, confidence 0.73. Primary flow source: Bloomberg.",
         "top_news": [
           {
-            "title": "Tech stocks set for worst month in four years as volatility surges",
-            "source": "Financial Times",
-            "date": "2026-11-27T05:00:22Z",
-            "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-            "summary": "All-powerful AI trade has been eclipsed by wild swings in a market struggling to price future earnings"
-          },
-          {
-            "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-            "source": "New York Times",
-            "date": "2026-11-27T07:59:41Z",
-            "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+            "title": "China’s Factory Activity Slump Comes With New Deflationary Fears",
+            "source": "Bloomberg",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
             "summary": ""
           },
           {
-            "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-            "source": "CNBC",
-            "date": "2026-11-26T12:46:55Z",
-            "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-            "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington."
+            "title": "Giant AI stock listings undercut key source of support for US stocks",
+            "source": "Investing.com",
+            "date": "2026-11-30T07:12:38Z",
+            "url": "https://www.investing.com/news/economy-news/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks-5054960",
+            "summary": ""
+          },
+          {
+            "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+            "source": "Bloomberg",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+            "summary": ""
           }
         ],
         "score_details": [
           {
-            "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-            "source": "New York Times",
-            "direction": -1.3,
-            "relevance": 1.5,
-            "score": -1.95,
-            "reason": "Operational/shipping curbs tied to US export controls hit Nvidia distribution and the AI supply chain — tangible downside for AI hardware availability and clustered tech exposure."
-          },
-          {
-            "title": "China Tech’s Earnings Offer Little Relief in Worst-Ever Year",
+            "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
             "source": "Bloomberg",
-            "direction": -1.0,
-            "relevance": 1.2,
-            "score": -1.2,
-            "reason": "Weak earnings in China tech reinforce downside pressure on the sector despite policy support; signals fundamental strain in a key regional equity cohort."
-          },
-          {
-            "title": "Chinese shares soar after Beijing signals more support",
-            "source": "Financial Times",
-            "direction": 1.2,
-            "relevance": 1.4,
-            "score": 1.68,
-            "reason": "Explicit state-market support lifted mainland equities — positive regional equity impulse and liquidity/backstop narrative for China risk assets."
-          },
-          {
-            "title": "Tech stocks set for worst month in four years as volatility surges",
-            "source": "Financial Times",
-            "direction": -1.5,
-            "relevance": 1.8,
-            "score": -2.7,
-            "reason": "Broad, sector-defining negative: AI-led leadership is facing large drawdowns and valuation repricing, elevating market volatility and pressuring overall equity multiples — high relevance to market regime."
-          },
-          {
-            "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-            "source": "CNBC",
-            "direction": -1.2,
-            "relevance": 1.6,
-            "score": -1.92,
-            "reason": "Large-scale U.S. tariff threats raise policy uncertainty and potential hit to global trade and earnings — negative for broad equity risk sentiment and cyclical exporters. High relevance as this is a macro policy shock."
-          },
-          {
-            "title": "How Trump’s latest tariff moves hand India an edge over rival Asian exporters",
-            "source": "CNBC",
             "direction": 1.0,
-            "relevance": 0.9,
-            "score": 0.9,
-            "reason": "Trade actions create a relative winner in India vs. other Asian exporters — modestly positive for Indian equities/exports flows while reinforcing regional winners/losers theme."
+            "relevance": 1.2,
+            "score": 1.2,
+            "reason": "Policy support/backstop for equities is a clear positive for risk sentiment, particularly in Korea where flows have been volatile. Moderate relevance — important regionally and supportive of the broader AI/reflation narrative."
           },
           {
-            "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-            "source": "CNBC",
-            "direction": -1.1,
+            "title": "Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap",
+            "source": "Bloomberg",
+            "direction": 0.9,
             "relevance": 1.3,
-            "score": -1.43,
-            "reason": "Credit-rating pressure on Nvidia amplifies governance and concentration risks around the AI trade; negative for tech-sector sentiment and single-stock/ETF positioning."
+            "score": 1.17,
+            "reason": "Summarizes a broad market rebound that supports a constructive near-term equity regime. Relevance elevated because it captures broad-market momentum, though dollar strength is a moderating cross-impact."
+          },
+          {
+            "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce",
+            "source": "CNBC",
+            "direction": 0.6,
+            "relevance": 0.8,
+            "score": 0.48,
+            "reason": "Near-term positive read on technology/large-cap risk appetite. Lower relevance as it's short-term futures action rather than a structural shift."
+          },
+          {
+            "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
+            "source": "MarketWatch",
+            "direction": -0.4,
+            "relevance": 1.0,
+            "score": -0.4,
+            "reason": "Market bottom thesis supports risk-on but highlights Fed uncertainty as the primary asymmetric risk. Modest negative tilt to reflect that Fed policy remains a key wild card for the equity regime."
+          },
+          {
+            "title": "China’s Factory Activity Slump Comes With New Deflationary Fears",
+            "source": "Bloomberg",
+            "direction": -1.3,
+            "relevance": 1.7,
+            "score": -2.21,
+            "reason": "Material downside risk to global growth and EM/commodity-linked equities. High relevance because deflationary signals in China can undercut global earnings and weigh on cyclical sectors — a meaningful negative to the broader equity narrative."
+          },
+          {
+            "title": "Mr Huang goes to Washington",
+            "source": "Reuters",
+            "direction": -0.6,
+            "relevance": 1.0,
+            "score": -0.6,
+            "reason": "Regulatory and political scrutiny of a major AI leader (Nvidia) introduces headline risk to the AI trade and large-cap tech. Moderate relevance: direct but limited to a few key names that lead market moves."
+          },
+          {
+            "title": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage",
+            "source": "WSJ",
+            "direction": -0.7,
+            "relevance": 0.9,
+            "score": -0.63,
+            "reason": "Valuation skepticism on the AI trade is a counterpoint to bullish flows; relevant as it may slow or reverse speculative pockets in the sector. Lower relevance because it is thematic/interpretative rather than a hard catalyst."
+          },
+          {
+            "title": "The stock-market warning signs just beneath the surface of last week’s rebound",
+            "source": "MarketWatch",
+            "direction": -0.6,
+            "relevance": 0.9,
+            "score": -0.54,
+            "reason": "Highlights internal market warning signs (breadth, cyclical weakness) that temper the rebound. Relevant as a cautionary signal that the rally may be narrow and fragile."
+          },
+          {
+            "title": "Giant AI stock listings undercut key source of support for US stocks",
+            "source": "Investing.com",
+            "direction": -1.0,
+            "relevance": 1.4,
+            "score": -1.4,
+            "reason": "New large AI equity listings can create supply/dilution and reduce a historic source of demand/support for existing US stocks; significant negative for market breadth and liquidity support."
+          },
+          {
+            "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+            "source": "CNBC",
+            "direction": 0.8,
+            "relevance": 1.3,
+            "score": 1.04,
+            "reason": "Reinforces the dominant narrative that US AI leaders (and related large caps) could gain structural advantage — supportive for US mega-cap equities even as it adds geopolitical/tech-supply risk to the backdrop."
+          },
+          {
+            "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+            "source": "CNBC",
+            "direction": 0.7,
+            "relevance": 0.8,
+            "score": 0.56,
+            "reason": "Reflects shifting sentiment toward a more constructive posture, particularly after large-cap leadership reasserted itself. Lower relevance as it's commentary on a short-term move rather than a structural change."
+          },
+          {
+            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+            "source": "CNBC",
+            "direction": -0.8,
+            "relevance": 1.0,
+            "score": -0.8,
+            "reason": "Acknowledges the correction and elevated downside risk to US equities. Relevant as a market-regime cautionary note, tempering the AI-driven optimism."
           }
         ],
         "macro_calendar": [
@@ -769,113 +809,97 @@
         ]
       },
       "Commodities": {
-        "tone": "Supportive",
-        "bias": 0.432,
-        "confidence": 0.8,
-        "commentary": "Commodity tone is supportive, with supply dynamics still relevant. Bias +0.43, confidence 0.80. Primary flow source: FXStreet.",
+        "tone": "Cautious",
+        "bias": -0.699,
+        "confidence": 0.888,
+        "commentary": "Commodity tone is cautious, with growth uncertainty weighing against supply support. Bias -0.70, confidence 0.89. Primary flow source: Bloomberg.",
         "top_news": [
           {
-            "title": "WTI advances further beyond $85.00, over one-week top amid renewed supply disruption fears",
-            "source": "FXStreet",
-            "date": "2026-11-27T02:12:54Z",
-            "url": "https://www.fxstreet.com/news/wti-advances-further-beyond-8500-over-one-week-top-amid-renewed-supply-disruption-fears-202611270212",
-            "summary": "West Texas Intermediate (WTI) – the benchmark US Crude Oil price – attracts buyers for the fourth consecutive day on Friday, prolonging this week's goodish recovery from the $78.85 region, or its lowest level since August 10."
+            "title": "Oil Set for First Monthly Decline Since June on Rising Supply",
+            "source": "Bloomberg",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+            "summary": ""
           },
           {
-            "title": "Saudi Energy Ministry says strike on Jazan refinery halts some operations",
-            "source": "FXStreet",
-            "date": "2026-11-26T23:49:36Z",
-            "url": "https://www.fxstreet.com/news/saudi-energy-ministry-says-strike-on-jazan-refinery-halts-some-operations-202611262349",
-            "summary": "The Saudi Energy Ministry said an attack on Saudi Arabia’s oil refinery in the southern province of Jazan temporarily halted some of the facility’s operations and killed one worker, Bloomberg reported on Thursday."
+            "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+            "source": "CNBC",
+            "date": "2026-11-30T02:34:00Z",
+            "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+            "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels."
           },
           {
-            "title": "Gold declines to near $3,550 amid hawkish Fed expectations",
+            "title": "Gold retreats further from one-week high; eyes $3,650 amid Fed hike bets and firmer USD",
             "source": "FXStreet",
-            "date": "2026-11-26T23:37:16Z",
-            "url": "https://www.fxstreet.com/news/gold-declines-to-near-3-550-amid-hawkish-fed-expectations-202611262337",
-            "summary": "Gold price edges lower to around $3,565 during the early Asian session on Friday. The precious metal faces some selling pressure amid inflation concerns and expectations of a US Federal Reserve (Fed) interest rate hike next month."
+            "date": "2026-11-30T04:31:32Z",
+            "url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
+            "summary": "Gold (XAU/USD) extends its intraday retracement slide from levels just above the $3,700 mark, or a one-week high touched during the Asian session on Monday, currently trading near the lower boundary of the daily range."
           }
         ],
         "score_details": [
           {
-            "title": "Copper Rebounds From 11-Month Low on Return of Risk Appetite",
+            "title": "Oil Set for First Monthly Decline Since June on Rising Supply",
             "source": "Bloomberg",
-            "direction": 1.0,
-            "relevance": 1.2,
-            "score": 1.2,
-            "reason": "Recovery from multi-month lows signals improved risk appetite/demand expectations — directly positive for copper and base-metals sentiment."
+            "direction": -1.6,
+            "relevance": 1.8,
+            "score": -2.88,
+            "reason": "Bloomberg frames oil as moving into a monthly decline driven by rising supply — a clear bearish fundamental for WTI/Brent. This is a high-relevance macro supply story (inventory/flow-driven) that pushes the dominant near-term oil narrative bearish."
           },
           {
-            "title": "Congo Closes on Top Copper Supplier Chile as Exports Soar Again",
+            "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
             "source": "Bloomberg",
-            "direction": -0.7,
-            "relevance": 0.9,
-            "score": -0.63,
-            "reason": "Surging Congo exports increase copper supply prospects, which can weigh on prices — an important supply-side datapoint but more structural/medium-term than an immediate shock."
+            "direction": -0.8,
+            "relevance": 1.4,
+            "score": -1.12,
+            "reason": "Delegate reports that quotas will be kept flat imply no additional tightening; in a market seeing rising supply this is mildly bearish for oil. Important for price path into early-2027 but less acute than concrete supply shocks."
           },
           {
-            "title": "Congo Gold Trader Plans Two Refineries with 68-Ton Capacity",
+            "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
             "source": "Bloomberg",
-            "direction": -0.5,
-            "relevance": 0.6,
-            "score": -0.3,
-            "reason": "Planned refinery capacity expansion could add to regional gold supply/refining throughput over time; relevant to fundamentals but limited near-term market impact."
-          },
-          {
-            "title": "Gold extends gains to $3,650 as weak USD offsets Fed hike bets and geopolitical headwinds",
-            "source": "FXStreet",
-            "direction": 0.8,
-            "relevance": 1.0,
-            "score": 0.8,
-            "reason": "USD weakness and geopolitical risk are supporting prices; countervailing to Fed-driven downside — relevant but intraday and less decisive than macro-rate signals."
-          },
-          {
-            "title": "Silver Price Forecast: XAG/USD surges to near $43.75 as US Dollar remains in corrective phase",
-            "source": "FXStreet",
-            "direction": 1.1,
-            "relevance": 1.1,
-            "score": 1.21,
-            "reason": "Strong short-term move tied to USD dynamics and metals rebalancing; meaningful for silver positioning given the size of the move."
-          },
-          {
-            "title": "WTI advances further beyond $85.00, over one-week top amid renewed supply disruption fears",
-            "source": "FXStreet",
-            "direction": 1.6,
-            "relevance": 1.7,
-            "score": 2.72,
-            "reason": "Direct, market-moving oil price action driven by renewed supply-disruption fears; strong relevance to WTI fundamentals and risk premium."
-          },
-          {
-            "title": "Saudi Energy Ministry says strike on Jazan refinery halts some operations",
-            "source": "FXStreet",
-            "direction": 1.4,
-            "relevance": 1.6,
-            "score": 2.24,
-            "reason": "Physical disruption at a major oil facility increases near-term oil supply risk and risk premium; directly bullish for crude."
-          },
-          {
-            "title": "Gold declines to near $3,550 amid hawkish Fed expectations",
-            "source": "FXStreet",
-            "direction": -1.2,
-            "relevance": 1.2,
-            "score": -1.44,
-            "reason": "Fed rate-hike expectations raise the opportunity cost of holding gold; direct macro driver for the metal, material for positioning."
-          },
-          {
-            "title": "Oil flows through Middle East chokepoints increased in the third quarter",
-            "source": "EIA Today in Energy",
-            "direction": -0.6,
-            "relevance": 0.8,
-            "score": -0.48,
-            "reason": "Higher shipments through chokepoints imply stronger flows and lower short-term bottleneck risk — modestly bearish for oil; data release with limited immediate price impact."
-          },
-          {
-            "title": "U.S. natural gas inventories end injection season above normal levels",
-            "source": "EIA Today in Energy",
             "direction": -1.0,
             "relevance": 1.0,
             "score": -1.0,
-            "reason": "Above-normal storage levels increase downside risk for US natural gas prices heading into winter/next season; directly relevant to gas supply/demand balance."
+            "reason": "Regulatory scrutiny of gold loans in India amid a bullion rout signals stress in a major physical market and potential forced selling/liquidity strains — a direct negative for gold demand/prices in the near term."
+          },
+          {
+            "title": "Oil: OPEC+ delays 2027 quota decision as risk premium fades - ING",
+            "source": "FXStreet",
+            "direction": -1.1,
+            "relevance": 1.3,
+            "score": -1.43,
+            "reason": "OPEC+ postponing quota decisions and commentary that the geopolitical risk premium is fading is a bearish signal for oil prices — lowers near-term upside from supply-side risk. Medium-high relevance because it directly affects OPEC+ supply expectations."
+          },
+          {
+            "title": "Gold retreats further from one-week high; eyes $3,650 amid Fed hike bets and firmer USD",
+            "source": "FXStreet",
+            "direction": -1.2,
+            "relevance": 1.4,
+            "score": -1.68,
+            "reason": "FXStreet attributes the pullback in gold to firmer USD and Fed hike bets — classic negative drivers for bullion. This is a high-relevance macro/flow story for gold given rate/dollar sensitivity."
+          },
+          {
+            "title": "Silver Price Forecast: XAG/USD gives back early gains as US Dollar rises on AI recovery",
+            "source": "FXStreet",
+            "direction": -0.9,
+            "relevance": 1.0,
+            "score": -0.9,
+            "reason": "Silver is being pushed lower by a stronger USD and risk flows, mirroring gold's sensitivity but with lower magnitude. Market-moving for silver given dollar-driven pressure; relevance set at a standard single-commodity level."
+          },
+          {
+            "title": "WTI edges higher to $83.00 as Middle East tensions fuel supply disruption fears",
+            "source": "FXStreet",
+            "direction": 0.6,
+            "relevance": 0.9,
+            "score": 0.54,
+            "reason": "Short-term dip-buying on renewed Middle East tensions provides immediate upside pressure on WTI. This is a near-term geopolitical-driven reaction with moderate relevance versus broader supply/demand trends."
+          },
+          {
+            "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+            "source": "CNBC",
+            "direction": 1.6,
+            "relevance": 1.8,
+            "score": 2.88,
+            "reason": "A sequence of tanker incidents in the Strait of Hormuz is a high-impact supply-risk event for seaborne oil flows. This materially raises the oil risk premium and is highly relevant to crude prices."
           }
         ],
         "macro_calendar": [
@@ -941,97 +965,105 @@
         ]
       },
       "FX": {
-        "tone": "Mixed",
-        "bias": 0.009,
-        "confidence": 0.793,
-        "commentary": "Major currencies show mixed signals against the dollar, with no clean macro direction yet. Bias +0.01, confidence 0.79. Primary flow source: Bloomberg.",
+        "tone": "Cautious",
+        "bias": -0.534,
+        "confidence": 0.816,
+        "commentary": "The dollar backdrop remains supportive, limiting follow-through in major currencies. Bias -0.53, confidence 0.82. Primary flow source: FXStreet.",
         "top_news": [
           {
-            "title": "Dollar Set for Longest Winning Run Since 2024 on AI Risk",
-            "source": "Bloomberg",
-            "date": "2026-11-27T07:59:41Z",
-            "url": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-            "summary": ""
+            "title": "United States Dollar Index extends recovery to near 104.25 at start of US data-packed week",
+            "source": "FXStreet",
+            "date": "2026-11-30T04:07:28Z",
+            "url": "https://www.fxstreet.com/news/united-states-dollar-index-extends-recovery-to-near-10425-at-start-of-us-data-packed-week-202611300407",
+            "summary": "The US Dollar (USD) trades higher against its major currency peers, except the Japanese Yen (JPY), at the start of the week."
           },
           {
-            "title": "United States Dollar Index weakens below 104.00 as AI concerns simmer",
-            "source": "FXStreet",
-            "date": "2026-11-27T04:04:19Z",
-            "url": "https://www.fxstreet.com/news/united-states-dollar-index-weakens-below-10400-as-ai-concerns-simmer-202611270404",
-            "summary": "The US Dollar Index (DXY), an index of the value of the US Dollar (USD) measured against a basket of six world currencies, currently trades near 103.70 in the early European trading hours on Friday."
+            "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+            "source": "CNBC",
+            "date": "2026-11-30T06:43:14Z",
+            "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+            "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
           },
           {
-            "title": "Japanese Yen: Inflation strengthens case for December hike – Commerzbank",
+            "title": "Euro softens below 1.0950 as France enters technical recession, German data looms",
             "source": "FXStreet",
-            "date": "2026-11-27T06:53:08Z",
-            "url": "https://www.fxstreet.com/news/japanese-yen-inflation-strengthens-case-for-december-hike-commerzbank-202611270653",
-            "summary": "Commerzbank strategist Volkmar Baur notes that Tokyo inflation remains above the Bank of Japan’s (BoJ) 2% target, with core prices at 2.5% year-on-year. He argues that inflation appears to be settling slightly above target and that producer price pressures are"
+            "date": "2026-11-30T00:31:54Z",
+            "url": "https://www.fxstreet.com/news/euro-softens-below-10950-as-france-enters-technical-recession-german-data-looms-202611300031",
+            "summary": "The EUR/USD pair declines to near 1.0930 during the early Asian trading hours on Monday. The Euro (EUR) weakens against the US Dollar (USD) as France technically dipped into recession. Germany’s Retail Sales and inflation data will be released later on Monday."
           }
         ],
         "score_details": [
           {
-            "title": "Dollar Set for Longest Winning Run Since 2024 on AI Risk",
-            "source": "Bloomberg",
-            "direction": -1.2,
+            "title": "AUD/USD Price Forecast: Rising US Dollar keeps pair under pressure",
+            "source": "FXStreet",
+            "direction": -1.0,
+            "relevance": 1.0,
+            "score": -1.0,
+            "reason": "AUD weakness is attributed to a stronger USD and China‑linked data; direct FX pair focus (AUD/USD) and commodity‑currency sensitivity to USD moves make this relevant."
+          },
+          {
+            "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+            "source": "CNBC",
+            "direction": 1.4,
             "relevance": 1.6,
-            "score": -1.92,
-            "reason": "High-profile Bloomberg take: AI-related risk is driving demand for USD (safe-haven/yield) -> pushes dollar stronger. Significant macro narrative that directly argues for USD strength (negative for non-USD pairs)."
+            "score": 2.24,
+            "reason": "BoJ signalling materially higher core inflation and the prospect of policy normalization raises JPY tightening expectations — a major FX-native central bank signal likely to strengthen JPY vs USD (positive for non‑USD FX in JPY pair)."
           },
           {
-            "title": "China stocks, yuan rally after Beijing vows stronger market support",
-            "source": "Reuters",
-            "direction": 1.0,
-            "relevance": 1.2,
-            "score": 1.2,
-            "reason": "Policy pledge from Beijing boosting risk assets and CNY — yuan strength versus USD is an explicit FX transmission from direct state support for markets, raising regional FX appetite."
-          },
-          {
-            "title": "Japanese Yen: Inflation strengthens case for December hike – Commerzbank",
+            "title": "Indian Rupee gains at start of RBI policy week",
             "source": "FXStreet",
-            "direction": 1.1,
-            "relevance": 1.2,
-            "score": 1.32,
-            "reason": "Stronger inflation and rising odds of BoJ tightening imply JPY appreciation vs USD. This is a direct FX-native fundamental catalyst for Yen strength (rate differential channel)."
+            "direction": 0.6,
+            "relevance": 0.7,
+            "score": 0.42,
+            "reason": "INR strengthening vs USD at start of RBI week is a clear FX-native move; smaller market‑wide impact but relevant as an idiosyncratic EM FX move tied to local policy expectations."
           },
           {
-            "title": "Indian Rupee corrects further as renewed Hormuz risk lifts oil prices",
-            "source": "FXStreet",
-            "direction": -0.6,
-            "relevance": 0.9,
-            "score": -0.54,
-            "reason": "USD/INR rising = INR weakness driven by oil/Hormuz risk. Direct EMFX move tied to commodity risk; relevant to EM/commodity-linked currencies but smaller footprint than G10."
-          },
-          {
-            "title": "United States Dollar Index weakens below 104.00 as AI concerns simmer",
-            "source": "FXStreet",
-            "direction": 1.0,
-            "relevance": 1.4,
-            "score": 1.4,
-            "reason": "DXY weakness is an explicit USD shock — USD down tends to support EUR/GBP/AUD/JPY etc. This is a broad FX signal (higher market-wide relevance)."
-          },
-          {
-            "title": "New Zealand Dollar advances vs USD, retakes 0.5500 after NZ election results",
-            "source": "FXStreet",
-            "direction": 1.0,
-            "relevance": 0.8,
-            "score": 0.8,
-            "reason": "NZD/USD showing clear bid after election outcome — direct FX move tied to domestic political event. Solid regional/EMFX signal but more localized than major G10 flows (moderate relevance)."
-          },
-          {
-            "title": "British Pound remains on the back foot vs USD as BoE rate hike bets limit downside",
+            "title": "Canadian Dollar weakens ahead of GDP Q3 release",
             "source": "FXStreet",
             "direction": -0.9,
-            "relevance": 1.1,
-            "score": -0.99,
-            "reason": "GBP/USD trading with a negative bias => GBP softening vs USD (USD bid). This is a direct USD-centric FX move; BoE hike bets limiting downside are a partial offset but the dominant near-term narrative is GBP weakness vs USD."
+            "relevance": 1.0,
+            "score": -0.9,
+            "reason": "USD/CAD strength cited as driven by US rate expectations and equity flows; direct FX impact on a commodity currency makes this a relevant USD‑driven story."
           },
           {
-            "title": "Euro weakens to near 1.0950 on Fed hike outlook, de Cos poised to lead ECB",
+            "title": "United States Dollar Index extends recovery to near 104.25 at start of US data-packed week",
+            "source": "FXStreet",
+            "direction": -1.6,
+            "relevance": 1.8,
+            "score": -2.88,
+            "reason": "Broad DXY recovery is the central USD narrative — higher dollar vs majors implies negative impulse for non‑USD FX pairs and drives cross-market FX flows. High relevance as a market-wide USD signal."
+          },
+          {
+            "title": "New Zealand Dollar declines to near 0.5450 after Chinese PMI data",
+            "source": "FXStreet",
+            "direction": -0.8,
+            "relevance": 0.9,
+            "score": -0.72,
+            "reason": "NZD weakness vs USD following weaker Chinese PMIs — FX-native link via China demand and commodity‑currency channels, moderate relevance."
+          },
+          {
+            "title": "Japanese Yen bounces off one-week low vs USD on Ueda's hawkish tone; upside seems limited",
+            "source": "FXStreet",
+            "direction": 0.7,
+            "relevance": 0.9,
+            "score": 0.63,
+            "reason": "Market reaction to Ueda's hawkish comments shows near-term JPY appreciation vs USD; reinforces BoJ-driven JPY narrative but is a shorter‑term market move (hence lower relevance than the policy signal)."
+          },
+          {
+            "title": "British Pound struggles below 1.3100 as Fed hike bets and geopolitical risks support USD",
             "source": "FXStreet",
             "direction": -1.0,
             "relevance": 1.2,
             "score": -1.2,
-            "reason": "Article notes EUR/USD losing ground on Fed hike outlook — explicit USD-driven downside for the Euro. ECB leadership mention adds policy uncertainty, increasing FX relevance."
+            "reason": "GBP under pressure explicitly due to stronger USD and Fed hike bets — clear USD-centric FX transmission and relevant for major‑pair flows into USD."
+          },
+          {
+            "title": "Euro softens below 1.0950 as France enters technical recession, German data looms",
+            "source": "FXStreet",
+            "direction": -1.0,
+            "relevance": 1.4,
+            "score": -1.4,
+            "reason": "EUR weakness vs USD driven by France slipping into technical recession and risk to Eurozone growth; directly signals USD strength vs EUR and is a clear FX-native story with near-term market impact."
           }
         ],
         "macro_calendar": [
@@ -1179,88 +1211,88 @@
       },
       "Rates": {
         "tone": "Cautious",
-        "bias": -1.0,
-        "confidence": 0.843,
-        "commentary": "Rates remain cautious, with inflation and policy communication driving repricing risk. Bias -1.00, confidence 0.84. Primary flow source: Financial Times.",
+        "bias": -0.556,
+        "confidence": 0.728,
+        "commentary": "Rates remain cautious, with inflation and policy communication driving repricing risk. Bias -0.56, confidence 0.73. Primary flow source: Reuters.",
         "top_news": [
           {
-            "title": "Is the Fed ready for its next fight?",
-            "source": "Financial Times",
-            "date": "2026-11-27T05:00:13Z",
-            "url": "https://www.ft.com/content/71ffa69f-2a07-44e4-8305-ae5548b89828?syn-25a6b1a6=1",
-            "summary": "US central bank officials face a three-dimensional tussle over inflation, AI and guidance"
+            "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+            "source": "Reuters",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29/",
+            "summary": ""
           },
           {
-            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-            "source": "Federal Reserve",
-            "date": "2026-11-18T19:00:00Z",
-            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-            "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
+            "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+            "source": "Bloomberg",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+            "summary": ""
           },
           {
-            "title": "Breaking: Japan’s Tokyo CPI inflation climbs 2.8% in November",
-            "source": "FXStreet",
-            "date": "2026-11-26T23:31:53Z",
-            "url": "https://www.fxstreet.com/news/breaking-japans-tokyo-cpi-inflation-climbs-28-in-november-202611262331",
-            "summary": "The headline Tokyo Consumer Price Index (CPI) for November rose 2.8% YoY as compared to 2.7% in the previous month (revised from 2.8%), the Statistics Bureau of Japan showed on Friday."
+            "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+            "source": "Bloomberg",
+            "date": "2026-11-30T07:30:16Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+            "summary": ""
           }
         ],
         "score_details": [
           {
-            "title": "IMF Urges RBA to Be Ready to Tighten Further If Prices Worsen",
+            "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+            "source": "Reuters",
+            "direction": -1.6,
+            "relevance": 1.7,
+            "score": -2.72,
+            "reason": "Explicit BOJ guidance that rate hikes are likely and policy could reach materially higher levels is a clear hawkish signal for JGB yields (pushes yields up / negative for bond prices). High relevance due to central-bank hawkishness driving rates markets."
+          },
+          {
+            "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
             "source": "Bloomberg",
-            "direction": -1.0,
-            "relevance": 1.4,
-            "score": -1.4,
-            "reason": "IMF advice for the RBA to be prepared to tighten implies the risk of further rate hikes in Australia if inflation deteriorates. Markets may price higher Australian yields and wider global rate repricing risk; direct relevance to APAC rates and broader risk premia."
+            "direction": 0.9,
+            "relevance": 1.2,
+            "score": 1.08,
+            "reason": "Large global demand for JGBs (BlackRock upbeat) implies buying interest that could cap or push yields lower — supportive for bond prices. Counterbalances hawkish BoJ signals, so positive direction for bonds with meaningful relevance."
           },
           {
-            "title": "French preliminary inflation at 3.2% in November",
-            "source": "Investing.com",
+            "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+            "source": "Bloomberg",
             "direction": -0.9,
-            "relevance": 1.2,
-            "score": -1.08,
-            "reason": "Higher-than-desired French inflation supports the narrative of persistent euro-area inflation, which keeps ECB policy on guard and sustains upward pressure on European sovereign yields. Moderately relevant for EUR rates."
+            "relevance": 1.3,
+            "score": -1.17,
+            "reason": "Markets focusing on US jobs for guidance on Fed tightening. Strong payrolls would keep hikes on the table and push US yields up (negative for bond prices). High relevance due to Fed-driven global rates transmission."
           },
           {
-            "title": "Is the Fed ready for its next fight?",
-            "source": "Financial Times",
-            "direction": -1.2,
-            "relevance": 1.8,
-            "score": -2.16,
-            "reason": "Discussion of the Fed's policy stance and the trade-offs (inflation vs growth vs guidance) reinforces a higher-for-longer narrative for US rates. Markets likely interpret persistent inflation risks and tighter guidance as upward pressure on yields (negative for bond prices). High relevance given Fed"
-          },
-          {
-            "title": "Breaking: Japan’s Tokyo CPI inflation climbs 2.8% in November",
+            "title": "Major Chinese central banks to lower rate on interbank demand deposits ​to 1.25% - Reuters",
             "source": "FXStreet",
-            "direction": -1.0,
-            "relevance": 1.6,
-            "score": -1.6,
-            "reason": "Stronger Tokyo CPI points to renewed upside inflation pressure in Japan, which can push market expectations for BoJ policy normalisation and higher JGB yields. This is negative for bond prices in Japan and can spill into global rates via risk premia and carry flows."
+            "direction": 0.6,
+            "relevance": 1.0,
+            "score": 0.6,
+            "reason": "Lower interbank deposit rates among major Chinese banks is a liquidity/cost easing measure that can be interpreted as domestic easing — supportive for Chinese bond prices (yields lower). Regional relevance to rates markets, moderate weight."
           },
           {
-            "title": "Meeting of 28-29 October 2026",
-            "source": "ECB",
-            "direction": -0.8,
-            "relevance": 1.2,
-            "score": -0.96,
-            "reason": "ECB meeting accounts are a primary input for euro-area rate expectations. In the current environment (inflation vigilance globally), these minutes are interpreted as modestly hawkish, supporting higher yields in Europe and globally through policy signalling."
+            "title": "BoJ’s Ueda says will assess how far rate is from neutral by monitoring survey results and data",
+            "source": "FXStreet",
+            "direction": -0.5,
+            "relevance": 0.9,
+            "score": -0.45,
+            "reason": "BoJ comments signal continued vigilance on the path of rates after hikes. Moderately negative for bond prices (slight upward pressure on yields) but less decisive than explicit hike forecasts."
+          },
+          {
+            "title": "BoJ’s Ueda says inflation expectations may become unstable from various shocks",
+            "source": "FXStreet",
+            "direction": -0.9,
+            "relevance": 1.1,
+            "score": -0.99,
+            "reason": "Warning that inflation expectations could become unstable suggests upside inflation risk and supports a hawkish tilt — negative for bond prices (upward pressure on yields). Relevance moderate given signaling on inflation dynamics."
           },
           {
             "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
             "source": "Federal Reserve",
-            "direction": -0.8,
-            "relevance": 1.6,
-            "score": -1.28,
-            "reason": "Discount rate meeting minutes speak to operational and lender-of-last-resort considerations that can influence funding and term premia. Interpreted as modestly hawkish in the current context (potential for tighter liquidity/ongoing vigilance), implying some upward pressure on yields."
-          },
-          {
-            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-            "source": "Federal Reserve",
-            "direction": -1.0,
-            "relevance": 2.0,
-            "score": -2.0,
-            "reason": "FOMC minutes are direct signals about Fed policy deliberations. Even without inventing content, these minutes typically drive yield repricing; given the current market context (focus on inflation and potential persistence), the minutes are treated as supportive of higher-for-longer rates, applying s"
+            "direction": -0.4,
+            "relevance": 0.6,
+            "score": -0.24,
+            "reason": "Discount rate meeting minutes can offer insight into Fed operational stance and willingness to adjust emergency lending terms. Modestly negative as minutes may reflect a cautious/ongoing tightening stance, but relevance is limited relative to policy-rate statements."
           }
         ],
         "macro_calendar": [
@@ -1408,128 +1440,136 @@
       },
       "Crypto": {
         "tone": "Cautious",
-        "bias": -0.339,
-        "confidence": 0.808,
-        "commentary": "Crypto remains fragile, with policy and risk appetite still key swing factors. Bias -0.34, confidence 0.81. Primary flow source: CoinDesk.",
+        "bias": -0.317,
+        "confidence": 0.706,
+        "commentary": "Crypto remains fragile, with policy and risk appetite still key swing factors. Bias -0.32, confidence 0.71. Primary flow source: CoinDesk.",
         "top_news": [
           {
-            "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
+            "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
             "source": "CoinDesk",
-            "date": "2026-11-26T12:14:46Z",
-            "url": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
+            "date": "2026-11-28T14:00:00Z",
+            "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
             "summary": ""
           },
           {
-            "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
+            "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
             "source": "CoinDesk",
-            "date": "2026-11-26T12:38:51Z",
-            "url": "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information",
+            "date": "2026-11-27T11:22:42Z",
+            "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
             "summary": ""
           },
           {
-            "title": "Spain gives anti-laundering unit power to freeze crypto accounts without a judge",
-            "source": "CoinDesk",
-            "date": "2026-11-26T14:05:58Z",
-            "url": "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-            "summary": ""
+            "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+            "source": "CNBC",
+            "date": "2026-11-30T07:27:33Z",
+            "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+            "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%."
           }
         ],
         "score_details": [
           {
-            "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+            "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+            "source": "Reuters",
+            "direction": -1.0,
+            "relevance": 1.0,
+            "score": -1.0,
+            "reason": "A sharp collapse in a politically-linked token highlights idiosyncratic token risk and reputational contagion to retail confidence in crypto products."
+          },
+          {
+            "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+            "source": "CNBC",
+            "direction": -1.1,
+            "relevance": 1.2,
+            "score": -1.32,
+            "reason": "Shows consumer/lender losses from token crashes and liquidity mismatches — raises contamination risk for trust in tokenized lending pools."
+          },
+          {
+            "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+            "source": "CoinDesk",
+            "direction": 0.6,
+            "relevance": 0.7,
+            "score": 0.42,
+            "reason": "Governance vote enabling interest on-chain is positive for XRP utility and DeFi-style adoption on the ledger — asset-specific but supportive for that ecosystem."
+          },
+          {
+            "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+            "source": "CoinDesk",
+            "direction": 1.0,
+            "relevance": 1.1,
+            "score": 1.1,
+            "reason": "Price breakout tied to broader risk-on/AI equity flows signals renewed demand for bitcoin as a risk asset in cross-asset rallies."
+          },
+          {
+            "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+            "source": "CoinDesk",
+            "direction": -0.7,
+            "relevance": 1.0,
+            "score": -0.7,
+            "reason": "Governance and sanctions-driven crypto-evasion reporting increases regulatory scrutiny and AML compliance costs for the sector — negative for risk sentiment and institutional adoption."
+          },
+          {
+            "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+            "source": "CoinDesk",
+            "direction": -0.8,
+            "relevance": 0.9,
+            "score": -0.72,
+            "reason": "Central-bank pushback on holding bitcoin undermines institutional adoption narrative and represents regulatory friction for crypto assets in Europe."
+          },
+          {
+            "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+            "source": "CoinDesk",
+            "direction": -1.2,
+            "relevance": 1.3,
+            "score": -1.56,
+            "reason": "Opaque handling of a large exchange hack undermines transparency and counterparty trust — meaningful negative for market confidence and institutional flows."
+          },
+          {
+            "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+            "source": "CoinDesk",
+            "direction": -0.9,
+            "relevance": 0.8,
+            "score": -0.72,
+            "reason": "Additional reporting on the WLFI collapse reinforces the narrative of speculative token risk and spotlights liquidity/valuation fragility in niche projects."
+          },
+          {
+            "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
+            "source": "CoinDesk",
+            "direction": -1.0,
+            "relevance": 1.4,
+            "score": -1.4,
+            "reason": "A senior ECB policymaker signalling preference for tokenized bank deposits over stablecoins/bitcoin is a high-level policy headwind that reduces the policy tailwind for crypto adoption across Europe."
+          },
+          {
+            "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
+            "source": "CoinDesk",
+            "direction": 0.2,
+            "relevance": 0.8,
+            "score": 0.16,
+            "reason": "Tether’s freezing capability provides a tool for mitigating theft losses (supportive for short-term stability) but highlights centralised control over key stablecoin liquidity."
+          },
+          {
+            "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
             "source": "CoinDesk",
             "direction": 0.8,
-            "relevance": 1.2,
-            "score": 0.96,
-            "reason": "Restoring withdrawals eases immediate liquidity/access concerns and reduces short-term counterparty risk premium, supporting market functioning—but the large hack itself remains a material negative for trust."
+            "relevance": 0.9,
+            "score": 0.72,
+            "reason": "Further signs of bitcoin re-coupling with risk-on equity moves; positive short-term momentum but equity-linked rather than fundamental adoption news."
+          },
+          {
+            "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+            "source": "CoinDesk",
+            "direction": 0.4,
+            "relevance": 0.9,
+            "score": 0.36,
+            "reason": "Operational restoration at a major exchange reduces immediate systemic-risk concerns — modest positive for liquidity and withdrawal confidence."
           },
           {
             "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
             "source": "CoinDesk",
-            "direction": 1.1,
-            "relevance": 1.0,
-            "score": 1.1,
-            "reason": "A major Ethereum upgrade moving into testing reduces technical uncertainty and supports ETH development/utility narratives—positive for ETH-specific demand and developer confidence."
-          },
-          {
-            "title": "Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
-            "source": "CoinDesk",
-            "direction": 1.2,
-            "relevance": 1.2,
-            "score": 1.44,
-            "reason": "Rising dormant supply suggests accumulation/less selling pressure and is a commonly-cited on-chain signal for market bottoming—constructive for BTC sentiment and medium-term price prospects."
-          },
-          {
-            "title": "Spain gives anti-laundering unit power to freeze crypto accounts without a judge",
-            "source": "CoinDesk",
-            "direction": -1.4,
-            "relevance": 1.3,
-            "score": -1.82,
-            "reason": "Expanded AML powers and administrative account freezes increase regulatory enforcement risk and reduce custody/usage certainty in a major EU market—negative for on-chain activity and institutional confidence."
-          },
-          {
-            "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
-            "source": "CoinDesk",
-            "direction": -1.3,
-            "relevance": 1.5,
-            "score": -1.95,
-            "reason": "Custody-provider data breaches hit institutional trust and onboarding, increasing counterparty and operational risk premiums for crypto services—material negative for institutional adoption and flows."
-          },
-          {
-            "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-            "source": "CoinDesk",
-            "direction": -1.4,
-            "relevance": 1.7,
-            "score": -2.38,
-            "reason": "ETF outflows are a direct liquidity/flow drain from BTC markets; combined with a hawkish Fed backdrop (no macro liquidity backstop) this strengthens a bearish narrative for crypto prices and institutional demand."
-          },
-          {
-            "title": "Hong Kong-based crypto trading firm Auros is winding down operations",
-            "source": "CoinDesk",
-            "direction": -1.0,
-            "relevance": 1.1,
-            "score": -1.1,
-            "reason": "The wind-down of a major trading firm can reduce liquidity and market-making capacity in crypto venues, raising execution costs and volatility—negative for orderly markets."
-          },
-          {
-            "title": "$7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October",
-            "source": "CoinDesk",
-            "direction": -0.6,
-            "relevance": 1.0,
-            "score": -0.6,
-            "reason": "Large options expiries can drive short-term volatility and directional pressure around key strikes; market-structure flow risk raises near-term execution and gamma-driven move risk for BTC."
-          },
-          {
-            "title": "Zcash developers want to phase out older privacy system as a precaution against future attacks",
-            "source": "CoinDesk",
-            "direction": -0.6,
-            "relevance": 0.8,
-            "score": -0.48,
-            "reason": "Phasing out an older privacy system forces user migration and short-term on-chain movement of sizeable balances (~$300m), creating technical risk and potential sell pressure; precautionary but lower market-wide relevance."
-          },
-          {
-            "title": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-            "source": "CoinDesk",
-            "direction": -1.1,
-            "relevance": 1.0,
-            "score": -1.1,
-            "reason": "A large-scale BGP-style hijack of miners exposes network/operator vulnerabilities and undermines confidence in mining security and continuity—negative for BTC sentiment and perceived network resilience."
-          },
-          {
-            "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-            "source": "CoinDesk",
-            "direction": 0.2,
-            "relevance": 0.5,
-            "score": 0.1,
-            "reason": "Divergent institutional valuations for XRP reflect idiosyncratic views on legal/regulatory resolution and token economics; limited market-wide impact but relevant to XRP-specific flows and investor sentiment."
-          },
-          {
-            "title": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
-            "source": "CoinDesk",
-            "direction": 1.6,
-            "relevance": 1.1,
-            "score": 1.76,
-            "reason": "If enacted, locking up government-held BTC would materially remove supply from circulation and could be a durable bullish structural driver for BTC; political uncertainty tempers relevance but the potential impact is meaningful."
+            "direction": 0.6,
+            "relevance": 0.9,
+            "score": 0.54,
+            "reason": "Technical progress on a major protocol upgrade supports ETH ecosystem development and medium-term fundamental demand for Ethereum-based services."
           }
         ],
         "macro_calendar": [],
@@ -1551,40 +1591,6 @@
     },
     "top_long": [
       {
-        "symbol": "CL",
-        "name": "WTI Crude",
-        "asset_class": "Commodities",
-        "setup": "Failed Breakdown",
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_low/swing_high",
-        "score": 85.4,
-        "setup_score": 85.4,
-        "ret_20d_pct": -17.65,
-        "side": "LONG",
-        "tech_score": 0.8540000000000001,
-        "fund_support": 0.6728000000000001,
-        "macro_alignment": 0.6728000000000001,
-        "final_score": 0.8087000000000001,
-        "rationale": "Failed Breakdown: Price broke below the prior range and recovered; Support confluence; Support confluence: swing_low/swing_high. Broader commodities tone is supportive."
-      },
-      {
-        "symbol": "KC",
-        "name": "Coffee",
-        "asset_class": "Commodities",
-        "setup": "Failed Breakdown",
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_high/swing_low, swing_low/swing_high",
-        "score": 76.2,
-        "setup_score": 76.2,
-        "ret_20d_pct": -3.9,
-        "side": "LONG",
-        "tech_score": 0.762,
-        "fund_support": 0.6728000000000001,
-        "macro_alignment": 0.6728000000000001,
-        "final_score": 0.7397,
-        "rationale": "Failed Breakdown: Price broke below the prior range and recovered; Support confluence; Support confluence: swing_high/swing_low, swing_low/swing_high. Broader commodities tone is supportive."
-      },
-      {
         "symbol": "MBT",
         "name": "Bitcoin",
         "asset_class": "Crypto",
@@ -1596,63 +1602,97 @@
         "ret_20d_pct": -25.69,
         "side": "LONG",
         "tech_score": 0.7390000000000001,
-        "fund_support": 0.363044,
-        "macro_alignment": 0.363044,
-        "final_score": 0.6450110000000001,
+        "fund_support": 0.38809899999999997,
+        "macro_alignment": 0.38809899999999997,
+        "final_score": 0.6512747500000001,
         "rationale": "Oversold Confluence: Oversold condition; Multiple support levels align; Initial rebound; Support confluence: 20d_low/60d_low. Broader crypto tone is cautious."
+      },
+      {
+        "symbol": "MET",
+        "name": "Ethereum",
+        "asset_class": "Crypto",
+        "setup": "Oversold Confluence",
+        "setup_status": "Early",
+        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: swing_low/120d_low",
+        "score": 71.0,
+        "setup_score": 71.0,
+        "ret_20d_pct": -28.78,
+        "side": "LONG",
+        "tech_score": 0.71,
+        "fund_support": 0.38809899999999997,
+        "macro_alignment": 0.38809899999999997,
+        "final_score": 0.62952475,
+        "rationale": "Oversold Confluence: Oversold condition; Multiple support levels align; Initial rebound; Support confluence: swing_low/120d_low. Broader crypto tone is cautious."
+      },
+      {
+        "symbol": "CL",
+        "name": "WTI Crude",
+        "asset_class": "Commodities",
+        "setup": "Pullback to Support",
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_low/swing_high",
+        "score": 77.1,
+        "setup_score": 77.1,
+        "ret_20d_pct": -17.87,
+        "side": "LONG",
+        "tech_score": 0.7709999999999999,
+        "fund_support": 0.18964400000000003,
+        "macro_alignment": 0.18964400000000003,
+        "final_score": 0.6256609999999999,
+        "rationale": "Pullback to Support: Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_low/swing_high. Broader commodities tone is cautious."
       }
     ],
     "top_short": [
       {
-        "symbol": "NQ",
-        "name": "Nasdaq 100",
-        "asset_class": "Equities",
+        "symbol": "ZW",
+        "name": "Wheat",
+        "asset_class": "Commodities",
         "setup": "Trend Resumption",
         "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.618, swing_high/fib_0.500",
-        "score": -77.8,
-        "setup_score": 77.8,
-        "ret_20d_pct": -12.94,
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_low",
+        "score": -82.2,
+        "setup_score": 82.2,
+        "ret_20d_pct": -4.52,
         "side": "SHORT",
-        "tech_score": 0.778,
-        "fund_support": 0.920497,
-        "macro_alignment": 0.920497,
-        "final_score": 0.81362425,
-        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.618, swing_high/fib_0.500. Broader equities tone is cautious."
+        "tech_score": 0.8220000000000001,
+        "fund_support": 0.810356,
+        "macro_alignment": 0.810356,
+        "final_score": 0.8190890000000001,
+        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_low. Broader commodities tone is cautious."
       },
       {
-        "symbol": "NIY",
-        "name": "Nikkei 225",
-        "asset_class": "Equities",
-        "setup": "Trend Resumption",
-        "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_high/swing_low",
-        "score": -77.3,
-        "setup_score": 77.3,
-        "ret_20d_pct": -11.76,
-        "side": "SHORT",
-        "tech_score": 0.773,
-        "fund_support": 0.920497,
-        "macro_alignment": 0.920497,
-        "final_score": 0.80987425,
-        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_high, swing_high/swing_low. Broader equities tone is cautious."
-      },
-      {
-        "symbol": "BTP",
-        "name": "Italy BTP",
+        "symbol": "ZB",
+        "name": "US Treasury",
         "asset_class": "Rates",
-        "setup": "Rally to Resistance",
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low, swing_high/20d_high",
-        "score": -71.4,
-        "setup_score": 71.4,
-        "ret_20d_pct": 1.29,
+        "setup": "Failed Breakout",
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: fib_0.500/swing_low, fib_0.786/swing_low",
+        "score": -84.3,
+        "setup_score": 84.3,
+        "ret_20d_pct": 0.17,
         "side": "SHORT",
-        "tech_score": 0.7140000000000001,
-        "fund_support": 0.9215,
-        "macro_alignment": 0.9215,
-        "final_score": 0.7658750000000001,
-        "rationale": "Rally to Resistance: Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low, swing_high/20d_high. Broader rates tone is cautious."
+        "tech_score": 0.843,
+        "fund_support": 0.702384,
+        "macro_alignment": 0.702384,
+        "final_score": 0.807846,
+        "rationale": "Failed Breakout: Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: fib_0.500/swing_low, fib_0.786/swing_low. Broader rates tone is cautious."
+      },
+      {
+        "symbol": "CT",
+        "name": "Cotton",
+        "asset_class": "Commodities",
+        "setup": "Failed Breakout",
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/swing_low, swing_high",
+        "score": -74.5,
+        "setup_score": 74.5,
+        "ret_20d_pct": 2.72,
+        "side": "SHORT",
+        "tech_score": 0.745,
+        "fund_support": 0.810356,
+        "macro_alignment": 0.810356,
+        "final_score": 0.761339,
+        "rationale": "Failed Breakout: Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/swing_low, swing_high. Broader commodities tone is cautious."
       }
     ]
   },
@@ -1890,6 +1930,30 @@
       ],
       "urls": [
         "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Macro",
+      "title": "Euro Area GDP",
+      "country": "Euro Area",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "event_key": "EA_GDP",
+      "source_family": "Eurostat",
+      "scheduler_source": "Eurostat eventsJson",
+      "provider_title": "GDP main aggregates and employment",
+      "sources": [
+        "Eurostat"
+      ],
+      "urls": [
+        "https://ec.europa.eu/eurostat/news/release-calendar"
       ]
     }
   ]
