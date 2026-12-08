@@ -1,0 +1,1965 @@
+{
+  "asof": "2026-12-08",
+  "week_id": "2026-W50",
+  "technical_overview": {
+    "by_symbol": {
+      "ES": {
+        "symbol": "ES",
+        "name": "S&P 500",
+        "asset_class": "Equities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -2.31,
+        "ret_60d_pct": -6.42,
+        "exhaustion": "Neutral- (38)"
+      },
+      "NQ": {
+        "symbol": "NQ",
+        "name": "Nasdaq 100",
+        "asset_class": "Equities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -2.19,
+        "ret_60d_pct": -10.76,
+        "exhaustion": "Neutral- (38)"
+      },
+      "RTY": {
+        "symbol": "RTY",
+        "name": "Russell 2000",
+        "asset_class": "Equities",
+        "setup": "Rally to Resistance",
+        "score": -76.2,
+        "trend_score": -4.0,
+        "direction": "Short",
+        "setup_score": 76.2,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/swing_high, swing_low/swing_high",
+        "ret_20d_pct": -1.14,
+        "ret_60d_pct": -6.73,
+        "exhaustion": "Neutral- (45)"
+      },
+      "DAX": {
+        "symbol": "DAX",
+        "name": "DAX",
+        "asset_class": "Equities",
+        "setup": "Pullback to Support",
+        "score": 70.4,
+        "trend_score": 2.0,
+        "direction": "Long",
+        "setup_score": 70.4,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma50, swing_high/swing_low",
+        "ret_20d_pct": -2.15,
+        "ret_60d_pct": 1.16,
+        "exhaustion": "Neutral+ (53)"
+      },
+      "NIY": {
+        "symbol": "NIY",
+        "name": "Nikkei 225",
+        "asset_class": "Equities",
+        "setup": "Rally to Resistance",
+        "score": -70.5,
+        "trend_score": -2.0,
+        "direction": "Short",
+        "setup_score": 70.5,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low",
+        "ret_20d_pct": 1.43,
+        "ret_60d_pct": -8.48,
+        "exhaustion": "Neutral- (42)"
+      },
+      "VIX": {
+        "symbol": "VIX",
+        "name": "VIX Index",
+        "asset_class": "Equities",
+        "setup": "Pullback to Support",
+        "score": 77.5,
+        "trend_score": 4.0,
+        "direction": "Long",
+        "setup_score": 77.5,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: ma200/swing_high, swing_low/120d_low",
+        "ret_20d_pct": 10.19,
+        "ret_60d_pct": 28.36,
+        "exhaustion": "Neutral+ (50)"
+      },
+      "CL": {
+        "symbol": "CL",
+        "name": "WTI Crude",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -2.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -9.13,
+        "ret_60d_pct": -11.45,
+        "exhaustion": "Oversold (34)"
+      },
+      "RB": {
+        "symbol": "RB",
+        "name": "RBOB Gasoline",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -11.23,
+        "ret_60d_pct": -16.91,
+        "exhaustion": "Oversold (27)"
+      },
+      "NG": {
+        "symbol": "NG",
+        "name": "Natural Gas",
+        "asset_class": "Commodities",
+        "setup": "Trend Resumption",
+        "score": -90.1,
+        "trend_score": -2.0,
+        "direction": "Short",
+        "setup_score": 90.1,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.382",
+        "ret_20d_pct": 4.82,
+        "ret_60d_pct": -8.36,
+        "exhaustion": "Neutral- (44)"
+      },
+      "HG": {
+        "symbol": "HG",
+        "name": "Copper",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -12.47,
+        "ret_60d_pct": -16.63,
+        "exhaustion": "Oversold (25)"
+      },
+      "GC": {
+        "symbol": "GC",
+        "name": "Gold",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -7.81,
+        "ret_60d_pct": -14.78,
+        "exhaustion": "Neutral- (42)"
+      },
+      "SI": {
+        "symbol": "SI",
+        "name": "Silver",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -14.96,
+        "ret_60d_pct": -32.24,
+        "exhaustion": "Oversold (35)"
+      },
+      "ZC": {
+        "symbol": "ZC",
+        "name": "Corn",
+        "asset_class": "Commodities",
+        "setup": "Rally to Resistance",
+        "score": -75.5,
+        "trend_score": -2.0,
+        "direction": "Short",
+        "setup_score": 75.5,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high, swing_high/20d_high",
+        "ret_20d_pct": 0.99,
+        "ret_60d_pct": -15.92,
+        "exhaustion": "Neutral- (40)"
+      },
+      "ZW": {
+        "symbol": "ZW",
+        "name": "Wheat",
+        "asset_class": "Commodities",
+        "setup": "Trend Resumption",
+        "score": -77.8,
+        "trend_score": -4.0,
+        "direction": "Short",
+        "setup_score": 77.8,
+        "setup_status": "Triggered",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/20d_low, swing_high",
+        "ret_20d_pct": -4.37,
+        "ret_60d_pct": -22.02,
+        "exhaustion": "Oversold (23)"
+      },
+      "ZS": {
+        "symbol": "ZS",
+        "name": "Soybeans",
+        "asset_class": "Commodities",
+        "setup": "Rally to Resistance",
+        "score": -70.9,
+        "trend_score": 0.0,
+        "direction": "Short",
+        "setup_score": 70.9,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: ma50/fib_0.500, swing_high/fib_0.382",
+        "ret_20d_pct": 5.11,
+        "ret_60d_pct": -4.35,
+        "exhaustion": "Neutral+ (53)"
+      },
+      "SB": {
+        "symbol": "SB",
+        "name": "Sugar",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -2.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -3.02,
+        "ret_60d_pct": -7.54,
+        "exhaustion": "Neutral- (35)"
+      },
+      "KC": {
+        "symbol": "KC",
+        "name": "Coffee",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -0.6,
+        "ret_60d_pct": -6.38,
+        "exhaustion": "Neutral- (39)"
+      },
+      "CC": {
+        "symbol": "CC",
+        "name": "Cocoa",
+        "asset_class": "Commodities",
+        "setup": "Trend Resumption",
+        "score": 63.9,
+        "trend_score": 2.0,
+        "direction": "Long",
+        "setup_score": 63.9,
+        "setup_status": "Developing",
+        "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: fib_0.382",
+        "ret_20d_pct": 4.91,
+        "ret_60d_pct": -9.26,
+        "exhaustion": "Neutral+ (56)"
+      },
+      "CT": {
+        "symbol": "CT",
+        "name": "Cotton",
+        "asset_class": "Commodities",
+        "setup": "Failed Breakout",
+        "score": -75.4,
+        "trend_score": 4.0,
+        "direction": "Short",
+        "setup_score": 75.4,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/fib_0.382, fib_0.500",
+        "ret_20d_pct": 8.01,
+        "ret_60d_pct": 0.64,
+        "exhaustion": "Overbought (76)"
+      },
+      "LE": {
+        "symbol": "LE",
+        "name": "Live Cattle",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -2.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 1.89,
+        "ret_60d_pct": -2.0,
+        "exhaustion": "Neutral- (39)"
+      },
+      "GF": {
+        "symbol": "GF",
+        "name": "Feeder Cattle",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": 0.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 2.6,
+        "ret_60d_pct": 1.28,
+        "exhaustion": "Neutral- (44)"
+      },
+      "HE": {
+        "symbol": "HE",
+        "name": "Lean Hogs",
+        "asset_class": "Commodities",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -0.17,
+        "ret_60d_pct": -26.77,
+        "exhaustion": "Neutral- (36)"
+      },
+      "DX": {
+        "symbol": "DX",
+        "name": "DX",
+        "asset_class": "FX",
+        "setup": "Overbought Confluence",
+        "score": -54.5,
+        "trend_score": 4.0,
+        "direction": "Short",
+        "setup_score": 54.5,
+        "setup_status": "Early",
+        "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: 20d_high/60d_high",
+        "ret_20d_pct": 2.62,
+        "ret_60d_pct": 5.5,
+        "exhaustion": "Overbought (77)"
+      },
+      "EURUSD": {
+        "symbol": "EURUSD",
+        "name": "EURUSD",
+        "asset_class": "FX",
+        "setup": "Oversold Confluence",
+        "score": 54.3,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 54.3,
+        "setup_status": "Early",
+        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -2.81,
+        "ret_60d_pct": -6.01,
+        "exhaustion": "Oversold (23)"
+      },
+      "GBPUSD": {
+        "symbol": "GBPUSD",
+        "name": "GBPUSD",
+        "asset_class": "FX",
+        "setup": "Oversold Confluence",
+        "score": 54.4,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 54.4,
+        "setup_status": "Early",
+        "setup_reasons": "Oversold condition; Multiple support levels align; Initial rebound; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -2.65,
+        "ret_60d_pct": -3.61,
+        "exhaustion": "Oversold (24)"
+      },
+      "AUDUSD": {
+        "symbol": "AUDUSD",
+        "name": "AUDUSD",
+        "asset_class": "FX",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -4.26,
+        "ret_60d_pct": -7.83,
+        "exhaustion": "Extreme OS (18)"
+      },
+      "CADUSD": {
+        "symbol": "CADUSD",
+        "name": "CADUSD",
+        "asset_class": "FX",
+        "setup": "No Clear Setup",
+        "score": -0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -0.52,
+        "ret_60d_pct": -2.47,
+        "exhaustion": "Neutral- (42)"
+      },
+      "JPYUSD": {
+        "symbol": "JPYUSD",
+        "name": "JPYUSD",
+        "asset_class": "FX",
+        "setup": "Oversold Confluence",
+        "score": 52.7,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 52.7,
+        "setup_status": "Early",
+        "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: swing_high, swing_low/swing_high",
+        "ret_20d_pct": -1.16,
+        "ret_60d_pct": -3.54,
+        "exhaustion": "Oversold (32)"
+      },
+      "ZB": {
+        "symbol": "ZB",
+        "name": "US Treasury",
+        "asset_class": "Rates",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": 0.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -1.51,
+        "ret_60d_pct": 0.09,
+        "exhaustion": "Neutral+ (53)"
+      },
+      "BTP": {
+        "symbol": "BTP",
+        "name": "Italy BTP",
+        "asset_class": "Rates",
+        "setup": "Failed Breakout",
+        "score": -57.7,
+        "trend_score": 2.0,
+        "direction": "Short",
+        "setup_score": 57.7,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
+        "ret_20d_pct": 1.17,
+        "ret_60d_pct": 2.19,
+        "exhaustion": "Overbought (77)"
+      },
+      "GBL": {
+        "symbol": "GBL",
+        "name": "Germany Bund",
+        "asset_class": "Rates",
+        "setup": "Failed Breakout",
+        "score": -39.2,
+        "trend_score": 2.0,
+        "direction": "Short",
+        "setup_score": 39.2,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/swing_low",
+        "ret_20d_pct": 0.73,
+        "ret_60d_pct": 2.73,
+        "exhaustion": "Overbought (70)"
+      },
+      "MBT": {
+        "symbol": "MBT",
+        "name": "Bitcoin",
+        "asset_class": "Crypto",
+        "setup": "Failed Breakdown",
+        "score": 40.9,
+        "trend_score": -4.0,
+        "direction": "Long",
+        "setup_score": 40.9,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -40.46,
+        "ret_60d_pct": -39.11,
+        "exhaustion": "Extreme OS (12)"
+      },
+      "MET": {
+        "symbol": "MET",
+        "name": "Ethereum",
+        "asset_class": "Crypto",
+        "setup": "No Clear Setup",
+        "score": 0.0,
+        "trend_score": -4.0,
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -39.85,
+        "ret_60d_pct": -41.27,
+        "exhaustion": "Extreme OS (15)"
+      }
+    },
+    "by_asset_class": {
+      "Equities": {
+        "n": 6,
+        "avg_score": -1.333,
+        "bullish": 2,
+        "bearish": 4,
+        "text": "Breadth is defensive: avg score -1.33, bullish 2/6, bearish 4/6."
+      },
+      "Commodities": {
+        "n": 16,
+        "avg_score": -2.0,
+        "bullish": 2,
+        "bearish": 12,
+        "text": "Breadth is defensive: avg score -2.00, bullish 2/16, bearish 12/16."
+      },
+      "FX": {
+        "n": 5,
+        "avg_score": -4.0,
+        "bullish": 0,
+        "bearish": 5,
+        "text": "Breadth is defensive: avg score -4.00, bullish 0/5, bearish 5/5."
+      },
+      "Rates": {
+        "n": 3,
+        "avg_score": 1.333,
+        "bullish": 2,
+        "bearish": 0,
+        "text": "Breadth is constructive: avg score 1.33, bullish 2/3, bearish 0/3."
+      },
+      "Crypto": {
+        "n": 2,
+        "avg_score": -4.0,
+        "bullish": 0,
+        "bearish": 2,
+        "text": "Breadth is defensive: avg score -4.00, bullish 0/2, bearish 2/2."
+      }
+    }
+  },
+  "fundamental_overview": {
+    "by_asset_class": {
+      "Equities": {
+        "tone": "Cautious",
+        "bias": -1.0,
+        "confidence": 0.903,
+        "commentary": "Equity tone is cautious, with macro uncertainty limiting broad participation. Bias -1.00, confidence 0.90. Primary flow source: Reuters.",
+        "top_news": [
+          {
+            "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+            "source": "Reuters",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+            "summary": ""
+          },
+          {
+            "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+            "source": "Bloomberg",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+            "summary": ""
+          },
+          {
+            "title": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
+            "source": "Bloomberg",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk",
+            "summary": ""
+          }
+        ],
+        "score_details": [
+          {
+            "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+            "source": "Reuters",
+            "direction": -1.5,
+            "relevance": 1.8,
+            "score": -2.7,
+            "reason": "AI growth worries and weakness in key mega-cap names (Nvidia, Tesla) have triggered broad risk-off and higher volatility, pressuring major US indices and shifting the market regime toward de-risking."
+          },
+          {
+            "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+            "source": "Bloomberg",
+            "direction": -1.5,
+            "relevance": 1.6,
+            "score": -2.4,
+            "reason": "A major bank's sharp earnings/target downgrade for a large regional market underscores the material economic/earnings impact from a stuttering AI trade and raises downside risk for Asian equities."
+          },
+          {
+            "title": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
+            "source": "Bloomberg",
+            "direction": -1.3,
+            "relevance": 1.4,
+            "score": -1.82,
+            "reason": "Institutional de-risking of AI concentration (pension fund trimming exposure) is a meaningful flow that can amplify pressure on AI/tech names and broader market sentiment."
+          },
+          {
+            "title": "TRADING DAY AI, Nvidia jitters set gloomy tone",
+            "source": "Reuters",
+            "direction": -1.3,
+            "relevance": 1.3,
+            "score": -1.69,
+            "reason": "Market commentary notes Nvidia-related jitters setting a gloomy tone for trading—reinforces the prevailing negative narrative and focus on AI-driven risk."
+          },
+          {
+            "title": "Stocks Rise as Nvidia Rebound Lifts AI Sentiment: Markets Wrap",
+            "source": "Bloomberg",
+            "direction": 0.6,
+            "relevance": 0.8,
+            "score": 0.48,
+            "reason": "A short-lived Nvidia rebound provided a modest lift to AI sentiment and equity futures, but this is a lower-relevance counter-signal versus the dominant de-risking trend."
+          },
+          {
+            "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
+            "source": "Reuters",
+            "direction": 1.0,
+            "relevance": 1.4,
+            "score": 1.4,
+            "reason": "Stronger-than-expected external demand (exports, AI-related shipments) is a positive macro impulse for global cyclical and tech exposure, partially offsetting AI-driven risk-off in equities."
+          },
+          {
+            "title": "Equities: AI-driven sell-off lifts volatility - Danske Bank",
+            "source": "FXStreet",
+            "direction": -1.2,
+            "relevance": 1.4,
+            "score": -1.68,
+            "reason": "Research note highlights an AI-led sell-off lifting volatility and a cautious tone across global equities; supports narrative of rotation away from AI-concentrated markets."
+          }
+        ],
+        "macro_calendar": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ],
+        "earnings_calendar": [
+          {
+            "label": "Broadcom Inc",
+            "title": "AVGO",
+            "ticker": "AVGO",
+            "company": "Broadcom Inc",
+            "source": "Finviz",
+            "date": "2026-12-09",
+            "url": "https://finviz.com/quote.ashx?t=AVGO"
+          },
+          {
+            "label": "Costco Wholesale Corp",
+            "title": "COST",
+            "ticker": "COST",
+            "company": "Costco Wholesale Corp",
+            "source": "Finviz",
+            "date": "2026-12-10",
+            "url": "https://finviz.com/quote.ashx?t=COST"
+          },
+          {
+            "label": "Oracle Corp",
+            "title": "ORCL",
+            "ticker": "ORCL",
+            "company": "Oracle Corp",
+            "source": "Finviz",
+            "date": "2026-12-14",
+            "url": "https://finviz.com/quote.ashx?t=ORCL"
+          }
+        ],
+        "key_watchpoints": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Broadcom Inc",
+            "title": "AVGO",
+            "ticker": "AVGO",
+            "company": "Broadcom Inc",
+            "source": "Finviz",
+            "date": "2026-12-09",
+            "url": "https://finviz.com/quote.ashx?t=AVGO"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "Costco Wholesale Corp",
+            "title": "COST",
+            "ticker": "COST",
+            "company": "Costco Wholesale Corp",
+            "source": "Finviz",
+            "date": "2026-12-10",
+            "url": "https://finviz.com/quote.ashx?t=COST"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          }
+        ],
+        "key_events": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Broadcom Inc",
+            "title": "AVGO",
+            "ticker": "AVGO",
+            "company": "Broadcom Inc",
+            "source": "Finviz",
+            "date": "2026-12-09",
+            "url": "https://finviz.com/quote.ashx?t=AVGO"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "Costco Wholesale Corp",
+            "title": "COST",
+            "ticker": "COST",
+            "company": "Costco Wholesale Corp",
+            "source": "Finviz",
+            "date": "2026-12-10",
+            "url": "https://finviz.com/quote.ashx?t=COST"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          }
+        ]
+      },
+      "Commodities": {
+        "tone": "Supportive",
+        "bias": 0.412,
+        "confidence": 0.71,
+        "commentary": "Commodity tone is supportive, with supply dynamics still relevant. Bias +0.41, confidence 0.71. Primary flow source: FXStreet.",
+        "top_news": [
+          {
+            "title": "Gold: Recovery toward $5,000 expected in late 2027 - TD Securities",
+            "source": "FXStreet",
+            "date": "2026-12-08T07:27:25Z",
+            "url": "https://www.fxstreet.com/news/gold-recovery-toward-5-000-expected-in-late-2027-td-securities-202612080727",
+            "summary": "TD Securities strategists expect Gold to recover toward $5,000 per ounce in the latter part of 2027 as markets begin anticipating Federal Reserve rate cuts. Stabilizing Oil prices, easing inflation and contained wage growth are key conditions for the recovery."
+          },
+          {
+            "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+            "source": "Reuters",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+            "summary": ""
+          },
+          {
+            "title": "US in talks with Glencore and First Quantum to build copper smelter",
+            "source": "Financial Times",
+            "date": "2026-12-08T05:00:29Z",
+            "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+            "summary": "Washington seeks to expand domestic processing capacity to break China’s metals dominance"
+          }
+        ],
+        "score_details": [
+          {
+            "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+            "source": "Bloomberg",
+            "direction": 0.6,
+            "relevance": 1.1,
+            "score": 0.66,
+            "reason": "Short-term commodity price move ahead of a Fed event — reflects sensitivity of industrial metals to macro/rate risk and positioning, modestly bullish intraday signal."
+          },
+          {
+            "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+            "source": "Reuters",
+            "direction": -1.1,
+            "relevance": 1.5,
+            "score": -1.65,
+            "reason": "Market-moving oil narrative: ample supply/surplus concerns dominating even with regional shipping incidents — bearish for crude prices and energy risk premium."
+          },
+          {
+            "title": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks",
+            "source": "Bloomberg",
+            "direction": 0.5,
+            "relevance": 0.8,
+            "score": 0.4,
+            "reason": "Shipping-route disruptions and precautionary tanker movements increase short-term oil risk premium — a smaller bullish counter-signal against the prevailing surplus narrative."
+          },
+          {
+            "title": "Silver: Recovery toward $60 expected in late 2027 - TD Securities",
+            "source": "FXStreet",
+            "direction": 1.1,
+            "relevance": 1.4,
+            "score": 1.54,
+            "reason": "Broker medium-term bullish outlook citing ETF inflows and industrial demand — meaningful fundamental narrative for silver's multi-quarter trajectory."
+          },
+          {
+            "title": "Brent: Escalation risks undermine 2027 glut outlook - Rabobank",
+            "source": "FXStreet",
+            "direction": -0.6,
+            "relevance": 1.0,
+            "score": -0.6,
+            "reason": "Brent slipped below $90 reflecting recovered flows; Rabobank flags escalation risk as a caveat — overall mildly bearish near-term but with geopolitical upside risk."
+          },
+          {
+            "title": "Gold: Recovery toward $5,000 expected in late 2027 - TD Securities",
+            "source": "FXStreet",
+            "direction": 1.2,
+            "relevance": 1.5,
+            "score": 1.8,
+            "reason": "Analyst house long-term bullish call tied to Fed easing expectations — directly market-relevant for gold prices and positioning. Reflects macro liquidity / rate-cut narrative supportive of bullion."
+          },
+          {
+            "title": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy",
+            "source": "FXStreet",
+            "direction": 0.6,
+            "relevance": 0.9,
+            "score": 0.54,
+            "reason": "Near-term upside tied to USD moves and Fed risk positioning — short-term price action relevant but lower structural weight than multi-year forecasts."
+          },
+          {
+            "title": "US in talks with Glencore and First Quantum to build copper smelter",
+            "source": "Financial Times",
+            "direction": 1.0,
+            "relevance": 1.6,
+            "score": 1.6,
+            "reason": "Potential US investment in smelting is a structural supply-chain development for copper markets — increases strategic demand for concentrate/metal and reduces China concentration risk, a material medium-term bullish signal."
+          },
+          {
+            "title": "Gold traders seem noncommitted below $3,800 ahead of Wednesday's Fed rate decision",
+            "source": "FXStreet",
+            "direction": -0.4,
+            "relevance": 0.8,
+            "score": -0.32,
+            "reason": "Short-term consolidation and Fed-event caution dampen immediate upside — a neutral-to-slightly-negative intraday signal for gold positioning ahead of monetary policy."
+          },
+          {
+            "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+            "source": "EIA Today in Energy",
+            "direction": 0.2,
+            "relevance": 0.6,
+            "score": 0.12,
+            "reason": "Region-specific refining capacity information supports understanding of RBOB/distillate supply dynamics on the US West Coast — modestly constructive for regional fuel availability."
+          },
+          {
+            "title": "Natural gas generation set summer record as renewables gained market share",
+            "source": "EIA Today in Energy",
+            "direction": 0.8,
+            "relevance": 1.0,
+            "score": 0.8,
+            "reason": "Record natural-gas-fired power generation points to stronger demand for gas in peak seasons and underlines fuel-use resilience — constructive for natural gas fundamentals."
+          },
+          {
+            "title": "California is a large and changing fuel market",
+            "source": "EIA Today in Energy",
+            "direction": 0.1,
+            "relevance": 0.5,
+            "score": 0.05,
+            "reason": "Context on PADD 5 fuel demand/supply structure — informative for refined-products fundamentals but limited immediate market impact."
+          }
+        ],
+        "macro_calendar": [
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          },
+          {
+            "label": "US PPI",
+            "title": "US PPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-15",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          }
+        ],
+        "earnings_calendar": [],
+        "key_watchpoints": [
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          },
+          {
+            "label": "US PPI",
+            "title": "US PPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-15",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          }
+        ],
+        "key_events": [
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          },
+          {
+            "label": "US PPI",
+            "title": "US PPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-15",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          }
+        ]
+      },
+      "FX": {
+        "tone": "Mixed",
+        "bias": 0.014,
+        "confidence": 0.621,
+        "commentary": "Major currencies show mixed signals against the dollar, with no clean macro direction yet. Bias +0.01, confidence 0.62. Primary flow source: FXStreet.",
+        "top_news": [
+          {
+            "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike",
+            "source": "FXStreet",
+            "date": "2026-12-08T07:40:03Z",
+            "url": "https://www.fxstreet.com/news/united-states-dollar-index-holds-steady-near-10450-ahead-of-expected-fed-rate-hike-202612080740",
+            "summary": "The US Dollar Index (DXY), which measures the value of the US Dollar (USD) against six major currencies, is remaining steady after two days of losses and trading around 104.60 during European hours on Tuesday."
+          },
+          {
+            "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
+            "source": "Bloomberg",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-says-buy-dollar-dips-as-fx-positioning-remains-light",
+            "summary": ""
+          },
+          {
+            "title": "Euro: Consumption supports growth as wage pressures remain stable - Danske Bank",
+            "source": "FXStreet",
+            "date": "2026-12-08T09:08:43Z",
+            "url": "https://www.fxstreet.com/news/euro-consumption-supports-growth-as-wage-pressures-remain-stable-danske-bank-202612080908",
+            "summary": "Danske Research Team notes that private consumption supported Euro area growth in the third quarter, while wage growth remained steady without clear second-round effects from the energy shock. The Euro (EUR) rose towards 1.0870 against the US Dollar (USD) on M"
+          }
+        ],
+        "score_details": [
+          {
+            "title": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
+            "source": "Bloomberg",
+            "direction": 0.4,
+            "relevance": 1.3,
+            "score": 0.52,
+            "reason": "Policy tool to boost offshore CNH liquidity can strengthen yuan offshore appeal and alter EMFX and USD funding flows. Central-bank/market-structure change for an important USD pair (CNH/USD)."
+          },
+          {
+            "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
+            "source": "Bloomberg",
+            "direction": -0.6,
+            "relevance": 1.5,
+            "score": -0.9,
+            "reason": "Major bank recommendation to buy USD on dips highlights asymmetry supporting the dollar and light FX positioning — increases likelihood of USD strength and pressure on non-USD pairs."
+          },
+          {
+            "title": "Euro holds losses against Canadian Dollar as oil prices rebound",
+            "source": "FXStreet",
+            "direction": -0.3,
+            "relevance": 0.9,
+            "score": -0.27,
+            "reason": "Article explicitly links oil rebound to CAD strength (EUR/CAD down). Commodity-driven CAD strength has direct FX transmission (CADUSD) and is relevant to USD-centric commodity-currency flows."
+          },
+          {
+            "title": "Australian Dollar recovers as RBA doubts over adequacy of policy restrictiveness",
+            "source": "FXStreet",
+            "direction": 0.4,
+            "relevance": 1.2,
+            "score": 0.48,
+            "reason": "AUD recovers and RBA commentary on policy restrictiveness implies potential for further tightening or less-dovish stance — supportive for AUDUSD flows and relevant to commodity-linked FX."
+          },
+          {
+            "title": "Euro: Consumption supports growth as wage pressures remain stable - Danske Bank",
+            "source": "FXStreet",
+            "direction": 0.5,
+            "relevance": 1.6,
+            "score": 0.8,
+            "reason": "Direct EURUSD datapoint: Danske highlights private consumption supporting growth and EUR moving toward 1.0870 vs USD. ECB-area demand support is EUR-positive and relevant for USD-centric FX flows."
+          },
+          {
+            "title": "GBP/USD Price Forecast: Testing breakdown near 1.3000",
+            "source": "FXStreet",
+            "direction": -0.2,
+            "relevance": 0.6,
+            "score": -0.12,
+            "reason": "Technical price-forecast piece indicating downside pressure on GBPUSD around 1.3000. Relevance capped due to technical focus and lack of fresh macro catalyst."
+          },
+          {
+            "title": "ECB’s Lane: Eurozone growth to continue but at a moderate pace",
+            "source": "FXStreet",
+            "direction": 0.3,
+            "relevance": 1.4,
+            "score": 0.42,
+            "reason": "ECB senior official commentary is a medium-impact EUR driver. Moderate growth outlook is mildly EUR-supportive vs USD (helps risk in EUR) but not strongly hawkish."
+          },
+          {
+            "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike",
+            "source": "FXStreet",
+            "direction": -0.7,
+            "relevance": 1.6,
+            "score": -1.12,
+            "reason": "DXY holding firm into an expected Fed hike implies USD upside/continuation of USD-friendly positioning. USD strength is generally negative for non-USD FX crosses and global FX risk sentiment."
+          },
+          {
+            "title": "Euro holds recent gains near 1.0900 despite grim German factory data",
+            "source": "FXStreet",
+            "direction": 0.35,
+            "relevance": 1.2,
+            "score": 0.42,
+            "reason": "EURUSD resilience near 1.09 despite weak German IP points to continued demand/positioning in EUR, reinforcing EUR-support narrative versus USD."
+          },
+          {
+            "title": "-2.8%: Germany's Industrial Production falls faster-than-expected in October",
+            "source": "FXStreet",
+            "direction": -0.4,
+            "relevance": 1.2,
+            "score": -0.48,
+            "reason": "Material downside surprise in German IP is euro-negative and can cap EURUSD upside; important macro datapoint for EUR positioning."
+          },
+          {
+            "title": "USD/CAD Price Forecast: Holds above nine-day EMA near 1.4250",
+            "source": "FXStreet",
+            "direction": -0.25,
+            "relevance": 0.6,
+            "score": -0.15,
+            "reason": "USD/CAD technical/near-term bias shows USD strength vs CAD. Forecast/technical story has limited relevance but contributes to USD-centred positioning narrative."
+          },
+          {
+            "title": "Swiss Franc: Evidence of SNB intervention remains inconclusive - Commerzbank",
+            "source": "FXStreet",
+            "direction": 0.2,
+            "relevance": 1.2,
+            "score": 0.24,
+            "reason": "Potential SNB intervention is a central-bank FX event that can alter CHF flows and safe-haven dynamics. Evidence is inconclusive, so directional impact is small but relevance is material."
+          },
+          {
+            "title": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions",
+            "source": "FXStreet",
+            "direction": 0.5,
+            "relevance": 1.2,
+            "score": 0.6,
+            "reason": "NZDUSD strength after soft US NFP and ahead of RBNZ/Fed decisions signals USD softness in the short run and active positioning into central bank meetings — meaningful for USD-centric flows."
+          },
+          {
+            "title": "Euro: Recovery against US Dollar likely to remain limited - UOB",
+            "source": "FXStreet",
+            "direction": -0.25,
+            "relevance": 1.0,
+            "score": -0.25,
+            "reason": "Bank strategist note that EUR recovery may be limited — a cautionary view that caps near-term EURUSD upside. Relevant but not a primary market-moving call."
+          }
+        ],
+        "macro_calendar": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ],
+        "earnings_calendar": [],
+        "key_watchpoints": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ],
+        "key_events": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ]
+      },
+      "Rates": {
+        "tone": "Cautious",
+        "bias": -0.541,
+        "confidence": 0.69,
+        "commentary": "Rates remain cautious, with inflation and policy communication driving repricing risk. Bias -0.54, confidence 0.69. Primary flow source: CNBC.",
+        "top_news": [
+          {
+            "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+            "source": "CNBC",
+            "date": "2026-12-07T20:42:19Z",
+            "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+            "summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
+          },
+          {
+            "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+            "source": "CNBC",
+            "date": "2026-12-07T18:39:32Z",
+            "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+            "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting."
+          },
+          {
+            "title": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
+            "source": "Bloomberg",
+            "date": "2026-12-08T09:46:39Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
+            "summary": ""
+          }
+        ],
+        "score_details": [
+          {
+            "title": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
+            "source": "Bloomberg",
+            "direction": 1.0,
+            "relevance": 1.2,
+            "score": 1.2,
+            "reason": "Direct bond-market move: rally in JGBs implies falling yields (positive for bond prices). Serves as an important local counter-signal to global tightening — moderate-high relevance given demand-driven move in long-dated paper."
+          },
+          {
+            "title": "Swiss Franc languishes near 20-month lows hammered by monetary policy divergence",
+            "source": "FXStreet",
+            "direction": -0.5,
+            "relevance": 0.5,
+            "score": -0.25,
+            "reason": "FX-focused piece that references Fed rate expectations; useful as a corroborating signal for USD-driven Treasury yield pressure. Low relevance for pure rates but negative direction tied to anticipated Fed tightening."
+          },
+          {
+            "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+            "source": "CNBC",
+            "direction": -0.4,
+            "relevance": 0.5,
+            "score": -0.2,
+            "reason": "Geopolitical shock that could push oil prices/higher inflation expectations and therefore upward pressure on bond yields. Relevance is limited but non-negligible as an upside inflation/risk-premium driver."
+          },
+          {
+            "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+            "source": "CoinDesk",
+            "direction": -0.7,
+            "relevance": 1.2,
+            "score": -0.84,
+            "reason": "Focuses market attention on Fed projections for 2027 — the forward path (dot plot/projections) determines medium-term rates. Negative tilt as uncertainty on hikes/projections supports higher yields; relevance moderate-high given policy-focus."
+          },
+          {
+            "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+            "source": "CNBC",
+            "direction": -0.6,
+            "relevance": 1.0,
+            "score": -0.6,
+            "reason": "RBA decision keeps policy restrictive at a high level; pause limits immediate upside pressure but persistent inflation implies higher-for-longer local yields. Net negative for bond prices in the region and relevant for global rates via cross-market spillovers."
+          },
+          {
+            "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+            "source": "CNBC",
+            "direction": -1.0,
+            "relevance": 1.6,
+            "score": -1.6,
+            "reason": "Argues Fed faces a more difficult path after the hike — implies higher-for-longer or further tightening risk. This is a meaningful macro signal for persistent upward pressure on yields, so high relevance and negative direction for bonds."
+          },
+          {
+            "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+            "source": "CNBC",
+            "direction": -1.0,
+            "relevance": 1.5,
+            "score": -1.5,
+            "reason": "Clear, high-impact Fed tightening signal: a near-term rate hike is directly negative for bond prices (yields up). High relevance because it affects US Treasury yields and the broader global rates pricing."
+          }
+        ],
+        "macro_calendar": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ],
+        "earnings_calendar": [],
+        "key_watchpoints": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ],
+        "key_events": [
+          {
+            "label": "US Trade Balance",
+            "title": "US Trade Balance",
+            "ticker": "",
+            "company": "",
+            "source": "BEA",
+            "date": "2026-12-08",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Fed",
+            "title": "FOMC Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "Federal Reserve",
+            "date": "2026-12-09",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          },
+          {
+            "label": "CPI",
+            "title": "US CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "CPI",
+            "title": "US Core CPI",
+            "ticker": "",
+            "company": "",
+            "source": "BLS",
+            "date": "2026-12-10",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Euro Area Industrial Production",
+            "title": "Euro Area Industrial Production",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-15",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+          }
+        ]
+      },
+      "Crypto": {
+        "tone": "Mixed",
+        "bias": -0.033,
+        "confidence": 0.865,
+        "commentary": "Crypto tone is balanced, with supportive narratives competing against uncertainty. Bias -0.03, confidence 0.86. Primary flow source: CNBC.",
+        "top_news": [
+          {
+            "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+            "source": "CNBC",
+            "date": "2026-12-08T02:14:58Z",
+            "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+            "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny."
+          },
+          {
+            "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+            "source": "CoinDesk",
+            "date": "2026-12-07T16:47:27Z",
+            "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+            "summary": ""
+          },
+          {
+            "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
+            "source": "CoinDesk",
+            "date": "2026-12-07T17:02:30Z",
+            "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+            "summary": ""
+          }
+        ],
+        "score_details": [
+          {
+            "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+            "source": "CoinDesk",
+            "direction": -0.9,
+            "relevance": 1.0,
+            "score": -0.9,
+            "reason": "Protocol-level privacy/regulatory risk on Ethereum creates downside for ETH and associated DeFi activity; medium relevance across crypto markets."
+          },
+          {
+            "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+            "source": "CNBC",
+            "direction": -1.6,
+            "relevance": 1.6,
+            "score": -2.56,
+            "reason": "Very large on-chain transfers tied to quantum/encryption fears indicate risk-off behaviour and potential liquidity shifts; meaningful negative for market sentiment and execution risk."
+          },
+          {
+            "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+            "source": "CoinDesk",
+            "direction": 1.2,
+            "relevance": 1.4,
+            "score": 1.68,
+            "reason": "Protocol-level upgrade proposals directly address the driving technical fear (quantum/crypto), representing a constructive medium-term mitigant to market panic and reducing structural risk."
+          },
+          {
+            "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+            "source": "CoinDesk",
+            "direction": 0.6,
+            "relevance": 1.0,
+            "score": 0.6,
+            "reason": "Regulatory leadership confirmations can reduce policy uncertainty and bring clearer rulemaking cadence; modestly positive for market structure and institutional participation."
+          },
+          {
+            "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+            "source": "CNBC",
+            "direction": -1.0,
+            "relevance": 1.6,
+            "score": -1.6,
+            "reason": "High realized and implied volatility signals elevated tail-risk and reduced risk appetite across crypto markets; important market-wide negative for short-term sentiment and flows."
+          },
+          {
+            "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+            "source": "CoinDesk",
+            "direction": 1.1,
+            "relevance": 1.3,
+            "score": 1.43,
+            "reason": "Rapidly cheaper quantum-safe transaction options remove a practical barrier and reduce a key technical risk vector; positive for user confidence and on-chain activity."
+          },
+          {
+            "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
+            "source": "CoinDesk",
+            "direction": 1.4,
+            "relevance": 1.6,
+            "score": 2.24,
+            "reason": "Major institutional adoption of USDC for exchange collateral is a strong structural positive for crypto market plumbing, liquidity and regulatory normalization; high relevance."
+          },
+          {
+            "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+            "source": "CoinDesk",
+            "direction": -1.5,
+            "relevance": 1.6,
+            "score": -2.4,
+            "reason": "Widespread forced selling and record liquidations amplify downward momentum and indicate leverage-driven price moves; strong negative impact on short-term crypto prices."
+          },
+          {
+            "title": "XRP Ledger tests quantum-safe security without restarting its network",
+            "source": "CoinDesk",
+            "direction": 0.8,
+            "relevance": 0.8,
+            "score": 0.64,
+            "reason": "An example of an implemented quantum-safe test on a live ledger; supportive technical development but narrower in market scope (altcoin-specific mitigant)."
+          },
+          {
+            "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+            "source": "CoinDesk",
+            "direction": 0.6,
+            "relevance": 0.9,
+            "score": 0.54,
+            "reason": "Government/industry coordination to pause risky encryption work reduces the immediate escalation risk from AI-driven cryptographic breaks; a modest positive signal for market stability."
+          }
+        ],
+        "macro_calendar": [],
+        "earnings_calendar": [],
+        "key_watchpoints": [],
+        "key_events": []
+      }
+    }
+  },
+  "top_ideas": {
+    "methodology": {
+      "final": {
+        "tech_weight": 0.75,
+        "fund_weight": 0.25
+      },
+      "technical_source": "setup_score",
+      "direction_source": "setup_direction",
+      "no_event_tilt": true
+    },
+    "top_long": [
+      {
+        "symbol": "CC",
+        "name": "Cocoa",
+        "asset_class": "Commodities",
+        "setup": "Trend Resumption",
+        "setup_status": "Developing",
+        "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: fib_0.382",
+        "score": 63.9,
+        "setup_score": 63.9,
+        "ret_20d_pct": 4.91,
+        "side": "LONG",
+        "tech_score": 0.639,
+        "fund_support": 0.64626,
+        "macro_alignment": 0.64626,
+        "final_score": 0.640815,
+        "rationale": "Trend Resumption: Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: fib_0.382. Broader commodities tone is supportive."
+      },
+      {
+        "symbol": "VIX",
+        "name": "VIX Index",
+        "asset_class": "Equities",
+        "setup": "Pullback to Support",
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: ma200/swing_high, swing_low/120d_low",
+        "score": 77.5,
+        "setup_score": 77.5,
+        "ret_20d_pct": 10.19,
+        "side": "LONG",
+        "tech_score": 0.775,
+        "fund_support": 0.04849999999999999,
+        "macro_alignment": 0.04849999999999999,
+        "final_score": 0.593375,
+        "rationale": "Volatility setup with risk-off implications."
+      },
+      {
+        "symbol": "DAX",
+        "name": "DAX",
+        "asset_class": "Equities",
+        "setup": "Pullback to Support",
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma50, swing_high/swing_low",
+        "score": 70.4,
+        "setup_score": 70.4,
+        "ret_20d_pct": -2.15,
+        "side": "LONG",
+        "tech_score": 0.7040000000000001,
+        "fund_support": 0.04849999999999999,
+        "macro_alignment": 0.04849999999999999,
+        "final_score": 0.540125,
+        "rationale": "Pullback to Support: Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma50, swing_high/swing_low. Broader equities tone is cautious."
+      }
+    ],
+    "top_short": [
+      {
+        "symbol": "RTY",
+        "name": "Russell 2000",
+        "asset_class": "Equities",
+        "setup": "Rally to Resistance",
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/swing_high, swing_low/swing_high",
+        "score": -76.2,
+        "setup_score": 76.2,
+        "ret_20d_pct": -1.14,
+        "side": "SHORT",
+        "tech_score": 0.762,
+        "fund_support": 0.9515,
+        "macro_alignment": 0.9515,
+        "final_score": 0.809375,
+        "rationale": "Rally to Resistance: Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/swing_high, swing_low/swing_high. Broader equities tone is cautious."
+      },
+      {
+        "symbol": "NIY",
+        "name": "Nikkei 225",
+        "asset_class": "Equities",
+        "setup": "Rally to Resistance",
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low",
+        "score": -70.5,
+        "setup_score": 70.5,
+        "ret_20d_pct": 1.43,
+        "side": "SHORT",
+        "tech_score": 0.705,
+        "fund_support": 0.9515,
+        "macro_alignment": 0.9515,
+        "final_score": 0.7666249999999999,
+        "rationale": "Rally to Resistance: Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/swing_low. Broader equities tone is cautious."
+      },
+      {
+        "symbol": "NG",
+        "name": "Natural Gas",
+        "asset_class": "Commodities",
+        "setup": "Trend Resumption",
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.382",
+        "score": -90.1,
+        "setup_score": 90.1,
+        "ret_20d_pct": 4.82,
+        "side": "SHORT",
+        "tech_score": 0.9009999999999999,
+        "fund_support": 0.35374000000000005,
+        "macro_alignment": 0.35374000000000005,
+        "final_score": 0.764185,
+        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.382. Broader commodities tone is supportive."
+      }
+    ]
+  },
+  "event_calendar": [
+    {
+      "date": "2026-12-08",
+      "type": "Macro",
+      "title": "US Trade Balance",
+      "country": "US",
+      "importance": "medium",
+      "markets": [
+        "FX",
+        "Rates",
+        "Equities"
+      ],
+      "source": "BEA",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_TRADE_BALANCE",
+      "source_family": "BEA",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BEA"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Earnings",
+      "title": "AVGO",
+      "ticker": "AVGO",
+      "company": "Broadcom Inc",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Equities"
+      ],
+      "source": "Finviz",
+      "url": "https://finviz.com/quote.ashx?t=AVGO",
+      "sources": [
+        "Finviz"
+      ],
+      "urls": [
+        "https://finviz.com/quote.ashx?t=AVGO"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Macro",
+      "title": "FOMC Rate Decision",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities",
+        "Commodities"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "event_key": "FOMC_RATE_DECISION",
+      "source_family": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "urls": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Earnings",
+      "title": "COST",
+      "ticker": "COST",
+      "company": "Costco Wholesale Corp",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Equities"
+      ],
+      "source": "Finviz",
+      "url": "https://finviz.com/quote.ashx?t=COST",
+      "sources": [
+        "Finviz"
+      ],
+      "urls": [
+        "https://finviz.com/quote.ashx?t=COST"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Macro",
+      "title": "US CPI",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BLS",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_CPI",
+      "source_family": "BLS",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BLS"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Macro",
+      "title": "US Core CPI",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BLS",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_CORE_CPI",
+      "source_family": "BLS",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BLS"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Earnings",
+      "title": "ORCL",
+      "ticker": "ORCL",
+      "company": "Oracle Corp",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Equities"
+      ],
+      "source": "Finviz",
+      "url": "https://finviz.com/quote.ashx?t=ORCL",
+      "sources": [
+        "Finviz"
+      ],
+      "urls": [
+        "https://finviz.com/quote.ashx?t=ORCL"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Macro",
+      "title": "Euro Area Industrial Production",
+      "country": "Euro Area",
+      "importance": "medium",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities",
+        "Commodities"
+      ],
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "event_key": "EA_INDUSTRIAL_PRODUCTION",
+      "source_family": "Eurostat",
+      "scheduler_source": "Eurostat eventsJson",
+      "provider_title": "Industrial production",
+      "sources": [
+        "Eurostat"
+      ],
+      "urls": [
+        "https://ec.europa.eu/eurostat/news/release-calendar"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Macro",
+      "title": "US PPI",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities",
+        "Commodities"
+      ],
+      "source": "BLS",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_PPI",
+      "source_family": "BLS",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BLS"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    }
+  ]
+}
