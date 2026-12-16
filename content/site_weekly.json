@@ -1,42 +1,72 @@
 {
-  "asof": "2026-12-13",
-  "week_id": "2026-W50",
+  "asof": "2026-12-16",
+  "week_id": "2026-W51",
   "technical_overview": {
     "by_symbol": {
       "ES": {
         "symbol": "ES",
         "name": "S&P 500",
         "asset_class": "Equities",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Trend Resumption",
+        "score": -85.1,
         "trend_score": -4.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -7.18,
-        "ret_60d_pct": -8.28,
-        "exhaustion": "Oversold (31)"
+        "direction": "Short",
+        "setup_score": 85.1,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/20d_low, swing_low/fib_0.500",
+        "ret_20d_pct": -7.27,
+        "ret_60d_pct": -11.94,
+        "exhaustion": "Oversold (24)"
       },
       "NQ": {
         "symbol": "NQ",
         "name": "Nasdaq 100",
         "asset_class": "Equities",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Trend Resumption",
+        "score": -89.5,
         "trend_score": -4.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -7.26,
-        "ret_60d_pct": -11.5,
-        "exhaustion": "Neutral- (38)"
+        "direction": "Short",
+        "setup_score": 89.5,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/swing_high, swing_low/swing_high",
+        "ret_20d_pct": -5.64,
+        "ret_60d_pct": -16.37,
+        "exhaustion": "Oversold (34)"
       },
       "RTY": {
         "symbol": "RTY",
         "name": "Russell 2000",
         "asset_class": "Equities",
+        "setup": "Trend Resumption",
+        "score": -82.9,
+        "trend_score": -4.0,
+        "direction": "Short",
+        "setup_score": 82.9,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: fib_0.786/swing_low",
+        "ret_20d_pct": -5.95,
+        "ret_60d_pct": -10.69,
+        "exhaustion": "Oversold (27)"
+      },
+      "DAX": {
+        "symbol": "DAX",
+        "name": "DAX",
+        "asset_class": "Equities",
+        "setup": "Trend Resumption",
+        "score": -73.3,
+        "trend_score": -4.0,
+        "direction": "Short",
+        "setup_score": 73.3,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/swing_high",
+        "ret_20d_pct": -3.21,
+        "ret_60d_pct": -2.43,
+        "exhaustion": "Neutral- (37)"
+      },
+      "NIY": {
+        "symbol": "NIY",
+        "name": "Nikkei 225",
+        "asset_class": "Equities",
         "setup": "No Clear Setup",
         "score": 0.0,
         "trend_score": -4.0,
@@ -44,69 +74,39 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -5.73,
-        "ret_60d_pct": -8.65,
-        "exhaustion": "Oversold (34)"
-      },
-      "DAX": {
-        "symbol": "DAX",
-        "name": "DAX",
-        "asset_class": "Equities",
-        "setup": "Rally to Resistance",
-        "score": -71.7,
-        "trend_score": -4.0,
-        "direction": "Short",
-        "setup_score": 71.7,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_low/swing_high, ma50/swing_high",
-        "ret_20d_pct": -5.78,
-        "ret_60d_pct": -0.78,
-        "exhaustion": "Neutral- (41)"
-      },
-      "NIY": {
-        "symbol": "NIY",
-        "name": "Nikkei 225",
-        "asset_class": "Equities",
-        "setup": "Rally to Resistance",
-        "score": -74.3,
-        "trend_score": -4.0,
-        "direction": "Short",
-        "setup_score": 74.3,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: fib_0.500/swing_high, swing_high/swing_low",
-        "ret_20d_pct": -4.59,
-        "ret_60d_pct": -9.9,
-        "exhaustion": "Neutral- (41)"
+        "ret_20d_pct": -2.83,
+        "ret_60d_pct": -13.36,
+        "exhaustion": "Neutral- (38)"
       },
       "VIX": {
         "symbol": "VIX",
         "name": "VIX Index",
         "asset_class": "Equities",
-        "setup": "Pullback to Support",
-        "score": 76.6,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": 4.0,
-        "direction": "Long",
-        "setup_score": 76.6,
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma200, swing_low/120d_low",
-        "ret_20d_pct": 24.33,
-        "ret_60d_pct": 50.58,
-        "exhaustion": "Neutral+ (52)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 10.87,
+        "ret_60d_pct": 70.81,
+        "exhaustion": "Neutral+ (56)"
       },
       "CL": {
         "symbol": "CL",
         "name": "WTI Crude",
         "asset_class": "Commodities",
         "setup": "Trend Resumption",
-        "score": -74.4,
+        "score": -73.7,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 74.4,
-        "setup_status": "Triggered",
+        "setup_score": 73.7,
+        "setup_status": "Developing",
         "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low, swing_high/swing_low",
-        "ret_20d_pct": -12.0,
-        "ret_60d_pct": -17.75,
-        "exhaustion": "Oversold (25)"
+        "ret_20d_pct": -10.22,
+        "ret_60d_pct": -14.67,
+        "exhaustion": "Oversold (23)"
       },
       "RB": {
         "symbol": "RB",
@@ -119,39 +119,39 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -10.82,
-        "ret_60d_pct": -24.29,
-        "exhaustion": "Oversold (24)"
+        "ret_20d_pct": -7.97,
+        "ret_60d_pct": -24.52,
+        "exhaustion": "Oversold (22)"
       },
       "NG": {
         "symbol": "NG",
         "name": "Natural Gas",
         "asset_class": "Commodities",
-        "setup": "Failed Breakout",
-        "score": -64.6,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": 2.0,
-        "direction": "Short",
-        "setup_score": 64.6,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high/ma200, swing_low/swing_high",
-        "ret_20d_pct": 7.45,
-        "ret_60d_pct": 2.13,
-        "exhaustion": "Neutral+ (65)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": 11.51,
+        "ret_60d_pct": 1.34,
+        "exhaustion": "Neutral+ (59)"
       },
       "HG": {
         "symbol": "HG",
         "name": "Copper",
         "asset_class": "Commodities",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Failed Breakdown",
+        "score": 47.4,
         "trend_score": -4.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -13.19,
-        "ret_60d_pct": -19.26,
-        "exhaustion": "Oversold (25)"
+        "direction": "Long",
+        "setup_score": 47.4,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
+        "ret_20d_pct": -12.9,
+        "ret_60d_pct": -22.63,
+        "exhaustion": "Oversold (21)"
       },
       "GC": {
         "symbol": "GC",
@@ -164,9 +164,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -4.36,
-        "ret_60d_pct": -15.53,
-        "exhaustion": "Neutral- (40)"
+        "ret_20d_pct": -3.7,
+        "ret_60d_pct": -15.36,
+        "exhaustion": "Neutral- (41)"
       },
       "SI": {
         "symbol": "SI",
@@ -179,39 +179,39 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -14.48,
-        "ret_60d_pct": -35.22,
-        "exhaustion": "Oversold (33)"
+        "ret_20d_pct": -9.35,
+        "ret_60d_pct": -36.04,
+        "exhaustion": "Oversold (34)"
       },
       "ZC": {
         "symbol": "ZC",
         "name": "Corn",
         "asset_class": "Commodities",
         "setup": "Trend Resumption",
-        "score": -79.0,
+        "score": -81.8,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 79.0,
-        "setup_status": "Triggered",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/20d_low, swing_low",
-        "ret_20d_pct": -2.42,
-        "ret_60d_pct": -18.57,
-        "exhaustion": "Oversold (27)"
+        "setup_score": 81.8,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low, swing_low",
+        "ret_20d_pct": -3.79,
+        "ret_60d_pct": -20.51,
+        "exhaustion": "Oversold (28)"
       },
       "ZW": {
         "symbol": "ZW",
         "name": "Wheat",
         "asset_class": "Commodities",
         "setup": "Trend Resumption",
-        "score": -76.4,
+        "score": -72.5,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 76.4,
-        "setup_status": "Triggered",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: 20d_low/60d_low",
-        "ret_20d_pct": -6.47,
-        "ret_60d_pct": -24.82,
-        "exhaustion": "Extreme OS (18)"
+        "setup_score": 72.5,
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/swing_high",
+        "ret_20d_pct": -6.48,
+        "ret_60d_pct": -24.46,
+        "exhaustion": "Oversold (22)"
       },
       "ZS": {
         "symbol": "ZS",
@@ -219,14 +219,14 @@
         "asset_class": "Commodities",
         "setup": "No Clear Setup",
         "score": 0.0,
-        "trend_score": 2.0,
+        "trend_score": 0.0,
         "direction": "Neutral",
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 3.71,
-        "ret_60d_pct": -5.32,
-        "exhaustion": "Neutral+ (58)"
+        "ret_20d_pct": 0.94,
+        "ret_60d_pct": -7.67,
+        "exhaustion": "Neutral- (44)"
       },
       "SB": {
         "symbol": "SB",
@@ -239,23 +239,23 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -3.57,
-        "ret_60d_pct": -4.09,
-        "exhaustion": "Oversold (35)"
+        "ret_20d_pct": -3.59,
+        "ret_60d_pct": -5.11,
+        "exhaustion": "Oversold (34)"
       },
       "KC": {
         "symbol": "KC",
         "name": "Coffee",
         "asset_class": "Commodities",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Rally to Resistance",
+        "score": -71.8,
         "trend_score": -2.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -0.53,
-        "ret_60d_pct": 0.81,
+        "direction": "Short",
+        "setup_score": 71.8,
+        "setup_status": "Reversing",
+        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: swing_high/ma200",
+        "ret_20d_pct": -0.8,
+        "ret_60d_pct": 0.7,
         "exhaustion": "Neutral- (47)"
       },
       "CC": {
@@ -269,54 +269,54 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -0.77,
-        "ret_60d_pct": -12.56,
-        "exhaustion": "Neutral- (38)"
+        "ret_20d_pct": -0.19,
+        "ret_60d_pct": -5.5,
+        "exhaustion": "Neutral- (40)"
       },
       "CT": {
         "symbol": "CT",
         "name": "Cotton",
         "asset_class": "Commodities",
-        "setup": "Failed Breakout",
-        "score": -55.4,
+        "setup": "Overbought Confluence",
+        "score": -68.8,
         "trend_score": 4.0,
         "direction": "Short",
-        "setup_score": 55.4,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high, fib_0.786",
-        "ret_20d_pct": 11.97,
-        "ret_60d_pct": 7.23,
-        "exhaustion": "Extreme OB (85)"
+        "setup_score": 68.8,
+        "setup_status": "Early",
+        "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: fib_0.500, 20d_high/60d_high",
+        "ret_20d_pct": 11.52,
+        "ret_60d_pct": 4.47,
+        "exhaustion": "Overbought (74)"
       },
       "LE": {
         "symbol": "LE",
         "name": "Live Cattle",
         "asset_class": "Commodities",
-        "setup": "Failed Breakdown",
-        "score": 57.9,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": -4.0,
-        "direction": "Long",
-        "setup_score": 57.9,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: fib_0.786/20d_low, swing_low/60d_low",
-        "ret_20d_pct": -1.63,
-        "ret_60d_pct": -0.43,
-        "exhaustion": "Oversold (32)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -1.85,
+        "ret_60d_pct": -2.69,
+        "exhaustion": "Neutral- (35)"
       },
       "GF": {
         "symbol": "GF",
         "name": "Feeder Cattle",
         "asset_class": "Commodities",
         "setup": "Trend Resumption",
-        "score": -87.6,
-        "trend_score": -2.0,
+        "score": -87.5,
+        "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 87.6,
+        "setup_score": 87.5,
         "setup_status": "Developing",
         "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/fib_0.500",
-        "ret_20d_pct": -3.23,
-        "ret_60d_pct": 2.28,
-        "exhaustion": "Neutral- (36)"
+        "ret_20d_pct": -3.99,
+        "ret_60d_pct": -0.42,
+        "exhaustion": "Oversold (35)"
       },
       "HE": {
         "symbol": "HE",
@@ -324,104 +324,104 @@
         "asset_class": "Commodities",
         "setup": "No Clear Setup",
         "score": 0.0,
-        "trend_score": -2.0,
+        "trend_score": -4.0,
         "direction": "Neutral",
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 0.63,
-        "ret_60d_pct": -20.27,
-        "exhaustion": "Neutral- (48)"
+        "ret_20d_pct": -1.61,
+        "ret_60d_pct": -22.73,
+        "exhaustion": "Neutral- (42)"
       },
       "DX": {
         "symbol": "DX",
         "name": "DX",
         "asset_class": "FX",
         "setup": "Failed Breakout",
-        "score": -53.9,
+        "score": -39.6,
         "trend_score": 4.0,
         "direction": "Short",
-        "setup_score": 53.9,
+        "setup_score": 39.6,
         "setup_status": "Confirmed",
         "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
-        "ret_20d_pct": 2.11,
-        "ret_60d_pct": 5.58,
-        "exhaustion": "Overbought (79)"
+        "ret_20d_pct": 2.18,
+        "ret_60d_pct": 5.2,
+        "exhaustion": "Extreme OB (81)"
       },
       "EURUSD": {
         "symbol": "EURUSD",
         "name": "EURUSD",
         "asset_class": "FX",
         "setup": "Trend Resumption",
-        "score": -74.0,
+        "score": -70.7,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 74.0,
+        "setup_score": 70.7,
         "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low",
-        "ret_20d_pct": -2.16,
-        "ret_60d_pct": -6.09,
-        "exhaustion": "Oversold (23)"
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low",
+        "ret_20d_pct": -2.13,
+        "ret_60d_pct": -5.63,
+        "exhaustion": "Oversold (22)"
       },
       "GBPUSD": {
         "symbol": "GBPUSD",
         "name": "GBPUSD",
         "asset_class": "FX",
-        "setup": "Trend Resumption",
-        "score": -71.3,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": -4.0,
-        "direction": "Short",
-        "setup_score": 71.3,
-        "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low",
-        "ret_20d_pct": -2.21,
-        "ret_60d_pct": -3.54,
-        "exhaustion": "Oversold (23)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -2.6,
+        "ret_60d_pct": -3.27,
+        "exhaustion": "Extreme OS (18)"
       },
       "AUDUSD": {
         "symbol": "AUDUSD",
         "name": "AUDUSD",
         "asset_class": "FX",
-        "setup": "Failed Breakdown",
-        "score": 51.8,
+        "setup": "No Clear Setup",
+        "score": 0.0,
         "trend_score": -4.0,
-        "direction": "Long",
-        "setup_score": 51.8,
-        "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
-        "ret_20d_pct": -3.66,
-        "ret_60d_pct": -8.4,
-        "exhaustion": "Extreme OS (20)"
+        "direction": "Neutral",
+        "setup_score": 0.0,
+        "setup_status": "Inactive",
+        "setup_reasons": "No setup currently meets the detection rules",
+        "ret_20d_pct": -4.48,
+        "ret_60d_pct": -8.87,
+        "exhaustion": "Extreme OS (14)"
       },
       "CADUSD": {
         "symbol": "CADUSD",
         "name": "CADUSD",
         "asset_class": "FX",
         "setup": "Trend Resumption",
-        "score": -83.0,
+        "score": -84.5,
         "trend_score": -4.0,
         "direction": "Short",
-        "setup_score": 83.0,
+        "setup_score": 84.5,
         "setup_status": "Developing",
         "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: swing_high",
-        "ret_20d_pct": -0.8,
-        "ret_60d_pct": -2.83,
-        "exhaustion": "Oversold (28)"
+        "ret_20d_pct": -0.79,
+        "ret_60d_pct": -2.4,
+        "exhaustion": "Extreme OS (22)"
       },
       "JPYUSD": {
         "symbol": "JPYUSD",
         "name": "JPYUSD",
         "asset_class": "FX",
         "setup": "Failed Breakdown",
-        "score": 56.7,
+        "score": 44.3,
         "trend_score": -4.0,
         "direction": "Long",
-        "setup_score": 56.7,
+        "setup_score": 44.3,
         "setup_status": "Confirmed",
-        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_low/swing_high",
-        "ret_20d_pct": -1.05,
-        "ret_60d_pct": -2.87,
-        "exhaustion": "Extreme OS (25)"
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high, swing_high",
+        "ret_20d_pct": -1.69,
+        "ret_60d_pct": -2.35,
+        "exhaustion": "Extreme OS (21)"
       },
       "ZB": {
         "symbol": "ZB",
@@ -434,23 +434,23 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 2.31,
-        "ret_60d_pct": 0.76,
-        "exhaustion": "Overbought (66)"
+        "ret_20d_pct": 3.12,
+        "ret_60d_pct": 1.17,
+        "exhaustion": "Overbought (69)"
       },
       "BTP": {
         "symbol": "BTP",
         "name": "Italy BTP",
         "asset_class": "Rates",
-        "setup": "No Clear Setup",
-        "score": 0.0,
+        "setup": "Failed Breakout",
+        "score": -59.3,
         "trend_score": 4.0,
-        "direction": "Neutral",
-        "setup_score": 0.0,
-        "setup_status": "Inactive",
-        "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 2.36,
-        "ret_60d_pct": 3.0,
+        "direction": "Short",
+        "setup_score": 59.3,
+        "setup_status": "Confirmed",
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high, swing_high/swing_low",
+        "ret_20d_pct": 2.48,
+        "ret_60d_pct": 3.26,
         "exhaustion": "Extreme OB (81)"
       },
       "GBL": {
@@ -464,9 +464,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": 2.13,
-        "ret_60d_pct": 3.48,
-        "exhaustion": "Overbought (79)"
+        "ret_20d_pct": 2.2,
+        "ret_60d_pct": 3.65,
+        "exhaustion": "Extreme OB (80)"
       },
       "MBT": {
         "symbol": "MBT",
@@ -479,9 +479,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -36.88,
-        "ret_60d_pct": -38.98,
-        "exhaustion": "Extreme OS (15)"
+        "ret_20d_pct": -36.49,
+        "ret_60d_pct": -40.86,
+        "exhaustion": "Extreme OS (14)"
       },
       "MET": {
         "symbol": "MET",
@@ -494,9 +494,9 @@
         "setup_score": 0.0,
         "setup_status": "Inactive",
         "setup_reasons": "No setup currently meets the detection rules",
-        "ret_20d_pct": -30.29,
-        "ret_60d_pct": -41.01,
-        "exhaustion": "Extreme OS (18)"
+        "ret_20d_pct": -30.48,
+        "ret_60d_pct": -43.18,
+        "exhaustion": "Extreme OS (17)"
       }
     },
     "by_asset_class": {
@@ -509,10 +509,10 @@
       },
       "Commodities": {
         "n": 16,
-        "avg_score": -2.125,
-        "bullish": 3,
+        "avg_score": -2.5,
+        "bullish": 2,
         "bearish": 13,
-        "text": "Breadth is defensive: avg score -2.12, bullish 3/16, bearish 13/16."
+        "text": "Breadth is defensive: avg score -2.50, bullish 2/16, bearish 13/16."
       },
       "FX": {
         "n": 5,
@@ -541,147 +541,170 @@
     "by_asset_class": {
       "Equities": {
         "tone": "Cautious",
-        "bias": -0.771,
-        "confidence": 0.747,
-        "commentary": "Equity tone is cautious, with macro uncertainty limiting broad participation. Bias -0.77, confidence 0.75. Primary flow source: CNBC.",
+        "bias": -1.0,
+        "confidence": 0.902,
+        "commentary": "Equity tone is cautious, with macro uncertainty limiting broad participation. Bias -1.00, confidence 0.90. Primary flow source: Bloomberg.",
         "top_news": [
           {
-            "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-            "source": "CNBC",
-            "date": "2026-12-12T15:33:14Z",
-            "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-            "summary": "We trimmed a number of trim positions and selectively bought the dip in other names."
-          },
-          {
-            "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+            "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
             "source": "Bloomberg",
-            "date": "2026-12-13T08:28:33Z",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+            "date": "2026-12-16T07:06:38Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
             "summary": ""
           },
           {
-            "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
-            "source": "WSJ",
-            "date": "2026-12-13T08:28:33Z",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026",
+            "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
+            "source": "Bloomberg",
+            "date": "2026-12-16T07:06:38Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+            "summary": ""
+          },
+          {
+            "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
+            "source": "Reuters",
+            "date": "2026-12-16T07:06:38Z",
+            "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
             "summary": ""
           }
         ],
         "score_details": [
           {
-            "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
-            "source": "WSJ",
-            "direction": -1.0,
-            "relevance": 1.3,
-            "score": -1.3,
-            "reason": "The weekly decline indicates a weak broader market backdrop despite a Nasdaq rebound."
-          },
-          {
-            "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-            "source": "Reuters",
-            "direction": 1.0,
-            "relevance": 1.2,
-            "score": 1.2,
-            "reason": "A pause in technology selling and lower oil supported a broad-index rebound, a counterpoint to the weak week."
-          },
-          {
-            "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
-            "source": "WSJ",
-            "direction": -0.6,
-            "relevance": 1.2,
-            "score": -0.72,
-            "reason": "Exceptional value outperformance signals pressure on growth-stock leadership, though relative performance alone does not establish a broad-market decline."
-          },
-          {
-            "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+            "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
             "source": "Bloomberg",
-            "direction": -1.1,
-            "relevance": 1.2,
-            "score": -1.32,
-            "reason": "Falling bank shares point to weakness beyond technology and raise broader market concerns."
+            "direction": -1.7,
+            "relevance": 1.6,
+            "score": -2.72,
+            "reason": "A reversal in AI leadership is weighing on global equities and threatening the year's gains."
           },
           {
-            "title": "BofA says 4 of 10 bear-market warning signs are flashing red: Chart of the Day",
-            "source": "Yahoo Finance",
-            "direction": -0.7,
-            "relevance": 0.8,
-            "score": -0.56,
-            "reason": "Bear-market indicators reinforce caution, although the headline does not establish that a bear market is underway."
+            "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
+            "source": "Bloomberg",
+            "direction": -1.5,
+            "relevance": 1.6,
+            "score": -2.4,
+            "reason": "Persistent selling combines Fed worries with weakening confidence in AI leadership."
           },
           {
-            "title": "Wall St Week Ahead Investors seek balm in tech earnings after bruising week",
+            "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
             "source": "Reuters",
-            "direction": -0.6,
-            "relevance": 1.0,
-            "score": -0.6,
-            "reason": "A bruising week leaves investors looking to technology earnings for reassurance, highlighting fragile confidence in market leadership."
-          },
-          {
-            "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-            "source": "CNBC",
             "direction": -1.4,
             "relevance": 1.5,
             "score": -2.1,
-            "reason": "AI financing concerns and a hawkish Fed are pressuring market leadership and broad risk sentiment."
+            "reason": "AI and US rate concerns are transmitting the equity risk-off mood across Asia."
+          },
+          {
+            "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+            "source": "WSJ",
+            "direction": -1.4,
+            "relevance": 1.4,
+            "score": -1.96,
+            "reason": "Fed fears are pressuring the broad market, with the Dow surrendering its annual gains."
+          },
+          {
+            "title": "Oracle jumps but US stocks close down as energy shares weigh",
+            "source": "Reuters",
+            "direction": -1.0,
+            "relevance": 1.3,
+            "score": -1.3,
+            "reason": "The broad market closed lower despite Oracle's rally, indicating weak breadth."
+          },
+          {
+            "title": "Trading Day: S&P 500 posts lowest close since April",
+            "source": "Reuters",
+            "direction": -1.2,
+            "relevance": 1.3,
+            "score": -1.56,
+            "reason": "The S&P 500's lowest close since April reinforces the weak broad-market regime."
+          },
+          {
+            "title": "Australian shares slide to 3-week low as Westpac warning rattles banks",
+            "source": "Reuters",
+            "direction": -0.9,
+            "relevance": 1.0,
+            "score": -0.9,
+            "reason": "A bank-sector warning adds a regional source of equity weakness."
+          },
+          {
+            "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026",
+            "source": "CNBC",
+            "direction": 0.7,
+            "relevance": 0.9,
+            "score": 0.63,
+            "reason": "Rising futures suggest a near-term rebound, though the index remains under pressure for the year."
+          },
+          {
+            "title": "Nvidia stock halves from October’s record high",
+            "source": "Financial Times",
+            "direction": -1.5,
+            "relevance": 1.4,
+            "score": -2.1,
+            "reason": "The AI bellwether's steep loss illustrates a market-wide reversal in AI leadership."
+          },
+          {
+            "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+            "source": "Financial Times",
+            "direction": -1.2,
+            "relevance": 1.2,
+            "score": -1.44,
+            "reason": "Abandoned deals highlight export restrictions as a headwind to the broader AI investment theme."
+          },
+          {
+            "title": "How falling oil prices can take pressure off the Fed and help stocks",
+            "source": "CNBC",
+            "direction": 0.7,
+            "relevance": 0.8,
+            "score": 0.56,
+            "reason": "Lower oil prices could ease inflation and Fed pressure on equities, a counterpoint to prevailing rate fears."
           }
         ],
         "macro_calendar": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
             "ticker": "",
             "company": "",
             "source": "Eurostat",
-            "date": "2026-12-15",
+            "date": "2026-12-17",
             "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ],
         "earnings_calendar": [
-          {
-            "label": "Oracle Corp",
-            "title": "ORCL",
-            "ticker": "ORCL",
-            "company": "Oracle Corp",
-            "source": "Finviz",
-            "date": "2026-12-14",
-            "url": "https://finviz.com/quote.ashx?t=ORCL"
-          },
           {
             "label": "Micron Technology Inc",
             "title": "MU",
@@ -694,654 +717,574 @@
         ],
         "key_watchpoints": [
           {
-            "label": "Oracle Corp",
-            "title": "ORCL",
-            "ticker": "ORCL",
-            "company": "Oracle Corp",
-            "source": "Finviz",
-            "date": "2026-12-14",
-            "url": "https://finviz.com/quote.ashx?t=ORCL"
-          },
-          {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Micron Technology Inc",
+            "title": "MU",
+            "ticker": "MU",
+            "company": "Micron Technology Inc",
+            "source": "Finviz",
+            "date": "2026-12-17",
+            "url": "https://finviz.com/quote.ashx?t=MU"
+          },
+          {
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
           }
         ],
         "key_events": [
           {
-            "label": "Oracle Corp",
-            "title": "ORCL",
-            "ticker": "ORCL",
-            "company": "Oracle Corp",
-            "source": "Finviz",
-            "date": "2026-12-14",
-            "url": "https://finviz.com/quote.ashx?t=ORCL"
-          },
-          {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+          },
+          {
+            "label": "Micron Technology Inc",
+            "title": "MU",
+            "ticker": "MU",
+            "company": "Micron Technology Inc",
+            "source": "Finviz",
+            "date": "2026-12-17",
+            "url": "https://finviz.com/quote.ashx?t=MU"
+          },
+          {
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
           }
         ]
       },
       "Commodities": {
-        "tone": "Supportive",
-        "bias": 0.408,
-        "confidence": 0.764,
-        "commentary": "Commodity tone is supportive, with supply dynamics still relevant. Bias +0.41, confidence 0.76. Primary flow source: Investing.com.",
+        "tone": "Cautious",
+        "bias": -0.637,
+        "confidence": 0.709,
+        "commentary": "Commodity tone is cautious, with growth uncertainty weighing against supply support. Bias -0.64, confidence 0.71. Primary flow source: Bloomberg.",
         "top_news": [
           {
-            "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
-            "source": "Investing.com",
-            "date": "2026-12-13T06:30:55Z",
-            "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+            "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+            "source": "Bloomberg",
+            "date": "2026-12-16T07:06:38Z",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
             "summary": ""
           },
           {
-            "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+            "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
             "source": "CNBC",
-            "date": "2026-12-11T20:23:20Z",
-            "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-            "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower."
+            "date": "2026-12-15T12:45:08Z",
+            "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+            "summary": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years."
           },
           {
-            "title": "Silver Price Forecast: XAG/USD attempts to form a base above 200-week SMA",
+            "title": "WTI consolidates around $75.50, over four-month low amid supply surplus concerns",
             "source": "FXStreet",
-            "date": "2026-12-11T17:48:02Z",
-            "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-attempts-to-form-a-base-above-200-week-sma-202612111748",
-            "summary": "Silver (XAG/USD) trades flat on Friday and is on track to end the week around 6% lower, largely driven by the Federal Reserve’s (Fed) hawkish monetary policy outlook and the resulting strength in the US Dollar (USD). At the time of writing, XAG/USD trades arou"
+            "date": "2026-12-16T01:13:14Z",
+            "url": "https://www.fxstreet.com/news/wti-consolidates-around-7550-over-four-month-low-amid-supply-surplus-concerns-202612160113",
+            "summary": "West Texas Intermediate (WTI) – the benchmark US Crude Oil price – enters a bearish consolidation phase during Wednesday's Asian session, currently trading around the $75.50 area, near its lowest level since August 6, touched the previous day."
           }
         ],
         "score_details": [
           {
-            "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+            "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
             "source": "Bloomberg",
-            "direction": -1.0,
-            "relevance": 0.8,
-            "score": -0.8,
-            "reason": "Opening a port to Mexican cattle could increase U.S. cattle supply, a bearish counter-signal."
+            "direction": -1.5,
+            "relevance": 1.4,
+            "score": -2.1,
+            "reason": "Resilient Hormuz flows ease supply-disruption concerns and reinforce the bearish oil narrative."
           },
           {
-            "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
-            "source": "Investing.com",
-            "direction": 1.8,
-            "relevance": 1.7,
-            "score": 3.06,
-            "reason": "The reported oil-export disruption and escalating energy crisis point to a significant oil supply risk."
+            "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
+            "source": "Bloomberg",
+            "direction": 1.0,
+            "relevance": 0.9,
+            "score": 0.9,
+            "reason": "Fog-related import disruption can tighten near-term copper availability, although its duration and impact are unclear."
           },
           {
-            "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-            "source": "CNBC",
-            "direction": 1.4,
-            "relevance": 1.1,
-            "score": 1.54,
-            "reason": "Potential military escalation threatens oil supply, although the disruption described is conditional."
-          },
-          {
-            "title": "Silver Price Forecast: XAG/USD attempts to form a base above 200-week SMA",
+            "title": "Gold remains depressed below $3,700 as Fed bets, geopolitics lift USD back to 21-month top",
             "source": "FXStreet",
             "direction": -1.2,
             "relevance": 0.8,
             "score": -0.96,
-            "reason": "Hawkish Fed expectations and dollar strength are pressuring silver; forecast and technical focus caps relevance."
+            "reason": "A stronger dollar and Fed hike bets weigh on gold; intraday analysis limits relevance."
           },
           {
-            "title": "Gold heads for weekly loss amid hawkish Fed outlook",
+            "title": "Silver Price Forecast: XAG/USD retests $42.00; seems vulnerable while below 200-SMA on H4",
             "source": "FXStreet",
-            "direction": -1.0,
+            "direction": -0.8,
+            "relevance": 0.5,
+            "score": -0.4,
+            "reason": "Selling pressure is negative for silver, but the technical setup warrants low relevance."
+          },
+          {
+            "title": "WTI consolidates around $75.50, over four-month low amid supply surplus concerns",
+            "source": "FXStreet",
+            "direction": -1.3,
             "relevance": 0.8,
-            "score": -0.8,
-            "reason": "The hawkish Fed outlook weighs on gold despite temporary relief from a softer dollar; the price-action focus limits relevance."
+            "score": -1.04,
+            "reason": "Supply-surplus concerns support the prevailing bearish oil theme; relevance is capped for intraday price analysis."
+          },
+          {
+            "title": "Gold rebounds above $3,700 despite Fed hike bets",
+            "source": "FXStreet",
+            "direction": 0.6,
+            "relevance": 0.4,
+            "score": 0.24,
+            "reason": "The weaker-dollar rebound is a limited counter-signal, while Fed hike bets remain a headwind."
+          },
+          {
+            "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+            "source": "CNBC",
+            "direction": -1.1,
+            "relevance": 1.0,
+            "score": -1.1,
+            "reason": "A substantial central-bank gold divestment is a negative demand and supply signal."
           }
         ],
         "macro_calendar": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
+            "label": "US Import/Export Prices",
+            "title": "US Import/Export Prices",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "BLS",
+            "date": "2026-12-17",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
+            "label": "US Durable Goods Orders",
+            "title": "US Durable Goods Orders",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Retail Sales",
-            "title": "China Retail Sales",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+            "source": "U.S. Census",
+            "date": "2026-12-23",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           }
         ],
         "earnings_calendar": [],
         "key_watchpoints": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
+            "label": "US Import/Export Prices",
+            "title": "US Import/Export Prices",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "BLS",
+            "date": "2026-12-17",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
+            "label": "US Durable Goods Orders",
+            "title": "US Durable Goods Orders",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Retail Sales",
-            "title": "China Retail Sales",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+            "source": "U.S. Census",
+            "date": "2026-12-23",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           }
         ],
         "key_events": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
+            "label": "US Import/Export Prices",
+            "title": "US Import/Export Prices",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "BLS",
+            "date": "2026-12-17",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
+            "label": "US Durable Goods Orders",
+            "title": "US Durable Goods Orders",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Retail Sales",
-            "title": "China Retail Sales",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+            "source": "U.S. Census",
+            "date": "2026-12-23",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           }
         ]
       },
       "FX": {
         "tone": "Cautious",
-        "bias": -0.86,
-        "confidence": 0.815,
-        "commentary": "The dollar backdrop remains supportive, limiting follow-through in major currencies. Bias -0.86, confidence 0.81. Primary flow source: FXStreet.",
+        "bias": -0.874,
+        "confidence": 0.785,
+        "commentary": "The dollar backdrop remains supportive, limiting follow-through in major currencies. Bias -0.87, confidence 0.78. Primary flow source: FXStreet.",
         "top_news": [
           {
-            "title": "US Dollar rally takes a breather after hitting 21-month high",
+            "title": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
             "source": "FXStreet",
-            "date": "2026-12-11T12:06:34Z",
-            "url": "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206",
-            "summary": "The US Dollar Index (DXY) corrects lower on Friday after rallying to a fresh 21-month high of 105.76 the previous day. At the time of writing, the DXY, which tracks the Greenback’s value against a basket of six major currencies, trades around 105.17, down 0.50"
+            "date": "2026-12-16T02:25:46Z",
+            "url": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225",
+            "summary": "The US Dollar Index (DXY), which measures the value of the US Dollar (USD) against six major currencies, is paring its recent losses from the previous day and trading around 105.90 during Asian hours on Wednesday. The dollar index rebounds toward a 21-month hi"
           },
           {
-            "title": "US Dollar: Fed tightening bias underpins uptrend – BBH",
+            "title": "Australian Dollar softens below 0.6450 on hawkish Fed stance",
             "source": "FXStreet",
-            "date": "2026-12-11T14:40:05Z",
-            "url": "https://www.fxstreet.com/news/us-dollar-fed-tightening-bias-underpins-uptrend-bbh-202612111440",
-            "summary": "Brown Brothers Harriman’s Elias Haddad notes that recent US equity volatility and AI funding concerns have not derailed the broader US macro backdrop, which still supports the US Dollar (USD)."
+            "date": "2026-12-16T02:45:44Z",
+            "url": "https://www.fxstreet.com/news/australian-dollar-softens-below-06450-on-hawkish-fed-stance-202612160245",
+            "summary": "The AUD/USD pair faces some selling pressure to near 0.6420 during the Asian trading hours on Wednesday. The prospects of further Federal Reserve (Fed) rate hikes next year provide some support to the US Dollar (USD) against the Australian Dollar (AUD)."
           },
           {
-            "title": "British Pound resumes decline, GBP/USD holds near YTD low",
+            "title": "Canadian Dollar struggles near multi-month low vs USD amid weak oil, Fed-BoC divergence",
             "source": "FXStreet",
-            "date": "2026-12-11T16:29:32Z",
-            "url": "https://www.fxstreet.com/news/british-pound-resumes-decline-gbp-usd-holds-near-ytd-low-202612111629",
-            "summary": "The British Pound (GBP) traded as low as 1.2897 against the US Dollar (USD) on Friday, the lowest since April 2024. On the one hand, the USD extended its momentum, driven by a hawkish Federal Reserve (Fed) hike and news that United States (US) inflation remain"
+            "date": "2026-12-16T01:50:31Z",
+            "url": "https://www.fxstreet.com/news/canadian-dollar-struggles-near-multi-month-low-vs-usd-amid-weak-oil-fed-boc-divergence-202612160150",
+            "summary": "The USD/CAD pair steadies above the 1.4400 mark during the Asian session on Wednesday, stalling the previous day's modest pullback from its highest level since March. Moreover, the supportive fundamental backdrop suggests that the path of least resistance for "
           }
         ],
         "score_details": [
           {
-            "title": "British Pound resumes decline, GBP/USD holds near YTD low",
+            "title": "Indian Rupee remains broadly firm amid consistent equity inflows, US-India deal",
             "source": "FXStreet",
-            "direction": -1.5,
-            "relevance": 1.3,
-            "score": -1.95,
-            "reason": "Sterling weakness against the dollar reinforces the hawkish-Fed-driven USD trend."
+            "direction": 0.6,
+            "relevance": 0.7,
+            "score": 0.42,
+            "reason": "The rupee remains near recent highs against USD, an EM currency counter-signal with limited bearing on the dominant major-currency trend."
           },
           {
-            "title": "AUD/USD Price Forecast: Sellers retain the upper hand as momentum remains weak",
+            "title": "Swiss Franc declines ahead of US Retail Sales data",
             "source": "FXStreet",
             "direction": -1.0,
-            "relevance": 0.6,
-            "score": -0.6,
-            "reason": "AUD weakness against a strong USD fits the dominant trend; the technical forecast receives reduced relevance."
+            "relevance": 0.9,
+            "score": -0.9,
+            "reason": "Higher-for-longer Fed expectations support USD against CHF, consistent with broader dollar strength."
           },
           {
-            "title": "Euro eyes seventh consecutive weekly loss amid hawkish Fed outlook",
+            "title": "Australian Dollar softens below 0.6450 on hawkish Fed stance",
             "source": "FXStreet",
-            "direction": -1.4,
-            "relevance": 1.3,
-            "score": -1.82,
-            "reason": "The euro’s sustained losses against USD outweigh the modest daily rebound."
+            "direction": -1.2,
+            "relevance": 1.2,
+            "score": -1.44,
+            "reason": "Fed hike expectations are supporting USD and pressuring AUD/USD, reinforcing the broad dollar-strength narrative."
           },
           {
-            "title": "US Dollar: Fed tightening bias underpins uptrend – BBH",
-            "source": "FXStreet",
-            "direction": -1.4,
-            "relevance": 1.4,
-            "score": -1.96,
-            "reason": "Fed tightening expectations and the US macro backdrop support the dollar against the basket."
-          },
-          {
-            "title": "Canadian Dollar rebounds from 20-month low, Fed and BoC policy paths diverge",
-            "source": "FXStreet",
-            "direction": 0.7,
-            "relevance": 0.6,
-            "score": 0.42,
-            "reason": "The Canadian dollar’s rebound is a modest counter-signal following pronounced USD/CAD strength."
-          },
-          {
-            "title": "US Dollar rally takes a breather after hitting 21-month high",
+            "title": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
             "source": "FXStreet",
             "direction": -1.5,
             "relevance": 1.5,
             "score": -2.25,
-            "reason": "Despite a daily pullback, the DXY’s 21-month high reflects the prevailing broad USD-strength regime."
+            "reason": "Hot core inflation and stronger Fed hike expectations support the dollar broadly, weighing on the USD-centric currency basket."
           },
           {
-            "title": "Japanese Yen: Intervention threat tempered by positioning – BBH",
-            "source": "FXStreet",
-            "direction": 1.0,
-            "relevance": 0.9,
-            "score": 0.9,
-            "reason": "Intervention warnings and a USD/JPY pullback support the yen, partly countering broad dollar strength."
-          },
-          {
-            "title": "US Dollar: DXY retains upside potential despite overbought signals - ING",
-            "source": "FXStreet",
-            "direction": -1.2,
-            "relevance": 0.8,
-            "score": -0.96,
-            "reason": "A hawkish Fed supports the broad dollar, although the forecast’s technical framing limits relevance."
-          },
-          {
-            "title": "Indian Rupee gains as oil prices plunge, US Dollar corrects",
+            "title": "Japanese Yen gathers strength on BoJ hike expectations, intervention risks",
             "source": "FXStreet",
             "direction": 0.8,
-            "relevance": 0.6,
-            "score": 0.48,
-            "reason": "Rupee strength against USD, aided by lower oil prices, is a narrower counter-signal to the broader USD trend."
+            "relevance": 0.8,
+            "score": 0.64,
+            "reason": "BoJ hike expectations and intervention risks support JPY against USD, a counter-signal to the prevailing dollar-strength theme."
+          },
+          {
+            "title": "Canadian Dollar struggles near multi-month low vs USD amid weak oil, Fed-BoC divergence",
+            "source": "FXStreet",
+            "direction": -1.2,
+            "relevance": 1.2,
+            "score": -1.44,
+            "reason": "Weak oil and Fed-BoC divergence contribute to CAD weakness against USD."
+          },
+          {
+            "title": "New Zealand Dollar slides as QoQ Current Account deficit widens in Q3",
+            "source": "FXStreet",
+            "direction": -0.9,
+            "relevance": 0.9,
+            "score": -0.81,
+            "reason": "A wider current-account deficit weighs on NZD/USD, adding to weakness in currencies against the dollar."
+          },
+          {
+            "title": "Euro drops as hawkish Fed outlook supports US Dollar",
+            "source": "FXStreet",
+            "direction": -1.1,
+            "relevance": 1.1,
+            "score": -1.21,
+            "reason": "EUR/USD weakness reinforces the broader impact of the hawkish Fed outlook on major currencies."
           }
         ],
         "macro_calendar": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
             "ticker": "",
             "company": "",
             "source": "Eurostat",
-            "date": "2026-12-15",
+            "date": "2026-12-17",
             "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ],
         "earnings_calendar": [],
         "key_watchpoints": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
             "ticker": "",
             "company": "",
             "source": "Eurostat",
-            "date": "2026-12-15",
+            "date": "2026-12-17",
             "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ],
         "key_events": [
           {
-            "label": "China Fixed Asset Investment",
-            "title": "China Fixed Asset Investment",
+            "label": "PMI",
+            "title": "Euro Area PMI Flash",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China Industrial Production",
-            "title": "China Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-          },
-          {
-            "label": "China National Economic Performance",
-            "title": "China National Economic Performance",
-            "ticker": "",
-            "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "S&P Global",
+            "date": "2026-12-16",
+            "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
           },
           {
             "label": "Retail Sales",
-            "title": "China Retail Sales",
+            "title": "US Retail Sales",
             "ticker": "",
             "company": "",
-            "source": "NBS China",
-            "date": "2026-12-15",
-            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            "source": "U.S. Census",
+            "date": "2026-12-16",
+            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
           },
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
+            "label": "ECB",
+            "title": "ECB Rate Decision",
+            "ticker": "",
+            "company": "",
+            "source": "ECB",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
             "ticker": "",
             "company": "",
             "source": "Eurostat",
-            "date": "2026-12-15",
+            "date": "2026-12-17",
             "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ]
       },
       "Rates": {
-        "tone": "Mixed",
-        "bias": -0.132,
-        "confidence": 0.74,
-        "commentary": "Rates remain data-dependent, with no clean trend yet across inflation and policy expectations. Bias -0.13, confidence 0.74. Primary flow source: MarketWatch.",
+        "tone": "Cautious",
+        "bias": -0.682,
+        "confidence": 0.749,
+        "commentary": "Rates remain cautious, with inflation and policy communication driving repricing risk. Bias -0.68, confidence 0.75. Primary flow source: CNBC.",
         "top_news": [
           {
-            "title": "10-year Treasury yield is falling fast as investors flip between relief and fear",
-            "source": "MarketWatch",
-            "date": "2026-12-13T08:28:33Z",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&mod=mw_rss_bulletins",
-            "summary": ""
+            "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+            "source": "CNBC",
+            "date": "2026-12-15T20:34:26Z",
+            "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+            "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
           },
           {
-            "title": "Fed's Goolsbee: Inflation at best stalled out, maybe going wrong way",
-            "source": "FXStreet",
-            "date": "2026-12-11T14:59:01Z",
-            "url": "https://www.fxstreet.com/news/feds-goolsbee-inflation-at-best-stalled-out-maybe-going-wrong-way-202612111459",
-            "summary": "Chicago Federal Reserve (Fed) President Austan Goolsbee said on Friday that he supported the rate increase at the December policy meeting, as reported by Reuters."
+            "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+            "source": "CNBC",
+            "date": "2026-12-15T15:45:12Z",
+            "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+            "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained."
           },
           {
-            "title": "China: Beijing signals more aggressive monetary easing - Commerzbank",
-            "source": "FXStreet",
-            "date": "2026-12-11T19:24:07Z",
-            "url": "https://www.fxstreet.com/news/china-beijing-signals-more-aggressive-monetary-easing-commerzbank-202612111924",
-            "summary": "Commerzbank strategists see a more dovish policy stance in China after the Central Economic Work Conference (CEWC) signalled further interest rate and reserve requirement ratio cuts in 2027."
+            "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+            "source": "Financial Times",
+            "date": "2026-12-16T05:00:14Z",
+            "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+            "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs"
           }
         ],
         "score_details": [
           {
-            "title": "10-year Treasury yield is falling fast as investors flip between relief and fear",
-            "source": "MarketWatch",
-            "direction": 1.4,
-            "relevance": 1.6,
-            "score": 2.24,
-            "reason": "Rapidly falling Treasury yields indicate a bond rally despite uncertainty about risk sentiment."
+            "title": "Bond Traders Bet Big on December Rally Slashing 10-Year Yields",
+            "source": "Bloomberg",
+            "direction": 0.9,
+            "relevance": 0.7,
+            "score": 0.63,
+            "reason": "Positioning for lower 10-year yields is bond-positive, but represents a counter-signal rather than a realized rally."
           },
           {
-            "title": "China: Beijing signals more aggressive monetary easing - Commerzbank",
-            "source": "FXStreet",
+            "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+            "source": "Financial Times",
             "direction": 1.0,
             "relevance": 1.0,
             "score": 1.0,
-            "reason": "Signalled rate and reserve requirement cuts support Chinese bond prices, although the easing remains prospective."
+            "reason": "Australian and Norwegian bond rallies reflect expectations of rate cuts as borrowing costs weigh on their economies."
           },
           {
-            "title": "Fed’s Barkin says businesses are determined to pass along broad price pressure",
-            "source": "FXStreet",
-            "direction": -1.0,
-            "relevance": 1.0,
-            "score": -1.0,
-            "reason": "Broad price pressures could keep inflation sticky and monetary policy restrictive, countering the bond rally."
+            "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+            "source": "CNBC",
+            "direction": -1.6,
+            "relevance": 1.6,
+            "score": -2.56,
+            "reason": "A senior Fed official's expectation of further hikes is negative for bond prices."
           },
           {
-            "title": "Fed's Goolsbee: Inflation at best stalled out, maybe going wrong way",
-            "source": "FXStreet",
-            "direction": -1.4,
-            "relevance": 1.3,
-            "score": -1.82,
-            "reason": "The Fed rate increase and concern that inflation is worsening are a significant headwind for bonds."
-          },
-          {
-            "title": "Norges Bank: Rate path may signal a 50% chance of a Q1 hike - Nordea",
-            "source": "FXStreet",
-            "direction": -0.7,
-            "relevance": 0.7,
-            "score": -0.49,
-            "reason": "A possible further Norwegian rate hike is negative for bonds, but it is uncertain and region-specific."
-          },
-          {
-            "title": "Bank of England: December hike likely to be the last - TD Securities",
-            "source": "FXStreet",
-            "direction": -0.8,
-            "relevance": 0.9,
-            "score": -0.72,
-            "reason": "An earlier expected Bank of England hike is negative for bonds, although the forecast that it will be the last moderates the impact."
+            "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+            "source": "CNBC",
+            "direction": -1.2,
+            "relevance": 1.5,
+            "score": -1.8,
+            "reason": "The core producer-price increase signals persistent inflation pressure, supporting hawkish rate expectations despite the headline decline."
           }
         ],
         "macro_calendar": [
-          {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-          },
-          {
-            "label": "US PPI",
-            "title": "US PPI",
-            "ticker": "",
-            "company": "",
-            "source": "BLS",
-            "date": "2026-12-15",
-            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-          },
           {
             "label": "PMI",
             "title": "Euro Area PMI Flash",
@@ -1368,29 +1311,29 @@
             "source": "ECB",
             "date": "2026-12-17",
             "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-17",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ],
         "earnings_calendar": [],
         "key_watchpoints": [
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-          },
-          {
-            "label": "US PPI",
-            "title": "US PPI",
-            "ticker": "",
-            "company": "",
-            "source": "BLS",
-            "date": "2026-12-15",
-            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-          },
-          {
             "label": "PMI",
             "title": "Euro Area PMI Flash",
             "ticker": "",
@@ -1416,28 +1359,28 @@
             "source": "ECB",
             "date": "2026-12-17",
             "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-17",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ],
         "key_events": [
           {
-            "label": "Euro Area Industrial Production",
-            "title": "Euro Area Industrial Production",
-            "ticker": "",
-            "company": "",
-            "source": "Eurostat",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-          },
-          {
-            "label": "US PPI",
-            "title": "US PPI",
-            "ticker": "",
-            "company": "",
-            "source": "BLS",
-            "date": "2026-12-15",
-            "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-          },
-          {
             "label": "PMI",
             "title": "Euro Area PMI Flash",
             "ticker": "",
@@ -1463,101 +1406,111 @@
             "source": "ECB",
             "date": "2026-12-17",
             "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Final",
+            "ticker": "",
+            "company": "",
+            "source": "ECB Statistical Calendar",
+            "date": "2026-12-17",
+            "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+          },
+          {
+            "label": "CPI",
+            "title": "Euro Area CPI Flash",
+            "ticker": "",
+            "company": "",
+            "source": "Eurostat",
+            "date": "2026-12-17",
+            "url": "https://ec.europa.eu/eurostat/news/release-calendar"
           }
         ]
       },
       "Crypto": {
         "tone": "Cautious",
-        "bias": -1.0,
-        "confidence": 0.823,
-        "commentary": "Crypto remains fragile, with policy and risk appetite still key swing factors. Bias -1.00, confidence 0.82. Primary flow source: CoinDesk.",
+        "bias": -0.48,
+        "confidence": 0.745,
+        "commentary": "Crypto remains fragile, with policy and risk appetite still key swing factors. Bias -0.48, confidence 0.75. Primary flow source: CoinDesk.",
         "top_news": [
           {
-            "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+            "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
             "source": "CoinDesk",
-            "date": "2026-12-11T11:02:33Z",
-            "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+            "date": "2026-12-15T04:42:43Z",
+            "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
             "summary": ""
           },
           {
-            "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-            "source": "Bloomberg",
-            "date": "2026-12-13T08:28:33Z",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+            "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
+            "source": "CoinDesk",
+            "date": "2026-12-15T10:46:49Z",
+            "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
             "summary": ""
           },
           {
-            "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+            "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
             "source": "CoinDesk",
-            "date": "2026-12-11T05:50:37Z",
-            "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+            "date": "2026-12-14T18:00:00Z",
+            "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
             "summary": ""
           }
         ],
         "score_details": [
           {
-            "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-            "source": "Bloomberg",
-            "direction": -1.5,
-            "relevance": 1.5,
-            "score": -2.25,
-            "reason": "Bitcoin holders cashing out signals deteriorating conviction and reinforces the prevailing selling narrative."
+            "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+            "source": "CoinDesk",
+            "direction": 1.1,
+            "relevance": 0.9,
+            "score": 0.99,
+            "reason": "SEC relief supports institutional tokenization, though the potential market opening does not imply immediate adoption or crypto inflows."
           },
           {
-            "title": "Kremlin-backed fintech laundered $10bn using Tether",
-            "source": "Financial Times",
+            "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+            "source": "CoinDesk",
             "direction": -1.0,
             "relevance": 1.0,
             "score": -1.0,
-            "reason": "Large-scale use of USDT to circumvent sanctions raises regulatory and reputational risks for stablecoins; no specific new regulatory action is identified."
+            "reason": "Acknowledged over-issuance highlights financing pressures around a prominent institutional Bitcoin holder."
           },
           {
-            "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-            "source": "CoinDesk",
-            "direction": -1.1,
-            "relevance": 0.9,
-            "score": -0.99,
-            "reason": "The deposit outflow and Kraken's exit signal weakness in a Bitcoin staking platform, though the direct market-wide impact is uncertain."
-          },
-          {
-            "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-            "source": "CoinDesk",
-            "direction": -1.0,
-            "relevance": 0.6,
-            "score": -0.6,
-            "reason": "Frozen withdrawals are negative for confidence, but the disclosed exposure is relatively localized."
-          },
-          {
-            "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-            "source": "CoinDesk",
-            "direction": -1.0,
-            "relevance": 1.1,
-            "score": -1.1,
-            "reason": "Competition from AI for seed funding suggests tighter financing conditions for crypto ventures."
-          },
-          {
-            "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-            "source": "CoinDesk",
-            "direction": -1.6,
-            "relevance": 1.6,
-            "score": -2.56,
-            "reason": "A prolonged Bitcoin losing streak points to weak momentum, with technology-related fears weighing on crypto sentiment."
-          },
-          {
-            "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+            "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
             "source": "CoinDesk",
             "direction": -1.5,
             "relevance": 0.8,
             "score": -1.2,
-            "reason": "The sharp Bitcoin decline reinforces weak momentum, though relevance is capped for an intraday price story."
+            "reason": "Continued Bitcoin pressure amid a broader risk-asset selloff reinforces the negative momentum. Relevance is capped for price-focused coverage."
           },
           {
-            "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+            "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
             "source": "CoinDesk",
-            "direction": -0.9,
-            "relevance": 0.7,
-            "score": -0.63,
-            "reason": "Reported thefts and wallet warnings add security concerns for Bitcoin users, though the broader impact is unclear."
+            "direction": -1.7,
+            "relevance": 0.8,
+            "score": -1.36,
+            "reason": "Bitcoin weakness alongside a strong dollar points to a hostile liquidity and risk environment. Relevance is capped for price-focused coverage."
+          },
+          {
+            "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+            "source": "CoinDesk",
+            "direction": 1.2,
+            "relevance": 1.0,
+            "score": 1.2,
+            "reason": "An issuer application process provides a regulatory route for stablecoin adoption, a positive longer-term counter-signal."
+          },
+          {
+            "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+            "source": "CoinDesk",
+            "direction": -1.0,
+            "relevance": 1.0,
+            "score": -1.0,
+            "reason": "A difficult IPO market indicates constrained funding and exit opportunities across the crypto industry."
+          },
+          {
+            "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+            "source": "CoinDesk",
+            "direction": -1.1,
+            "relevance": 0.9,
+            "score": -0.99,
+            "reason": "Provisional liquidation at a crypto exchange is negative for confidence, although broader contagion is not established."
           }
         ],
         "macro_calendar": [],
@@ -1584,264 +1537,90 @@
         "asset_class": "FX",
         "setup": "Failed Breakdown",
         "setup_status": "Confirmed",
-        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_low/swing_high",
-        "score": 56.7,
-        "setup_score": 56.7,
-        "ret_20d_pct": -1.05,
+        "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high, swing_high",
+        "score": 44.3,
+        "setup_score": 44.3,
+        "ret_20d_pct": -1.69,
         "side": "LONG",
-        "tech_score": 0.5670000000000001,
-        "fund_support": 0.8504499999999999,
-        "macro_alignment": 0.8504499999999999,
-        "final_score": 0.6378625,
-        "rationale": "Failed Breakdown: Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_low/swing_high. Broader fx tone is cautious."
+        "tech_score": 0.44299999999999995,
+        "fund_support": 0.843045,
+        "macro_alignment": 0.843045,
+        "final_score": 0.54301125,
+        "rationale": "Failed Breakdown: Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high, swing_high. Broader fx tone is cautious."
       },
       {
-        "symbol": "VIX",
-        "name": "VIX Index",
-        "asset_class": "Equities",
-        "setup": "Pullback to Support",
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma200, swing_low/120d_low",
-        "score": 76.6,
-        "setup_score": 76.6,
-        "ret_20d_pct": 24.33,
-        "side": "LONG",
-        "tech_score": 0.7659999999999999,
-        "fund_support": 0.21203149999999998,
-        "macro_alignment": 0.21203149999999998,
-        "final_score": 0.6275078749999999,
-        "rationale": "Volatility setup with risk-off implications."
-      },
-      {
-        "symbol": "LE",
-        "name": "Live Cattle",
+        "symbol": "HG",
+        "name": "Copper",
         "asset_class": "Commodities",
         "setup": "Failed Breakdown",
         "setup_status": "Confirmed",
-        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: fib_0.786/20d_low, swing_low/60d_low",
-        "score": 57.9,
-        "setup_score": 57.9,
-        "ret_20d_pct": -1.63,
+        "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
+        "score": 47.4,
+        "setup_score": 47.4,
+        "ret_20d_pct": -12.9,
         "side": "LONG",
-        "tech_score": 0.579,
-        "fund_support": 0.655856,
-        "macro_alignment": 0.655856,
-        "final_score": 0.598214,
-        "rationale": "Failed Breakdown: Price broke below the prior range and recovered; Support confluence; Support confluence: fib_0.786/20d_low, swing_low/60d_low. Broader commodities tone is supportive."
+        "tech_score": 0.474,
+        "fund_support": 0.2741835,
+        "macro_alignment": 0.2741835,
+        "final_score": 0.424045875,
+        "rationale": "Failed Breakdown: Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low. Broader commodities tone is cautious."
       }
     ],
     "top_short": [
       {
-        "symbol": "EURUSD",
-        "name": "EURUSD",
-        "asset_class": "FX",
-        "setup": "Trend Resumption",
-        "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low",
-        "score": -74.0,
-        "setup_score": 74.0,
-        "ret_20d_pct": -2.16,
-        "side": "SHORT",
-        "tech_score": 0.74,
-        "fund_support": 0.8504499999999999,
-        "macro_alignment": 0.8504499999999999,
-        "final_score": 0.7676124999999999,
-        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low. Broader fx tone is cautious."
-      },
-      {
-        "symbol": "NIY",
-        "name": "Nikkei 225",
+        "symbol": "NQ",
+        "name": "Nasdaq 100",
         "asset_class": "Equities",
-        "setup": "Rally to Resistance",
-        "setup_status": "Reversing",
-        "setup_reasons": "Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: fib_0.500/swing_high, swing_high/swing_low",
-        "score": -74.3,
-        "setup_score": 74.3,
-        "ret_20d_pct": -4.59,
-        "side": "SHORT",
-        "tech_score": 0.743,
-        "fund_support": 0.7879685000000001,
-        "macro_alignment": 0.7879685000000001,
-        "final_score": 0.754242125,
-        "rationale": "Rally to Resistance: Primary downtrend intact; Price testing an important resistance zone; Initial rejection; Resistance confluence: fib_0.500/swing_high, swing_high/swing_low. Broader equities tone is cautious."
-      },
-      {
-        "symbol": "GBPUSD",
-        "name": "GBPUSD",
-        "asset_class": "FX",
         "setup": "Trend Resumption",
         "setup_status": "Developing",
-        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low",
-        "score": -71.3,
-        "setup_score": 71.3,
-        "ret_20d_pct": -2.21,
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/swing_high, swing_low/swing_high",
+        "score": -89.5,
+        "setup_score": 89.5,
+        "ret_20d_pct": -5.64,
         "side": "SHORT",
-        "tech_score": 0.713,
-        "fund_support": 0.8504499999999999,
-        "macro_alignment": 0.8504499999999999,
-        "final_score": 0.7473624999999999,
-        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low. Broader fx tone is cautious."
+        "tech_score": 0.895,
+        "fund_support": 0.9510000000000001,
+        "macro_alignment": 0.9510000000000001,
+        "final_score": 0.909,
+        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/swing_high, swing_low/swing_high. Broader equities tone is cautious."
+      },
+      {
+        "symbol": "ES",
+        "name": "S&P 500",
+        "asset_class": "Equities",
+        "setup": "Trend Resumption",
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/20d_low, swing_low/fib_0.500",
+        "score": -85.1,
+        "setup_score": 85.1,
+        "ret_20d_pct": -7.27,
+        "side": "SHORT",
+        "tech_score": 0.851,
+        "fund_support": 0.9510000000000001,
+        "macro_alignment": 0.9510000000000001,
+        "final_score": 0.876,
+        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: swing_low/20d_low, swing_low/fib_0.500. Broader equities tone is cautious."
+      },
+      {
+        "symbol": "RTY",
+        "name": "Russell 2000",
+        "asset_class": "Equities",
+        "setup": "Trend Resumption",
+        "setup_status": "Developing",
+        "setup_reasons": "Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: fib_0.786/swing_low",
+        "score": -82.9,
+        "setup_score": 82.9,
+        "ret_20d_pct": -5.95,
+        "side": "SHORT",
+        "tech_score": 0.8290000000000001,
+        "fund_support": 0.9510000000000001,
+        "macro_alignment": 0.9510000000000001,
+        "final_score": 0.8595,
+        "rationale": "Trend Resumption: Downtrend intact; 20-day consolidation/compression; Price near or below range low; Resistance confluence: fib_0.786/swing_low. Broader equities tone is cautious."
       }
     ]
   },
   "event_calendar": [
-    {
-      "date": "2026-12-14",
-      "type": "Earnings",
-      "title": "ORCL",
-      "ticker": "ORCL",
-      "company": "Oracle Corp",
-      "country": "US",
-      "importance": "high",
-      "markets": [
-        "Equities"
-      ],
-      "source": "Finviz",
-      "url": "https://finviz.com/quote.ashx?t=ORCL",
-      "sources": [
-        "Finviz"
-      ],
-      "urls": [
-        "https://finviz.com/quote.ashx?t=ORCL"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "China Fixed Asset Investment",
-      "country": "China",
-      "importance": "high",
-      "markets": [
-        "Commodities",
-        "Equities",
-        "FX"
-      ],
-      "source": "NBS China",
-      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-      "event_key": "CN_FIXED_ASSET_INVESTMENT",
-      "source_family": "NBS China",
-      "sources": [
-        "NBS China"
-      ],
-      "urls": [
-        "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "China Industrial Production",
-      "country": "China",
-      "importance": "high",
-      "markets": [
-        "Commodities",
-        "Equities",
-        "FX"
-      ],
-      "source": "NBS China",
-      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-      "event_key": "CN_INDUSTRIAL_PRODUCTION",
-      "source_family": "NBS China",
-      "sources": [
-        "NBS China"
-      ],
-      "urls": [
-        "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "China National Economic Performance",
-      "country": "China",
-      "importance": "high",
-      "markets": [
-        "Commodities",
-        "Equities",
-        "FX"
-      ],
-      "source": "NBS China",
-      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-      "event_key": "CN_NATIONAL_ECONOMIC_PERFORMANCE",
-      "source_family": "NBS China",
-      "sources": [
-        "NBS China"
-      ],
-      "urls": [
-        "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "China Retail Sales",
-      "country": "China",
-      "importance": "high",
-      "markets": [
-        "Commodities",
-        "Equities",
-        "FX"
-      ],
-      "source": "NBS China",
-      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-      "event_key": "CN_RETAIL_SALES",
-      "source_family": "NBS China",
-      "sources": [
-        "NBS China"
-      ],
-      "urls": [
-        "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "Euro Area Industrial Production",
-      "country": "Euro Area",
-      "importance": "medium",
-      "markets": [
-        "Rates",
-        "FX",
-        "Equities",
-        "Commodities"
-      ],
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
-      "event_key": "EA_INDUSTRIAL_PRODUCTION",
-      "source_family": "Eurostat",
-      "scheduler_source": "Eurostat eventsJson",
-      "provider_title": "Industrial production",
-      "sources": [
-        "Eurostat"
-      ],
-      "urls": [
-        "https://ec.europa.eu/eurostat/news/release-calendar"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Macro",
-      "title": "US PPI",
-      "country": "US",
-      "importance": "high",
-      "markets": [
-        "Rates",
-        "FX",
-        "Equities",
-        "Commodities"
-      ],
-      "source": "BLS",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "event_key": "US_PPI",
-      "source_family": "BLS",
-      "scheduler_source": "New York Fed Economic Indicators Calendar",
-      "sources": [
-        "BLS"
-      ],
-      "urls": [
-        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-      ]
-    },
     {
       "date": "2026-12-16",
       "type": "Macro",
@@ -2020,6 +1799,143 @@
       "scheduler_source": "New York Fed Economic Indicators Calendar",
       "sources": [
         "BLS"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Macro",
+      "title": "US Consumer Confidence",
+      "country": "US",
+      "importance": "medium",
+      "markets": [
+        "Equities",
+        "Rates",
+        "FX"
+      ],
+      "source": "Conference Board",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_CONSUMER_CONFIDENCE",
+      "source_family": "Conference Board",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "Conference Board"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Macro",
+      "title": "US Core PCE",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/full",
+      "event_key": "US_CORE_PCE",
+      "source_family": "BEA",
+      "sources": [
+        "BEA"
+      ],
+      "urls": [
+        "https://www.bea.gov/news/schedule/full"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Macro",
+      "title": "US Durable Goods Orders",
+      "country": "US",
+      "importance": "medium",
+      "markets": [
+        "Equities",
+        "Rates",
+        "FX",
+        "Commodities"
+      ],
+      "source": "U.S. Census",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_DURABLE_GOODS_ORDERS",
+      "source_family": "U.S. Census",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "U.S. Census"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Macro",
+      "title": "US GDP",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BEA",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_GDP",
+      "source_family": "BEA",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BEA"
+      ],
+      "urls": [
+        "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Macro",
+      "title": "US PCE Inflation",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/full",
+      "event_key": "US_PCE",
+      "source_family": "BEA",
+      "sources": [
+        "BEA"
+      ],
+      "urls": [
+        "https://www.bea.gov/news/schedule/full"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Macro",
+      "title": "US Personal Income & Outlays",
+      "country": "US",
+      "importance": "high",
+      "markets": [
+        "Rates",
+        "FX",
+        "Equities"
+      ],
+      "source": "BEA",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "event_key": "US_PERSONAL_INCOME_OUTLAYS",
+      "source_family": "BEA",
+      "scheduler_source": "New York Fed Economic Indicators Calendar",
+      "sources": [
+        "BEA"
       ],
       "urls": [
         "https://www.newyorkfed.org/research/calendars/i-dec26.html"
