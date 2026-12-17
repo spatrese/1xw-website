@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:25:10Z",
+  "updatedAt": "2026-12-17T08:34:11Z",
   "tradeIdeas": [
     {
       "id": "IB-LONG-CL",
@@ -4776,7 +4776,7 @@
       "direction": "Long",
       "status": "Open",
       "setup": "Trend Resumption",
-      "thesis": "Trend Resumption Long; setup quality 82.0/100.",
+      "thesis": "Trend Resumption Long; setup quality 81.7/100.",
       "structure": "Setup signal (IB technical engine)",
       "horizon": "2-8w",
       "confidence": 4,
@@ -4830,7 +4830,7 @@
       "direction": "Short",
       "status": "Open",
       "setup": "Failed Breakout",
-      "thesis": "Failed Breakout Short; setup quality 79.3/100.",
+      "thesis": "Failed Breakout Short; setup quality 78.2/100.",
       "structure": "Setup signal (IB technical engine)",
       "horizon": "2-8w",
       "confidence": 4,
@@ -4839,6 +4839,24 @@
         "setup-engine"
       ],
       "notes": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high, 20d_high/60d_high",
+      "week": "2026-W51"
+    },
+    {
+      "id": "IB-SHORT-BTP",
+      "date": "2026-12-17",
+      "asset": "BTP",
+      "direction": "Short",
+      "status": "Open",
+      "setup": "Failed Breakout",
+      "thesis": "Failed Breakout Short; setup quality 77.6/100.",
+      "structure": "Setup signal (IB technical engine)",
+      "horizon": "2-8w",
+      "confidence": 4,
+      "tags": [
+        "Rates",
+        "setup-engine"
+      ],
+      "notes": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "week": "2026-W51"
     },
     {
@@ -4857,24 +4875,6 @@
         "setup-engine"
       ],
       "notes": "Downtrend intact; 20-day consolidation/compression; Price near or below range low",
-      "week": "2026-W51"
-    },
-    {
-      "id": "IB-LONG-CL",
-      "date": "2026-12-17",
-      "asset": "CL",
-      "direction": "Long",
-      "status": "Open",
-      "setup": "Failed Breakdown",
-      "thesis": "Failed Breakdown Long; setup quality 74.9/100.",
-      "structure": "Setup signal (IB technical engine)",
-      "horizon": "2-8w",
-      "confidence": 4,
-      "tags": [
-        "Commodities",
-        "setup-engine"
-      ],
-      "notes": "Price broke below the prior range and recovered; Support confluence; Support confluence: swing_low, 20d_low/60d_low",
       "week": "2026-W51"
     }
   ],
@@ -5618,7 +5618,7 @@
         {
           "price": 25165.31857143,
           "side": "support",
-          "distance_atr": 0.48,
+          "distance_atr": 0.32,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -5626,9 +5626,9 @@
           ]
         },
         {
-          "price": 25748.111365,
+          "price": 25747.96553167,
           "side": "resistance",
-          "distance_atr": -0.85,
+          "distance_atr": -1.01,
           "touches": 12,
           "strength": 100.0,
           "types": [
@@ -5642,7 +5642,7 @@
         {
           "price": 24772.45571429,
           "side": "support",
-          "distance_atr": 1.37,
+          "distance_atr": 1.21,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -5656,7 +5656,7 @@
         {
           "price": 26260.77246833,
           "side": "resistance",
-          "distance_atr": -2.01,
+          "distance_atr": -2.17,
           "touches": 12,
           "strength": 100.0,
           "types": [
@@ -5670,7 +5670,7 @@
         {
           "price": 24231.385,
           "side": "support",
-          "distance_atr": 2.6,
+          "distance_atr": 2.45,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -5680,7 +5680,7 @@
         {
           "price": 26780.18374,
           "side": "resistance",
-          "distance_atr": -3.2,
+          "distance_atr": -3.35,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -5690,7 +5690,7 @@
         {
           "price": 27226.278,
           "side": "resistance",
-          "distance_atr": -4.21,
+          "distance_atr": -4.37,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -5702,7 +5702,7 @@
         {
           "price": 23385.85,
           "side": "support",
-          "distance_atr": 4.53,
+          "distance_atr": 4.37,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -5712,7 +5712,7 @@
         {
           "price": 22584.365,
           "side": "support",
-          "distance_atr": 6.35,
+          "distance_atr": 6.19,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -5720,10 +5720,10 @@
           ]
         }
       ],
-      "close": 25376.0,
-      "ret_20d_pct": -1.54,
-      "ret_60d_pct": -1.07,
-      "exhaustion": "Neutral- (42)"
+      "close": 25306.0,
+      "ret_20d_pct": -1.81,
+      "ret_60d_pct": -1.34,
+      "exhaustion": "Neutral- (40)"
     },
     {
       "symbol": "NIY",
@@ -5886,18 +5886,18 @@
       "name": "VIX Index",
       "asset_class": "Equity",
       "contract_type": "IND",
-      "score": 72.6,
+      "score": 0.0,
       "trend_score": 2,
-      "setup": "Pullback to Support",
-      "direction": "Long",
-      "setup_score": 72.6,
-      "setup_status": "Reversing",
-      "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma200",
+      "setup": "No Clear Setup",
+      "direction": "Neutral",
+      "setup_score": 0.0,
+      "setup_status": "Inactive",
+      "setup_reasons": "No setup currently meets the detection rules",
       "price_zones": [
         {
-          "price": 20.93278333,
+          "price": 20.94349333,
           "side": "support",
-          "distance_atr": 0.54,
+          "distance_atr": 0.34,
           "touches": 15,
           "strength": 100.0,
           "types": [
@@ -5908,11 +5908,11 @@
           ]
         },
         {
-          "price": 26.95749333,
+          "price": 27.20562,
           "side": "resistance",
-          "distance_atr": -0.6,
-          "touches": 3,
-          "strength": 81.2,
+          "distance_atr": -0.86,
+          "touches": 4,
+          "strength": 99.2,
           "types": [
             "fib_0.382",
             "fib_0.500",
@@ -5920,20 +5920,9 @@
           ]
         },
         {
-          "price": 31.13376,
-          "side": "resistance",
-          "distance_atr": -1.39,
-          "touches": 2,
-          "strength": 53.6,
-          "types": [
-            "fib_0.618",
-            "swing_high"
-          ]
-        },
-        {
           "price": 15.4872,
           "side": "support",
-          "distance_atr": 1.56,
+          "distance_atr": 1.39,
           "touches": 25,
           "strength": 100.0,
           "types": [
@@ -5945,9 +5934,20 @@
           ]
         },
         {
+          "price": 31.13376,
+          "side": "resistance",
+          "distance_atr": -1.61,
+          "touches": 2,
+          "strength": 53.6,
+          "types": [
+            "fib_0.618",
+            "swing_high"
+          ]
+        },
+        {
           "price": 35.02852,
           "side": "resistance",
-          "distance_atr": -2.12,
+          "distance_atr": -2.36,
           "touches": 2,
           "strength": 53.6,
           "types": [
@@ -5958,7 +5958,7 @@
         {
           "price": 40.03,
           "side": "resistance",
-          "distance_atr": -3.07,
+          "distance_atr": -3.32,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -5969,10 +5969,10 @@
           ]
         }
       ],
-      "close": 23.77,
-      "ret_20d_pct": -6.64,
-      "ret_60d_pct": 67.28,
-      "exhaustion": "Neutral+ (53)"
+      "close": 22.72,
+      "ret_20d_pct": -7.49,
+      "ret_60d_pct": 49.67,
+      "exhaustion": "Neutral+ (50)"
     },
     {
       "symbol": "CL",
@@ -7759,18 +7759,18 @@
       "name": "Cotton",
       "asset_class": "Commodities",
       "contract_type": "FUT",
-      "score": -48.1,
+      "score": -48.0,
       "trend_score": 4,
       "setup": "Overbought Confluence",
       "direction": "Short",
-      "setup_score": 48.1,
+      "setup_score": 48.0,
       "setup_status": "Early",
       "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: swing_high/fib_0.382, fib_0.500",
       "price_zones": [
         {
           "price": 89.7519375,
           "side": "resistance",
-          "distance_atr": -0.17,
+          "distance_atr": -0.18,
           "touches": 2,
           "strength": 53.6,
           "types": [
@@ -7781,7 +7781,7 @@
         {
           "price": 91.45935,
           "side": "resistance",
-          "distance_atr": -1.01,
+          "distance_atr": -1.02,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -7791,7 +7791,7 @@
         {
           "price": 86.2491,
           "side": "support",
-          "distance_atr": 1.55,
+          "distance_atr": 1.54,
           "touches": 5,
           "strength": 98.0,
           "types": [
@@ -7801,7 +7801,7 @@
         {
           "price": 93.082765,
           "side": "resistance",
-          "distance_atr": -1.8,
+          "distance_atr": -1.81,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -7812,9 +7812,9 @@
           ]
         },
         {
-          "price": 84.00915971,
+          "price": 84.00908829,
           "side": "support",
-          "distance_atr": 2.65,
+          "distance_atr": 2.64,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -7835,9 +7835,19 @@
           ]
         },
         {
+          "price": 80.82533333,
+          "side": "support",
+          "distance_atr": 4.2,
+          "touches": 3,
+          "strength": 62.0,
+          "types": [
+            "swing_low"
+          ]
+        },
+        {
           "price": 98.00326667,
           "side": "resistance",
-          "distance_atr": -4.22,
+          "distance_atr": -4.23,
           "touches": 3,
           "strength": 74.0,
           "types": [
@@ -7846,19 +7856,9 @@
           ]
         },
         {
-          "price": 80.82533333,
-          "side": "support",
-          "distance_atr": 4.22,
-          "touches": 3,
-          "strength": 62.0,
-          "types": [
-            "swing_low"
-          ]
-        },
-        {
           "price": 78.69835714,
           "side": "support",
-          "distance_atr": 5.26,
+          "distance_atr": 5.25,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -7872,7 +7872,7 @@
         {
           "price": 76.6147,
           "side": "support",
-          "distance_atr": 6.28,
+          "distance_atr": 6.27,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -7882,7 +7882,7 @@
         {
           "price": 74.73956667,
           "side": "support",
-          "distance_atr": 7.2,
+          "distance_atr": 7.19,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -7893,7 +7893,7 @@
         {
           "price": 71.40436667,
           "side": "support",
-          "distance_atr": 8.84,
+          "distance_atr": 8.83,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -7901,9 +7901,9 @@
           ]
         }
       ],
-      "close": 89.41,
-      "ret_20d_pct": 13.35,
-      "ret_60d_pct": 2.87,
+      "close": 89.39,
+      "ret_20d_pct": 13.32,
+      "ret_60d_pct": 2.85,
       "exhaustion": "Overbought (68)"
     },
     {
@@ -8317,18 +8317,18 @@
       "name": "Dollar Index",
       "asset_class": "FX",
       "contract_type": "FUT",
-      "score": -43.9,
+      "score": -47.0,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 43.9,
+      "setup_score": 47.0,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
           "price": 106.325,
           "side": "resistance",
-          "distance_atr": -0.22,
+          "distance_atr": -0.31,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8340,7 +8340,7 @@
         {
           "price": 104.163,
           "side": "support",
-          "distance_atr": 3.64,
+          "distance_atr": 3.55,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -8349,9 +8349,9 @@
           ]
         },
         {
-          "price": 103.06895,
+          "price": 103.06861667,
           "side": "support",
-          "distance_atr": 5.6,
+          "distance_atr": 5.51,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -8363,7 +8363,7 @@
         {
           "price": 102.411,
           "side": "support",
-          "distance_atr": 6.78,
+          "distance_atr": 6.69,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8373,7 +8373,7 @@
         {
           "price": 101.9975,
           "side": "support",
-          "distance_atr": 7.52,
+          "distance_atr": 7.43,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -8383,7 +8383,7 @@
         {
           "price": 100.80627414,
           "side": "support",
-          "distance_atr": 9.65,
+          "distance_atr": 9.56,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -8393,9 +8393,9 @@
           ]
         },
         {
-          "price": 100.17049917,
+          "price": 100.17041583,
           "side": "support",
-          "distance_atr": 10.78,
+          "distance_atr": 10.7,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8407,7 +8407,7 @@
         {
           "price": 99.54265443,
           "side": "support",
-          "distance_atr": 11.91,
+          "distance_atr": 11.82,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -8419,7 +8419,7 @@
         {
           "price": 98.74428425,
           "side": "support",
-          "distance_atr": 13.34,
+          "distance_atr": 13.25,
           "touches": 4,
           "strength": 97.6,
           "types": [
@@ -8431,7 +8431,7 @@
         {
           "price": 98.0313125,
           "side": "support",
-          "distance_atr": 14.61,
+          "distance_atr": 14.52,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -8443,7 +8443,7 @@
         {
           "price": 96.62675,
           "side": "support",
-          "distance_atr": 17.12,
+          "distance_atr": 17.03,
           "touches": 4,
           "strength": 88.0,
           "types": [
@@ -8452,28 +8452,28 @@
           ]
         }
       ],
-      "close": 106.2,
-      "ret_20d_pct": 2.6,
-      "ret_60d_pct": 5.47,
-      "exhaustion": "Extreme OB (82)"
+      "close": 106.15,
+      "ret_20d_pct": 2.55,
+      "ret_60d_pct": 5.42,
+      "exhaustion": "Extreme OB (81)"
     },
     {
       "symbol": "EURUSD",
       "name": "EURUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 48.1,
+      "score": 50.9,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 48.1,
+      "setup_score": 50.9,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 1.0663,
           "side": "support",
-          "distance_atr": 0.35,
+          "distance_atr": 0.43,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8485,7 +8485,7 @@
         {
           "price": 1.08895,
           "side": "resistance",
-          "distance_atr": -2.99,
+          "distance_atr": -2.9,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -8494,9 +8494,9 @@
           ]
         },
         {
-          "price": 1.1019995,
+          "price": 1.1020055,
           "side": "resistance",
-          "distance_atr": -4.92,
+          "distance_atr": -4.82,
           "touches": 2,
           "strength": 55.2,
           "types": [
@@ -8507,7 +8507,7 @@
         {
           "price": 1.110875,
           "side": "resistance",
-          "distance_atr": -6.23,
+          "distance_atr": -6.12,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -8517,7 +8517,7 @@
         {
           "price": 1.11615,
           "side": "resistance",
-          "distance_atr": -7.01,
+          "distance_atr": -6.9,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8527,7 +8527,7 @@
         {
           "price": 1.13326177,
           "side": "resistance",
-          "distance_atr": -9.53,
+          "distance_atr": -9.41,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -8536,9 +8536,9 @@
           ]
         },
         {
-          "price": 1.14003695,
+          "price": 1.14003755,
           "side": "resistance",
-          "distance_atr": -10.53,
+          "distance_atr": -10.41,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -8551,7 +8551,7 @@
         {
           "price": 1.14692294,
           "side": "resistance",
-          "distance_atr": -11.54,
+          "distance_atr": -11.42,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -8563,7 +8563,7 @@
         {
           "price": 1.15779,
           "side": "resistance",
-          "distance_atr": -13.15,
+          "distance_atr": -13.02,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -8574,7 +8574,7 @@
         {
           "price": 1.16443333,
           "side": "resistance",
-          "distance_atr": -14.13,
+          "distance_atr": -14.0,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8585,7 +8585,7 @@
         {
           "price": 1.171275,
           "side": "resistance",
-          "distance_atr": -15.14,
+          "distance_atr": -15.0,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -8597,7 +8597,7 @@
         {
           "price": 1.17903333,
           "side": "resistance",
-          "distance_atr": -16.28,
+          "distance_atr": -16.14,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -8606,9 +8606,9 @@
           ]
         }
       ],
-      "close": 1.06865,
-      "ret_20d_pct": -2.56,
-      "ret_60d_pct": -6.1,
+      "close": 1.06925,
+      "ret_20d_pct": -2.5,
+      "ret_60d_pct": -6.05,
       "exhaustion": "Oversold (21)"
     },
     {
@@ -8616,18 +8616,18 @@
       "name": "GBPUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 54.4,
+      "score": 57.2,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 54.4,
+      "setup_score": 57.2,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 1.2728,
           "side": "support",
-          "distance_atr": 0.48,
+          "distance_atr": 0.56,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8639,7 +8639,7 @@
         {
           "price": 1.3011,
           "side": "resistance",
-          "distance_atr": -3.3,
+          "distance_atr": -3.22,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8649,7 +8649,7 @@
         {
           "price": 1.3063,
           "side": "resistance",
-          "distance_atr": -3.99,
+          "distance_atr": -3.91,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8657,9 +8657,9 @@
           ]
         },
         {
-          "price": 1.31671679,
+          "price": 1.3167185,
           "side": "resistance",
-          "distance_atr": -5.38,
+          "distance_atr": -5.3,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -8672,7 +8672,7 @@
         {
           "price": 1.325495,
           "side": "resistance",
-          "distance_atr": -6.56,
+          "distance_atr": -6.48,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -8681,9 +8681,9 @@
           ]
         },
         {
-          "price": 1.332247,
+          "price": 1.3322475,
           "side": "resistance",
-          "distance_atr": -7.46,
+          "distance_atr": -7.38,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8696,7 +8696,7 @@
         {
           "price": 1.34113508,
           "side": "resistance",
-          "distance_atr": -8.65,
+          "distance_atr": -8.57,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8708,7 +8708,7 @@
         {
           "price": 1.349405,
           "side": "resistance",
-          "distance_atr": -9.75,
+          "distance_atr": -9.67,
           "touches": 10,
           "strength": 100.0,
           "types": [
@@ -8720,7 +8720,7 @@
         {
           "price": 1.35737,
           "side": "resistance",
-          "distance_atr": -10.81,
+          "distance_atr": -10.73,
           "touches": 5,
           "strength": 98.0,
           "types": [
@@ -8730,7 +8730,7 @@
         {
           "price": 1.3665625,
           "side": "resistance",
-          "distance_atr": -12.04,
+          "distance_atr": -11.96,
           "touches": 4,
           "strength": 92.0,
           "types": [
@@ -8739,28 +8739,28 @@
           ]
         }
       ],
-      "close": 1.2764,
-      "ret_20d_pct": -2.48,
-      "ret_60d_pct": -3.44,
-      "exhaustion": "Extreme OS (17)"
+      "close": 1.277,
+      "ret_20d_pct": -2.43,
+      "ret_60d_pct": -3.4,
+      "exhaustion": "Extreme OS (18)"
     },
     {
       "symbol": "AUDUSD",
       "name": "AUDUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 51.9,
+      "score": 53.7,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 51.9,
+      "setup_score": 53.7,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 0.6375,
           "side": "support",
-          "distance_atr": 0.43,
+          "distance_atr": 0.48,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8772,7 +8772,7 @@
         {
           "price": 0.6559,
           "side": "resistance",
-          "distance_atr": -2.8,
+          "distance_atr": -2.75,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8782,7 +8782,7 @@
         {
           "price": 0.6671,
           "side": "resistance",
-          "distance_atr": -4.77,
+          "distance_atr": -4.71,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -8793,7 +8793,7 @@
         {
           "price": 0.67419845,
           "side": "resistance",
-          "distance_atr": -6.01,
+          "distance_atr": -5.96,
           "touches": 4,
           "strength": 99.2,
           "types": [
@@ -8803,9 +8803,9 @@
           ]
         },
         {
-          "price": 0.6798565,
+          "price": 0.6798595,
           "side": "resistance",
-          "distance_atr": -7.01,
+          "distance_atr": -6.96,
           "touches": 2,
           "strength": 55.2,
           "types": [
@@ -8816,7 +8816,7 @@
         {
           "price": 0.68575207,
           "side": "resistance",
-          "distance_atr": -8.04,
+          "distance_atr": -7.99,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -8827,7 +8827,7 @@
         {
           "price": 0.6904375,
           "side": "resistance",
-          "distance_atr": -8.87,
+          "distance_atr": -8.81,
           "touches": 4,
           "strength": 80.0,
           "types": [
@@ -8835,9 +8835,9 @@
           ]
         },
         {
-          "price": 0.69693272,
+          "price": 0.6969331,
           "side": "resistance",
-          "distance_atr": -10.01,
+          "distance_atr": -9.95,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -8849,7 +8849,7 @@
         {
           "price": 0.70840625,
           "side": "resistance",
-          "distance_atr": -12.02,
+          "distance_atr": -11.97,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -8861,7 +8861,7 @@
         {
           "price": 0.7135,
           "side": "resistance",
-          "distance_atr": -12.91,
+          "distance_atr": -12.86,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -8872,7 +8872,7 @@
         {
           "price": 0.721575,
           "side": "resistance",
-          "distance_atr": -14.33,
+          "distance_atr": -14.28,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8881,9 +8881,9 @@
           ]
         }
       ],
-      "close": 0.63995,
-      "ret_20d_pct": -3.9,
-      "ret_60d_pct": -8.74,
+      "close": 0.64025,
+      "ret_20d_pct": -3.85,
+      "ret_60d_pct": -8.69,
       "exhaustion": "Extreme OS (16)"
     },
     {
@@ -8891,18 +8891,18 @@
       "name": "USDCAD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 82.0,
+      "score": 81.7,
       "trend_score": 4,
       "setup": "Trend Resumption",
       "direction": "Long",
-      "setup_score": 82.0,
+      "setup_score": 81.7,
       "setup_status": "Developing",
       "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: swing_high",
       "price_zones": [
         {
           "price": 1.44925,
           "side": "resistance",
-          "distance_atr": -0.3,
+          "distance_atr": -0.37,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -8914,7 +8914,7 @@
         {
           "price": 1.43845,
           "side": "support",
-          "distance_atr": 1.19,
+          "distance_atr": 1.12,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8924,7 +8924,7 @@
         {
           "price": 1.43,
           "side": "support",
-          "distance_atr": 2.36,
+          "distance_atr": 2.29,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -8932,9 +8932,9 @@
           ]
         },
         {
-          "price": 1.4228905,
+          "price": 1.422888,
           "side": "support",
-          "distance_atr": 3.34,
+          "distance_atr": 3.27,
           "touches": 4,
           "strength": 99.2,
           "types": [
@@ -8946,7 +8946,7 @@
         {
           "price": 1.41630833,
           "side": "support",
-          "distance_atr": 4.25,
+          "distance_atr": 4.18,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8959,7 +8959,7 @@
         {
           "price": 1.40841033,
           "side": "support",
-          "distance_atr": 5.34,
+          "distance_atr": 5.27,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -8968,9 +8968,9 @@
           ]
         },
         {
-          "price": 1.40036981,
+          "price": 1.40036919,
           "side": "support",
-          "distance_atr": 6.45,
+          "distance_atr": 6.38,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -8982,7 +8982,7 @@
         {
           "price": 1.393575,
           "side": "support",
-          "distance_atr": 7.39,
+          "distance_atr": 7.32,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -8994,7 +8994,7 @@
         {
           "price": 1.37362222,
           "side": "support",
-          "distance_atr": 10.15,
+          "distance_atr": 10.08,
           "touches": 9,
           "strength": 100.0,
           "types": [
@@ -9006,7 +9006,7 @@
         {
           "price": 1.35038333,
           "side": "support",
-          "distance_atr": 13.36,
+          "distance_atr": 13.29,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -9014,28 +9014,28 @@
           ]
         }
       ],
-      "close": 1.44705,
-      "ret_20d_pct": 0.9,
-      "ret_60d_pct": 2.35,
-      "exhaustion": "Overbought (79)"
+      "close": 1.44655,
+      "ret_20d_pct": 0.87,
+      "ret_60d_pct": 2.32,
+      "exhaustion": "Overbought (78)"
     },
     {
       "symbol": "USDJPY",
       "name": "USDJPY",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": -46.4,
+      "score": -47.1,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 46.4,
+      "setup_score": 47.1,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
           "price": 162.520375,
           "side": "resistance",
-          "distance_atr": -0.52,
+          "distance_atr": -0.54,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -9047,7 +9047,7 @@
         {
           "price": 161.3805,
           "side": "support",
-          "distance_atr": 0.94,
+          "distance_atr": 0.92,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -9058,7 +9058,7 @@
         {
           "price": 160.7245,
           "side": "support",
-          "distance_atr": 1.77,
+          "distance_atr": 1.75,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -9068,7 +9068,7 @@
         {
           "price": 163.988,
           "side": "resistance",
-          "distance_atr": -2.39,
+          "distance_atr": -2.41,
           "touches": 2,
           "strength": 56.0,
           "types": [
@@ -9079,7 +9079,7 @@
         {
           "price": 160.1739375,
           "side": "support",
-          "distance_atr": 2.48,
+          "distance_atr": 2.45,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -9088,9 +9088,9 @@
           ]
         },
         {
-          "price": 159.24789679,
+          "price": 159.24783607,
           "side": "support",
-          "distance_atr": 3.66,
+          "distance_atr": 3.64,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -9103,7 +9103,7 @@
         {
           "price": 158.37912757,
           "side": "support",
-          "distance_atr": 4.77,
+          "distance_atr": 4.74,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -9117,7 +9117,7 @@
         {
           "price": 157.50851825,
           "side": "support",
-          "distance_atr": 5.88,
+          "distance_atr": 5.85,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -9130,7 +9130,7 @@
         {
           "price": 156.178,
           "side": "support",
-          "distance_atr": 7.57,
+          "distance_atr": 7.55,
           "touches": 3,
           "strength": 74.0,
           "types": [
@@ -9139,9 +9139,9 @@
           ]
         }
       ],
-      "close": 162.116,
-      "ret_20d_pct": 1.52,
-      "ret_60d_pct": 2.05,
+      "close": 162.099,
+      "ret_20d_pct": 1.51,
+      "ret_60d_pct": 2.04,
       "exhaustion": "Overbought (79)"
     },
     {
@@ -9297,18 +9297,18 @@
       "name": "Italy BTP",
       "asset_class": "Rates",
       "contract_type": "FUT",
-      "score": -72.8,
-      "trend_score": 4,
+      "score": -77.6,
+      "trend_score": 2,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 72.8,
+      "setup_score": 77.6,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
-          "price": 114.1596187,
+          "price": 114.1595787,
           "side": "support",
-          "distance_atr": 0.21,
+          "distance_atr": 0.13,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -9319,7 +9319,7 @@
         {
           "price": 114.91263333,
           "side": "resistance",
-          "distance_atr": -1.21,
+          "distance_atr": -1.29,
           "touches": 3,
           "strength": 83.6,
           "types": [
@@ -9331,7 +9331,7 @@
         {
           "price": 113.3481,
           "side": "support",
-          "distance_atr": 1.74,
+          "distance_atr": 1.66,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -9341,7 +9341,7 @@
         {
           "price": 115.2359,
           "side": "resistance",
-          "distance_atr": -1.82,
+          "distance_atr": -1.9,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -9351,7 +9351,7 @@
         {
           "price": 112.8949,
           "side": "support",
-          "distance_atr": 2.6,
+          "distance_atr": 2.52,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -9361,7 +9361,7 @@
         {
           "price": 115.7891,
           "side": "resistance",
-          "distance_atr": -2.87,
+          "distance_atr": -2.94,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -9371,7 +9371,7 @@
         {
           "price": 112.54955,
           "side": "support",
-          "distance_atr": 3.25,
+          "distance_atr": 3.17,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -9382,7 +9382,7 @@
         {
           "price": 116.283,
           "side": "resistance",
-          "distance_atr": -3.8,
+          "distance_atr": -3.88,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -9390,9 +9390,9 @@
           ]
         },
         {
-          "price": 112.07724447,
+          "price": 112.0769778,
           "side": "support",
-          "distance_atr": 4.14,
+          "distance_atr": 4.06,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -9402,20 +9402,9 @@
           ]
         },
         {
-          "price": 117.09445,
-          "side": "resistance",
-          "distance_atr": -5.33,
-          "touches": 6,
-          "strength": 100.0,
-          "types": [
-            "swing_low",
-            "swing_high"
-          ]
-        },
-        {
           "price": 111.4188125,
           "side": "support",
-          "distance_atr": 5.38,
+          "distance_atr": 5.31,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -9426,9 +9415,20 @@
           ]
         },
         {
+          "price": 117.09445,
+          "side": "resistance",
+          "distance_atr": -5.41,
+          "touches": 6,
+          "strength": 100.0,
+          "types": [
+            "swing_low",
+            "swing_high"
+          ]
+        },
+        {
           "price": 110.93398353,
           "side": "support",
-          "distance_atr": 6.3,
+          "distance_atr": 6.22,
           "touches": 3,
           "strength": 79.6,
           "types": [
@@ -9438,28 +9438,28 @@
           ]
         }
       ],
-      "close": 114.27,
-      "ret_20d_pct": 2.45,
-      "ret_60d_pct": 3.61,
-      "exhaustion": "Overbought (76)"
+      "close": 114.23,
+      "ret_20d_pct": 2.41,
+      "ret_60d_pct": 3.58,
+      "exhaustion": "Overbought (75)"
     },
     {
       "symbol": "GBL",
       "name": "Germany Bund",
       "asset_class": "Rates",
       "contract_type": "FUT",
-      "score": -79.3,
+      "score": -78.2,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 79.3,
+      "setup_score": 78.2,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high, 20d_high/60d_high",
       "price_zones": [
         {
           "price": 124.53786667,
           "side": "resistance",
-          "distance_atr": -0.12,
+          "distance_atr": -0.09,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -9469,7 +9469,7 @@
         {
           "price": 124.05093333,
           "side": "support",
-          "distance_atr": 0.76,
+          "distance_atr": 0.8,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -9480,7 +9480,7 @@
         {
           "price": 125.17504,
           "side": "resistance",
-          "distance_atr": -1.28,
+          "distance_atr": -1.24,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -9491,9 +9491,9 @@
           ]
         },
         {
-          "price": 123.5293365,
+          "price": 123.52935079,
           "side": "support",
-          "distance_atr": 1.71,
+          "distance_atr": 1.74,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -9505,7 +9505,7 @@
         {
           "price": 125.77568,
           "side": "resistance",
-          "distance_atr": -2.37,
+          "distance_atr": -2.33,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -9514,9 +9514,9 @@
           ]
         },
         {
-          "price": 122.7890385,
+          "price": 122.7891385,
           "side": "support",
-          "distance_atr": 3.05,
+          "distance_atr": 3.08,
           "touches": 4,
           "strength": 97.6,
           "types": [
@@ -9528,7 +9528,7 @@
         {
           "price": 126.252825,
           "side": "resistance",
-          "distance_atr": -3.23,
+          "distance_atr": -3.2,
           "touches": 4,
           "strength": 92.0,
           "types": [
@@ -9537,9 +9537,19 @@
           ]
         },
         {
+          "price": 126.79336667,
+          "side": "resistance",
+          "distance_atr": -4.18,
+          "touches": 3,
+          "strength": 62.0,
+          "types": [
+            "swing_high"
+          ]
+        },
+        {
           "price": 122.15956667,
           "side": "support",
-          "distance_atr": 4.19,
+          "distance_atr": 4.22,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -9548,19 +9558,9 @@
           ]
         },
         {
-          "price": 126.79336667,
-          "side": "resistance",
-          "distance_atr": -4.21,
-          "touches": 3,
-          "strength": 62.0,
-          "types": [
-            "swing_high"
-          ]
-        },
-        {
           "price": 121.5426,
           "side": "support",
-          "distance_atr": 5.31,
+          "distance_atr": 5.34,
           "touches": 3,
           "strength": 79.6,
           "types": [
@@ -9572,7 +9572,7 @@
         {
           "price": 120.976967,
           "side": "support",
-          "distance_atr": 6.33,
+          "distance_atr": 6.37,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -9582,7 +9582,7 @@
         {
           "price": 120.46262767,
           "side": "support",
-          "distance_atr": 7.26,
+          "distance_atr": 7.3,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -9592,10 +9592,10 @@
           ]
         }
       ],
-      "close": 124.47,
-      "ret_20d_pct": 2.2,
-      "ret_60d_pct": 3.99,
-      "exhaustion": "Overbought (73)"
+      "close": 124.49,
+      "ret_20d_pct": 2.22,
+      "ret_60d_pct": 4.0,
+      "exhaustion": "Overbought (74)"
     },
     {
       "symbol": "MBT",
@@ -10263,7 +10263,7 @@
         {
           "price": 25165.31857143,
           "side": "support",
-          "distance_atr": 0.48,
+          "distance_atr": 0.32,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -10271,9 +10271,9 @@
           ]
         },
         {
-          "price": 25748.111365,
+          "price": 25747.96553167,
           "side": "resistance",
-          "distance_atr": -0.85,
+          "distance_atr": -1.01,
           "touches": 12,
           "strength": 100.0,
           "types": [
@@ -10287,7 +10287,7 @@
         {
           "price": 24772.45571429,
           "side": "support",
-          "distance_atr": 1.37,
+          "distance_atr": 1.21,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -10301,7 +10301,7 @@
         {
           "price": 26260.77246833,
           "side": "resistance",
-          "distance_atr": -2.01,
+          "distance_atr": -2.17,
           "touches": 12,
           "strength": 100.0,
           "types": [
@@ -10315,7 +10315,7 @@
         {
           "price": 24231.385,
           "side": "support",
-          "distance_atr": 2.6,
+          "distance_atr": 2.45,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -10325,7 +10325,7 @@
         {
           "price": 26780.18374,
           "side": "resistance",
-          "distance_atr": -3.2,
+          "distance_atr": -3.35,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -10335,7 +10335,7 @@
         {
           "price": 27226.278,
           "side": "resistance",
-          "distance_atr": -4.21,
+          "distance_atr": -4.37,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -10347,7 +10347,7 @@
         {
           "price": 23385.85,
           "side": "support",
-          "distance_atr": 4.53,
+          "distance_atr": 4.37,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -10357,7 +10357,7 @@
         {
           "price": 22584.365,
           "side": "support",
-          "distance_atr": 6.35,
+          "distance_atr": 6.19,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -10365,10 +10365,10 @@
           ]
         }
       ],
-      "close": 25376.0,
-      "ret_20d_pct": -1.54,
-      "ret_60d_pct": -1.07,
-      "exhaustion": "Neutral- (42)"
+      "close": 25306.0,
+      "ret_20d_pct": -1.81,
+      "ret_60d_pct": -1.34,
+      "exhaustion": "Neutral- (40)"
     },
     "NIY": {
       "symbol": "NIY",
@@ -10531,18 +10531,18 @@
       "name": "VIX Index",
       "asset_class": "Equity",
       "contract_type": "IND",
-      "score": 72.6,
+      "score": 0.0,
       "trend_score": 2,
-      "setup": "Pullback to Support",
-      "direction": "Long",
-      "setup_score": 72.6,
-      "setup_status": "Reversing",
-      "setup_reasons": "Primary uptrend intact; Price testing an important support zone; Initial rebound; Support confluence: swing_high/ma200",
+      "setup": "No Clear Setup",
+      "direction": "Neutral",
+      "setup_score": 0.0,
+      "setup_status": "Inactive",
+      "setup_reasons": "No setup currently meets the detection rules",
       "price_zones": [
         {
-          "price": 20.93278333,
+          "price": 20.94349333,
           "side": "support",
-          "distance_atr": 0.54,
+          "distance_atr": 0.34,
           "touches": 15,
           "strength": 100.0,
           "types": [
@@ -10553,11 +10553,11 @@
           ]
         },
         {
-          "price": 26.95749333,
+          "price": 27.20562,
           "side": "resistance",
-          "distance_atr": -0.6,
-          "touches": 3,
-          "strength": 81.2,
+          "distance_atr": -0.86,
+          "touches": 4,
+          "strength": 99.2,
           "types": [
             "fib_0.382",
             "fib_0.500",
@@ -10565,20 +10565,9 @@
           ]
         },
         {
-          "price": 31.13376,
-          "side": "resistance",
-          "distance_atr": -1.39,
-          "touches": 2,
-          "strength": 53.6,
-          "types": [
-            "fib_0.618",
-            "swing_high"
-          ]
-        },
-        {
           "price": 15.4872,
           "side": "support",
-          "distance_atr": 1.56,
+          "distance_atr": 1.39,
           "touches": 25,
           "strength": 100.0,
           "types": [
@@ -10590,9 +10579,20 @@
           ]
         },
         {
+          "price": 31.13376,
+          "side": "resistance",
+          "distance_atr": -1.61,
+          "touches": 2,
+          "strength": 53.6,
+          "types": [
+            "fib_0.618",
+            "swing_high"
+          ]
+        },
+        {
           "price": 35.02852,
           "side": "resistance",
-          "distance_atr": -2.12,
+          "distance_atr": -2.36,
           "touches": 2,
           "strength": 53.6,
           "types": [
@@ -10603,7 +10603,7 @@
         {
           "price": 40.03,
           "side": "resistance",
-          "distance_atr": -3.07,
+          "distance_atr": -3.32,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -10614,10 +10614,10 @@
           ]
         }
       ],
-      "close": 23.77,
-      "ret_20d_pct": -6.64,
-      "ret_60d_pct": 67.28,
-      "exhaustion": "Neutral+ (53)"
+      "close": 22.72,
+      "ret_20d_pct": -7.49,
+      "ret_60d_pct": 49.67,
+      "exhaustion": "Neutral+ (50)"
     },
     "CL": {
       "symbol": "CL",
@@ -12404,18 +12404,18 @@
       "name": "Cotton",
       "asset_class": "Commodities",
       "contract_type": "FUT",
-      "score": -48.1,
+      "score": -48.0,
       "trend_score": 4,
       "setup": "Overbought Confluence",
       "direction": "Short",
-      "setup_score": 48.1,
+      "setup_score": 48.0,
       "setup_status": "Early",
       "setup_reasons": "Overbought condition; Multiple resistance levels align; Initial rejection; Resistance confluence: swing_high/fib_0.382, fib_0.500",
       "price_zones": [
         {
           "price": 89.7519375,
           "side": "resistance",
-          "distance_atr": -0.17,
+          "distance_atr": -0.18,
           "touches": 2,
           "strength": 53.6,
           "types": [
@@ -12426,7 +12426,7 @@
         {
           "price": 91.45935,
           "side": "resistance",
-          "distance_atr": -1.01,
+          "distance_atr": -1.02,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -12436,7 +12436,7 @@
         {
           "price": 86.2491,
           "side": "support",
-          "distance_atr": 1.55,
+          "distance_atr": 1.54,
           "touches": 5,
           "strength": 98.0,
           "types": [
@@ -12446,7 +12446,7 @@
         {
           "price": 93.082765,
           "side": "resistance",
-          "distance_atr": -1.8,
+          "distance_atr": -1.81,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -12457,9 +12457,9 @@
           ]
         },
         {
-          "price": 84.00915971,
+          "price": 84.00908829,
           "side": "support",
-          "distance_atr": 2.65,
+          "distance_atr": 2.64,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -12480,9 +12480,19 @@
           ]
         },
         {
+          "price": 80.82533333,
+          "side": "support",
+          "distance_atr": 4.2,
+          "touches": 3,
+          "strength": 62.0,
+          "types": [
+            "swing_low"
+          ]
+        },
+        {
           "price": 98.00326667,
           "side": "resistance",
-          "distance_atr": -4.22,
+          "distance_atr": -4.23,
           "touches": 3,
           "strength": 74.0,
           "types": [
@@ -12491,19 +12501,9 @@
           ]
         },
         {
-          "price": 80.82533333,
-          "side": "support",
-          "distance_atr": 4.22,
-          "touches": 3,
-          "strength": 62.0,
-          "types": [
-            "swing_low"
-          ]
-        },
-        {
           "price": 78.69835714,
           "side": "support",
-          "distance_atr": 5.26,
+          "distance_atr": 5.25,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -12517,7 +12517,7 @@
         {
           "price": 76.6147,
           "side": "support",
-          "distance_atr": 6.28,
+          "distance_atr": 6.27,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -12527,7 +12527,7 @@
         {
           "price": 74.73956667,
           "side": "support",
-          "distance_atr": 7.2,
+          "distance_atr": 7.19,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -12538,7 +12538,7 @@
         {
           "price": 71.40436667,
           "side": "support",
-          "distance_atr": 8.84,
+          "distance_atr": 8.83,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -12546,9 +12546,9 @@
           ]
         }
       ],
-      "close": 89.41,
-      "ret_20d_pct": 13.35,
-      "ret_60d_pct": 2.87,
+      "close": 89.39,
+      "ret_20d_pct": 13.32,
+      "ret_60d_pct": 2.85,
       "exhaustion": "Overbought (68)"
     },
     "LE": {
@@ -12962,18 +12962,18 @@
       "name": "Dollar Index",
       "asset_class": "FX",
       "contract_type": "FUT",
-      "score": -43.9,
+      "score": -47.0,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 43.9,
+      "setup_score": 47.0,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
           "price": 106.325,
           "side": "resistance",
-          "distance_atr": -0.22,
+          "distance_atr": -0.31,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -12985,7 +12985,7 @@
         {
           "price": 104.163,
           "side": "support",
-          "distance_atr": 3.64,
+          "distance_atr": 3.55,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -12994,9 +12994,9 @@
           ]
         },
         {
-          "price": 103.06895,
+          "price": 103.06861667,
           "side": "support",
-          "distance_atr": 5.6,
+          "distance_atr": 5.51,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -13008,7 +13008,7 @@
         {
           "price": 102.411,
           "side": "support",
-          "distance_atr": 6.78,
+          "distance_atr": 6.69,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13018,7 +13018,7 @@
         {
           "price": 101.9975,
           "side": "support",
-          "distance_atr": 7.52,
+          "distance_atr": 7.43,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -13028,7 +13028,7 @@
         {
           "price": 100.80627414,
           "side": "support",
-          "distance_atr": 9.65,
+          "distance_atr": 9.56,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -13038,9 +13038,9 @@
           ]
         },
         {
-          "price": 100.17049917,
+          "price": 100.17041583,
           "side": "support",
-          "distance_atr": 10.78,
+          "distance_atr": 10.7,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -13052,7 +13052,7 @@
         {
           "price": 99.54265443,
           "side": "support",
-          "distance_atr": 11.91,
+          "distance_atr": 11.82,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -13064,7 +13064,7 @@
         {
           "price": 98.74428425,
           "side": "support",
-          "distance_atr": 13.34,
+          "distance_atr": 13.25,
           "touches": 4,
           "strength": 97.6,
           "types": [
@@ -13076,7 +13076,7 @@
         {
           "price": 98.0313125,
           "side": "support",
-          "distance_atr": 14.61,
+          "distance_atr": 14.52,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -13088,7 +13088,7 @@
         {
           "price": 96.62675,
           "side": "support",
-          "distance_atr": 17.12,
+          "distance_atr": 17.03,
           "touches": 4,
           "strength": 88.0,
           "types": [
@@ -13097,28 +13097,28 @@
           ]
         }
       ],
-      "close": 106.2,
-      "ret_20d_pct": 2.6,
-      "ret_60d_pct": 5.47,
-      "exhaustion": "Extreme OB (82)"
+      "close": 106.15,
+      "ret_20d_pct": 2.55,
+      "ret_60d_pct": 5.42,
+      "exhaustion": "Extreme OB (81)"
     },
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "EURUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 48.1,
+      "score": 50.9,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 48.1,
+      "setup_score": 50.9,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 1.0663,
           "side": "support",
-          "distance_atr": 0.35,
+          "distance_atr": 0.43,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -13130,7 +13130,7 @@
         {
           "price": 1.08895,
           "side": "resistance",
-          "distance_atr": -2.99,
+          "distance_atr": -2.9,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -13139,9 +13139,9 @@
           ]
         },
         {
-          "price": 1.1019995,
+          "price": 1.1020055,
           "side": "resistance",
-          "distance_atr": -4.92,
+          "distance_atr": -4.82,
           "touches": 2,
           "strength": 55.2,
           "types": [
@@ -13152,7 +13152,7 @@
         {
           "price": 1.110875,
           "side": "resistance",
-          "distance_atr": -6.23,
+          "distance_atr": -6.12,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -13162,7 +13162,7 @@
         {
           "price": 1.11615,
           "side": "resistance",
-          "distance_atr": -7.01,
+          "distance_atr": -6.9,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13172,7 +13172,7 @@
         {
           "price": 1.13326177,
           "side": "resistance",
-          "distance_atr": -9.53,
+          "distance_atr": -9.41,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -13181,9 +13181,9 @@
           ]
         },
         {
-          "price": 1.14003695,
+          "price": 1.14003755,
           "side": "resistance",
-          "distance_atr": -10.53,
+          "distance_atr": -10.41,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -13196,7 +13196,7 @@
         {
           "price": 1.14692294,
           "side": "resistance",
-          "distance_atr": -11.54,
+          "distance_atr": -11.42,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -13208,7 +13208,7 @@
         {
           "price": 1.15779,
           "side": "resistance",
-          "distance_atr": -13.15,
+          "distance_atr": -13.02,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -13219,7 +13219,7 @@
         {
           "price": 1.16443333,
           "side": "resistance",
-          "distance_atr": -14.13,
+          "distance_atr": -14.0,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13230,7 +13230,7 @@
         {
           "price": 1.171275,
           "side": "resistance",
-          "distance_atr": -15.14,
+          "distance_atr": -15.0,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -13242,7 +13242,7 @@
         {
           "price": 1.17903333,
           "side": "resistance",
-          "distance_atr": -16.28,
+          "distance_atr": -16.14,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -13251,9 +13251,9 @@
           ]
         }
       ],
-      "close": 1.06865,
-      "ret_20d_pct": -2.56,
-      "ret_60d_pct": -6.1,
+      "close": 1.06925,
+      "ret_20d_pct": -2.5,
+      "ret_60d_pct": -6.05,
       "exhaustion": "Oversold (21)"
     },
     "GBPUSD": {
@@ -13261,18 +13261,18 @@
       "name": "GBPUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 54.4,
+      "score": 57.2,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 54.4,
+      "setup_score": 57.2,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 1.2728,
           "side": "support",
-          "distance_atr": 0.48,
+          "distance_atr": 0.56,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -13284,7 +13284,7 @@
         {
           "price": 1.3011,
           "side": "resistance",
-          "distance_atr": -3.3,
+          "distance_atr": -3.22,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13294,7 +13294,7 @@
         {
           "price": 1.3063,
           "side": "resistance",
-          "distance_atr": -3.99,
+          "distance_atr": -3.91,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13302,9 +13302,9 @@
           ]
         },
         {
-          "price": 1.31671679,
+          "price": 1.3167185,
           "side": "resistance",
-          "distance_atr": -5.38,
+          "distance_atr": -5.3,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -13317,7 +13317,7 @@
         {
           "price": 1.325495,
           "side": "resistance",
-          "distance_atr": -6.56,
+          "distance_atr": -6.48,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -13326,9 +13326,9 @@
           ]
         },
         {
-          "price": 1.332247,
+          "price": 1.3322475,
           "side": "resistance",
-          "distance_atr": -7.46,
+          "distance_atr": -7.38,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13341,7 +13341,7 @@
         {
           "price": 1.34113508,
           "side": "resistance",
-          "distance_atr": -8.65,
+          "distance_atr": -8.57,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13353,7 +13353,7 @@
         {
           "price": 1.349405,
           "side": "resistance",
-          "distance_atr": -9.75,
+          "distance_atr": -9.67,
           "touches": 10,
           "strength": 100.0,
           "types": [
@@ -13365,7 +13365,7 @@
         {
           "price": 1.35737,
           "side": "resistance",
-          "distance_atr": -10.81,
+          "distance_atr": -10.73,
           "touches": 5,
           "strength": 98.0,
           "types": [
@@ -13375,7 +13375,7 @@
         {
           "price": 1.3665625,
           "side": "resistance",
-          "distance_atr": -12.04,
+          "distance_atr": -11.96,
           "touches": 4,
           "strength": 92.0,
           "types": [
@@ -13384,28 +13384,28 @@
           ]
         }
       ],
-      "close": 1.2764,
-      "ret_20d_pct": -2.48,
-      "ret_60d_pct": -3.44,
-      "exhaustion": "Extreme OS (17)"
+      "close": 1.277,
+      "ret_20d_pct": -2.43,
+      "ret_60d_pct": -3.4,
+      "exhaustion": "Extreme OS (18)"
     },
     "AUDUSD": {
       "symbol": "AUDUSD",
       "name": "AUDUSD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 51.9,
+      "score": 53.7,
       "trend_score": -4,
       "setup": "Failed Breakdown",
       "direction": "Long",
-      "setup_score": 51.9,
+      "setup_score": 53.7,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke below the prior range and recovered; Support confluence; Support confluence: 20d_low/60d_low",
       "price_zones": [
         {
           "price": 0.6375,
           "side": "support",
-          "distance_atr": 0.43,
+          "distance_atr": 0.48,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -13417,7 +13417,7 @@
         {
           "price": 0.6559,
           "side": "resistance",
-          "distance_atr": -2.8,
+          "distance_atr": -2.75,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13427,7 +13427,7 @@
         {
           "price": 0.6671,
           "side": "resistance",
-          "distance_atr": -4.77,
+          "distance_atr": -4.71,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -13438,7 +13438,7 @@
         {
           "price": 0.67419845,
           "side": "resistance",
-          "distance_atr": -6.01,
+          "distance_atr": -5.96,
           "touches": 4,
           "strength": 99.2,
           "types": [
@@ -13448,9 +13448,9 @@
           ]
         },
         {
-          "price": 0.6798565,
+          "price": 0.6798595,
           "side": "resistance",
-          "distance_atr": -7.01,
+          "distance_atr": -6.96,
           "touches": 2,
           "strength": 55.2,
           "types": [
@@ -13461,7 +13461,7 @@
         {
           "price": 0.68575207,
           "side": "resistance",
-          "distance_atr": -8.04,
+          "distance_atr": -7.99,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -13472,7 +13472,7 @@
         {
           "price": 0.6904375,
           "side": "resistance",
-          "distance_atr": -8.87,
+          "distance_atr": -8.81,
           "touches": 4,
           "strength": 80.0,
           "types": [
@@ -13480,9 +13480,9 @@
           ]
         },
         {
-          "price": 0.69693272,
+          "price": 0.6969331,
           "side": "resistance",
-          "distance_atr": -10.01,
+          "distance_atr": -9.95,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -13494,7 +13494,7 @@
         {
           "price": 0.70840625,
           "side": "resistance",
-          "distance_atr": -12.02,
+          "distance_atr": -11.97,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -13506,7 +13506,7 @@
         {
           "price": 0.7135,
           "side": "resistance",
-          "distance_atr": -12.91,
+          "distance_atr": -12.86,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -13517,7 +13517,7 @@
         {
           "price": 0.721575,
           "side": "resistance",
-          "distance_atr": -14.33,
+          "distance_atr": -14.28,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13526,9 +13526,9 @@
           ]
         }
       ],
-      "close": 0.63995,
-      "ret_20d_pct": -3.9,
-      "ret_60d_pct": -8.74,
+      "close": 0.64025,
+      "ret_20d_pct": -3.85,
+      "ret_60d_pct": -8.69,
       "exhaustion": "Extreme OS (16)"
     },
     "USDCAD": {
@@ -13536,18 +13536,18 @@
       "name": "USDCAD",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": 82.0,
+      "score": 81.7,
       "trend_score": 4,
       "setup": "Trend Resumption",
       "direction": "Long",
-      "setup_score": 82.0,
+      "setup_score": 81.7,
       "setup_status": "Developing",
       "setup_reasons": "Uptrend intact; 20-day consolidation/compression; Price near or above range high; Support confluence: swing_high",
       "price_zones": [
         {
           "price": 1.44925,
           "side": "resistance",
-          "distance_atr": -0.3,
+          "distance_atr": -0.37,
           "touches": 3,
           "strength": 87.6,
           "types": [
@@ -13559,7 +13559,7 @@
         {
           "price": 1.43845,
           "side": "support",
-          "distance_atr": 1.19,
+          "distance_atr": 1.12,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13569,7 +13569,7 @@
         {
           "price": 1.43,
           "side": "support",
-          "distance_atr": 2.36,
+          "distance_atr": 2.29,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13577,9 +13577,9 @@
           ]
         },
         {
-          "price": 1.4228905,
+          "price": 1.422888,
           "side": "support",
-          "distance_atr": 3.34,
+          "distance_atr": 3.27,
           "touches": 4,
           "strength": 99.2,
           "types": [
@@ -13591,7 +13591,7 @@
         {
           "price": 1.41630833,
           "side": "support",
-          "distance_atr": 4.25,
+          "distance_atr": 4.18,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13604,7 +13604,7 @@
         {
           "price": 1.40841033,
           "side": "support",
-          "distance_atr": 5.34,
+          "distance_atr": 5.27,
           "touches": 3,
           "strength": 71.6,
           "types": [
@@ -13613,9 +13613,9 @@
           ]
         },
         {
-          "price": 1.40036981,
+          "price": 1.40036919,
           "side": "support",
-          "distance_atr": 6.45,
+          "distance_atr": 6.38,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -13627,7 +13627,7 @@
         {
           "price": 1.393575,
           "side": "support",
-          "distance_atr": 7.39,
+          "distance_atr": 7.32,
           "touches": 6,
           "strength": 100.0,
           "types": [
@@ -13639,7 +13639,7 @@
         {
           "price": 1.37362222,
           "side": "support",
-          "distance_atr": 10.15,
+          "distance_atr": 10.08,
           "touches": 9,
           "strength": 100.0,
           "types": [
@@ -13651,7 +13651,7 @@
         {
           "price": 1.35038333,
           "side": "support",
-          "distance_atr": 13.36,
+          "distance_atr": 13.29,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -13659,28 +13659,28 @@
           ]
         }
       ],
-      "close": 1.44705,
-      "ret_20d_pct": 0.9,
-      "ret_60d_pct": 2.35,
-      "exhaustion": "Overbought (79)"
+      "close": 1.44655,
+      "ret_20d_pct": 0.87,
+      "ret_60d_pct": 2.32,
+      "exhaustion": "Overbought (78)"
     },
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "USDJPY",
       "asset_class": "FX",
       "contract_type": "CASH",
-      "score": -46.4,
+      "score": -47.1,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 46.4,
+      "setup_score": 47.1,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
           "price": 162.520375,
           "side": "resistance",
-          "distance_atr": -0.52,
+          "distance_atr": -0.54,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -13692,7 +13692,7 @@
         {
           "price": 161.3805,
           "side": "support",
-          "distance_atr": 0.94,
+          "distance_atr": 0.92,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -13703,7 +13703,7 @@
         {
           "price": 160.7245,
           "side": "support",
-          "distance_atr": 1.77,
+          "distance_atr": 1.75,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13713,7 +13713,7 @@
         {
           "price": 163.988,
           "side": "resistance",
-          "distance_atr": -2.39,
+          "distance_atr": -2.41,
           "touches": 2,
           "strength": 56.0,
           "types": [
@@ -13724,7 +13724,7 @@
         {
           "price": 160.1739375,
           "side": "support",
-          "distance_atr": 2.48,
+          "distance_atr": 2.45,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -13733,9 +13733,9 @@
           ]
         },
         {
-          "price": 159.24789679,
+          "price": 159.24783607,
           "side": "support",
-          "distance_atr": 3.66,
+          "distance_atr": 3.64,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -13748,7 +13748,7 @@
         {
           "price": 158.37912757,
           "side": "support",
-          "distance_atr": 4.77,
+          "distance_atr": 4.74,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -13762,7 +13762,7 @@
         {
           "price": 157.50851825,
           "side": "support",
-          "distance_atr": 5.88,
+          "distance_atr": 5.85,
           "touches": 8,
           "strength": 100.0,
           "types": [
@@ -13775,7 +13775,7 @@
         {
           "price": 156.178,
           "side": "support",
-          "distance_atr": 7.57,
+          "distance_atr": 7.55,
           "touches": 3,
           "strength": 74.0,
           "types": [
@@ -13784,9 +13784,9 @@
           ]
         }
       ],
-      "close": 162.116,
-      "ret_20d_pct": 1.52,
-      "ret_60d_pct": 2.05,
+      "close": 162.099,
+      "ret_20d_pct": 1.51,
+      "ret_60d_pct": 2.04,
       "exhaustion": "Overbought (79)"
     },
     "ZB": {
@@ -13942,18 +13942,18 @@
       "name": "Italy BTP",
       "asset_class": "Rates",
       "contract_type": "FUT",
-      "score": -72.8,
-      "trend_score": 4,
+      "score": -77.6,
+      "trend_score": 2,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 72.8,
+      "setup_score": 77.6,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: 20d_high/60d_high",
       "price_zones": [
         {
-          "price": 114.1596187,
+          "price": 114.1595787,
           "side": "support",
-          "distance_atr": 0.21,
+          "distance_atr": 0.13,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -13964,7 +13964,7 @@
         {
           "price": 114.91263333,
           "side": "resistance",
-          "distance_atr": -1.21,
+          "distance_atr": -1.29,
           "touches": 3,
           "strength": 83.6,
           "types": [
@@ -13976,7 +13976,7 @@
         {
           "price": 113.3481,
           "side": "support",
-          "distance_atr": 1.74,
+          "distance_atr": 1.66,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13986,7 +13986,7 @@
         {
           "price": 115.2359,
           "side": "resistance",
-          "distance_atr": -1.82,
+          "distance_atr": -1.9,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -13996,7 +13996,7 @@
         {
           "price": 112.8949,
           "side": "support",
-          "distance_atr": 2.6,
+          "distance_atr": 2.52,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -14006,7 +14006,7 @@
         {
           "price": 115.7891,
           "side": "resistance",
-          "distance_atr": -2.87,
+          "distance_atr": -2.94,
           "touches": 2,
           "strength": 44.0,
           "types": [
@@ -14016,7 +14016,7 @@
         {
           "price": 112.54955,
           "side": "support",
-          "distance_atr": 3.25,
+          "distance_atr": 3.17,
           "touches": 2,
           "strength": 52.0,
           "types": [
@@ -14027,7 +14027,7 @@
         {
           "price": 116.283,
           "side": "resistance",
-          "distance_atr": -3.8,
+          "distance_atr": -3.88,
           "touches": 1,
           "strength": 26.0,
           "types": [
@@ -14035,9 +14035,9 @@
           ]
         },
         {
-          "price": 112.07724447,
+          "price": 112.0769778,
           "side": "support",
-          "distance_atr": 4.14,
+          "distance_atr": 4.06,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -14047,20 +14047,9 @@
           ]
         },
         {
-          "price": 117.09445,
-          "side": "resistance",
-          "distance_atr": -5.33,
-          "touches": 6,
-          "strength": 100.0,
-          "types": [
-            "swing_low",
-            "swing_high"
-          ]
-        },
-        {
           "price": 111.4188125,
           "side": "support",
-          "distance_atr": 5.38,
+          "distance_atr": 5.31,
           "touches": 4,
           "strength": 100.0,
           "types": [
@@ -14071,9 +14060,20 @@
           ]
         },
         {
+          "price": 117.09445,
+          "side": "resistance",
+          "distance_atr": -5.41,
+          "touches": 6,
+          "strength": 100.0,
+          "types": [
+            "swing_low",
+            "swing_high"
+          ]
+        },
+        {
           "price": 110.93398353,
           "side": "support",
-          "distance_atr": 6.3,
+          "distance_atr": 6.22,
           "touches": 3,
           "strength": 79.6,
           "types": [
@@ -14083,28 +14083,28 @@
           ]
         }
       ],
-      "close": 114.27,
-      "ret_20d_pct": 2.45,
-      "ret_60d_pct": 3.61,
-      "exhaustion": "Overbought (76)"
+      "close": 114.23,
+      "ret_20d_pct": 2.41,
+      "ret_60d_pct": 3.58,
+      "exhaustion": "Overbought (75)"
     },
     "GBL": {
       "symbol": "GBL",
       "name": "Germany Bund",
       "asset_class": "Rates",
       "contract_type": "FUT",
-      "score": -79.3,
+      "score": -78.2,
       "trend_score": 4,
       "setup": "Failed Breakout",
       "direction": "Short",
-      "setup_score": 79.3,
+      "setup_score": 78.2,
       "setup_status": "Confirmed",
       "setup_reasons": "Price broke above the prior range and closed back below; Resistance confluence; Resistance confluence: swing_high, 20d_high/60d_high",
       "price_zones": [
         {
           "price": 124.53786667,
           "side": "resistance",
-          "distance_atr": -0.12,
+          "distance_atr": -0.09,
           "touches": 3,
           "strength": 62.0,
           "types": [
@@ -14114,7 +14114,7 @@
         {
           "price": 124.05093333,
           "side": "support",
-          "distance_atr": 0.76,
+          "distance_atr": 0.8,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -14125,7 +14125,7 @@
         {
           "price": 125.17504,
           "side": "resistance",
-          "distance_atr": -1.28,
+          "distance_atr": -1.24,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -14136,9 +14136,9 @@
           ]
         },
         {
-          "price": 123.5293365,
+          "price": 123.52935079,
           "side": "support",
-          "distance_atr": 1.71,
+          "distance_atr": 1.74,
           "touches": 7,
           "strength": 100.0,
           "types": [
@@ -14150,7 +14150,7 @@
         {
           "price": 125.77568,
           "side": "resistance",
-          "distance_atr": -2.37,
+          "distance_atr": -2.33,
           "touches": 5,
           "strength": 100.0,
           "types": [
@@ -14159,9 +14159,9 @@
           ]
         },
         {
-          "price": 122.7890385,
+          "price": 122.7891385,
           "side": "support",
-          "distance_atr": 3.05,
+          "distance_atr": 3.08,
           "touches": 4,
           "strength": 97.6,
           "types": [
@@ -14173,7 +14173,7 @@
         {
           "price": 126.252825,
           "side": "resistance",
-          "distance_atr": -3.23,
+          "distance_atr": -3.2,
           "touches": 4,
           "strength": 92.0,
           "types": [
@@ -14182,9 +14182,19 @@
           ]
         },
         {
+          "price": 126.79336667,
+          "side": "resistance",
+          "distance_atr": -4.18,
+          "touches": 3,
+          "strength": 62.0,
+          "types": [
+            "swing_high"
+          ]
+        },
+        {
           "price": 122.15956667,
           "side": "support",
-          "distance_atr": 4.19,
+          "distance_atr": 4.22,
           "touches": 3,
           "strength": 70.0,
           "types": [
@@ -14193,19 +14203,9 @@
           ]
         },
         {
-          "price": 126.79336667,
-          "side": "resistance",
-          "distance_atr": -4.21,
-          "touches": 3,
-          "strength": 62.0,
-          "types": [
-            "swing_high"
-          ]
-        },
-        {
           "price": 121.5426,
           "side": "support",
-          "distance_atr": 5.31,
+          "distance_atr": 5.34,
           "touches": 3,
           "strength": 79.6,
           "types": [
@@ -14217,7 +14217,7 @@
         {
           "price": 120.976967,
           "side": "support",
-          "distance_atr": 6.33,
+          "distance_atr": 6.37,
           "touches": 1,
           "strength": 27.6,
           "types": [
@@ -14227,7 +14227,7 @@
         {
           "price": 120.46262767,
           "side": "support",
-          "distance_atr": 7.26,
+          "distance_atr": 7.3,
           "touches": 3,
           "strength": 81.2,
           "types": [
@@ -14237,10 +14237,10 @@
           ]
         }
       ],
-      "close": 124.47,
-      "ret_20d_pct": 2.2,
-      "ret_60d_pct": 3.99,
-      "exhaustion": "Overbought (73)"
+      "close": 124.49,
+      "ret_20d_pct": 2.22,
+      "ret_60d_pct": 4.0,
+      "exhaustion": "Overbought (74)"
     },
     "MBT": {
       "symbol": "MBT",
